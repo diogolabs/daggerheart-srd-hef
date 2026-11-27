@@ -1,0 +1,8 @@
+.DS_Store
+desktop.ini
+.env
+
+/.build/images
+/.build/pages
+/.obsidian
+/.github/workflows/ci.yml

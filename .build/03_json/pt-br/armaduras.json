@@ -1,0 +1,623 @@
+[
+  {
+    "name_pt": "Gibão",
+    "tier": "1",
+    "base_thresholds_pt": "5 / 11",
+    "base_score_pt": "3",
+    "feature_pt": "**_Flexível:_** +1 em Evasão",
+    "source": "LB p.126",
+    "filename": "Gibão.md"
+  },
+  {
+    "name_pt": "Armadura de couro",
+    "tier": "1",
+    "base_thresholds_pt": "6 / 13",
+    "base_score_pt": "3",
+    "feature_pt": "",
+    "source": "LB p.126",
+    "filename": "Armadura de couro.md"
+  },
+  {
+    "name_pt": "Cota de malha",
+    "tier": "1",
+    "base_thresholds_pt": "7 / 15",
+    "base_score_pt": "4",
+    "feature_pt": "**_Pesada:_** -1 em Evasão",
+    "source": "LB p.126",
+    "filename": "Cota de malha.md"
+  },
+  {
+    "name_pt": "Armadura de placas",
+    "tier": "1",
+    "base_thresholds_pt": "8 / 17",
+    "base_score_pt": "4",
+    "feature_pt": "**_Muito Pesada:_** -2 em Evasão; -1 em Agilidade",
+    "source": "LB p.126",
+    "filename": "Armadura de placas.md"
+  },
+  {
+    "name_pt": "Túnica de mago",
+    "tier": "1",
+    "base_thresholds_pt": "4 / 10",
+    "base_score_pt": "2",
+    "feature_pt": "**_Encantamento:_** receba um bônus em seus limiares de dano igual ao seu atributo de conjuração",
+    "source": "EM p.52",
+    "filename": "Túnica de mago.md"
+  },
+  {
+    "name_pt": "Brigantina",
+    "tier": "1",
+    "base_thresholds_pt": "6 / 12",
+    "base_score_pt": "3",
+    "feature_pt": "**_Forro:_** marque 1 PF para ignorar um dano menor",
+    "source": "EM p.52",
+    "filename": "Brigantina.md"
+  },
+  {
+    "name_pt": "Armadura de escamas",
+    "tier": "1",
+    "base_thresholds_pt": "7 / 14",
+    "base_score_pt": "3",
+    "feature_pt": "**_Inconveniente:_** -1 em Acuidade",
+    "source": "EM p.52",
+    "filename": "Armadura de escamas.md"
+  },
+  {
+    "name_pt": "Armadura segmentada",
+    "tier": "1",
+    "base_thresholds_pt": "8 / 16",
+    "base_score_pt": "4",
+    "feature_pt": "**_Volume:_** -1 na Evasão; ao sofrer dano grave, você deve marcar 1 Ponto de Fadiga",
+    "source": "EM p.52",
+    "filename": "Armadura segmentada.md"
+  },
+  {
+    "name_pt": "Gibão aprimorado",
+    "tier": "2",
+    "base_thresholds_pt": "7 / 16",
+    "base_score_pt": "4",
+    "feature_pt": "**_Flexível:_** +1 em Evasão",
+    "source": "LB p.126",
+    "filename": "Gibão aprimorado.md"
+  },
+  {
+    "name_pt": "Armadura de couro aprimorada",
+    "tier": "2",
+    "base_thresholds_pt": "9 / 20",
+    "base_score_pt": "4",
+    "feature_pt": "",
+    "source": "LB p.126",
+    "filename": "Armadura de couro aprimorada.md"
+  },
+  {
+    "name_pt": "Cota de malha aprimorada",
+    "tier": "2",
+    "base_thresholds_pt": "11 / 24",
+    "base_score_pt": "5",
+    "feature_pt": "**_Pesada:_** -1 em Evasão",
+    "source": "LB p.126",
+    "filename": "Cota de malha aprimorada.md"
+  },
+  {
+    "name_pt": "Armadura de placas aprimorada",
+    "tier": "2",
+    "base_thresholds_pt": "13 / 28",
+    "base_score_pt": "5",
+    "feature_pt": "**_Muito Pesada:_** -2 em Evasão; -1 em Agilidade",
+    "source": "LB p.126",
+    "filename": "Armadura de placas aprimorada.md"
+  },
+  {
+    "name_pt": "Cota de Malha Elundriana",
+    "tier": "2",
+    "base_thresholds_pt": "9 / 21",
+    "base_score_pt": "4",
+    "feature_pt": "**_Égide:_** reduza sua Armadura do dano mágico sofrido antes de compará-lo com seus limiares de dano",
+    "source": "LB p.126",
+    "filename": "Cota de Malha Elundriana.md"
+  },
+  {
+    "name_pt": "Armadura do Tormento",
+    "tier": "2",
+    "base_thresholds_pt": "9 / 21",
+    "base_score_pt": "4",
+    "feature_pt": "**_Resiliente:_** antes de marcar seu último Ponto de Armadura, role 1d6. Em um resultado 6, reduza a gravidade do dano em 1 limiar sem marcar 1 PA",
+    "source": "LB p.126",
+    "filename": "Armadura do Tormento.md"
+  },
+  {
+    "name_pt": "Peitoral de Placas de Pau-Ferro",
+    "tier": "2",
+    "base_thresholds_pt": "9 / 20",
+    "base_score_pt": "4",
+    "feature_pt": "**_Reforços:_** quando marcar seu último Ponto de Armadura, aumente seus limiares de dano em +2 até você recuperar pelo menos 1 Ponto de Armadura.",
+    "source": "LB p.126",
+    "filename": "Peitoral de Placas de Pau-Ferro.md"
+  },
+  {
+    "name_pt": "Armadura Flutuante de Runetan",
+    "tier": "2",
+    "base_thresholds_pt": "9 / 20",
+    "base_score_pt": "4",
+    "feature_pt": "**_Inconstante:_** ao sofrer um ataque, você pode marcar 1 PA para que o teste deste ataque seja feito com desvantagem",
+    "source": "LB p.126",
+    "filename": "Armadura Flutuante de Runetan.md"
+  },
+  {
+    "name_pt": "Armadura Graciosa de Tyris",
+    "tier": "2",
+    "base_thresholds_pt": "8 / 18",
+    "base_score_pt": "5",
+    "feature_pt": "**_Furtividade:_** você recebe um bônus de +2 em testes para se deslocar silenciosamente",
+    "source": "LB p.126",
+    "filename": "Armadura Graciosa de Tyris.md"
+  },
+  {
+    "name_pt": "Armadura de Rosamata",
+    "tier": "2",
+    "base_thresholds_pt": "11 / 23",
+    "base_score_pt": "5",
+    "feature_pt": "**_Esperança:_** quando for gastar 1 Ponto de Esperança, você pode marcar 1 Ponto de Armadura em vez disso",
+    "source": "LB p.126",
+    "filename": "Armadura de Rosamata.md"
+  },
+  {
+    "name_pt": "Túnica de mago aprimorada",
+    "tier": "2",
+    "base_thresholds_pt": "6 / 15",
+    "base_score_pt": "3",
+    "feature_pt": "**_Encantamento:_** receba um bônus em seus limiares de dano igual ao seu atributo de conjuração",
+    "source": "EM p.52",
+    "filename": "Túnica de mago aprimorada.md"
+  },
+  {
+    "name_pt": "Brigantina aprimorada",
+    "tier": "2",
+    "base_thresholds_pt": "9 / 19",
+    "base_score_pt": "4",
+    "feature_pt": "**_Forro:_** marque 1 PF para ignorar um dano menor",
+    "source": "EM p.52",
+    "filename": "Brigantina aprimorada.md"
+  },
+  {
+    "name_pt": "Armadura de escamas aprimorada",
+    "tier": "2",
+    "base_thresholds_pt": "11 / 23",
+    "base_score_pt": "4",
+    "feature_pt": "**_Inconveniente:_** -1 em Acuidade",
+    "source": "EM p.52",
+    "filename": "Armadura de escamas aprimorada.md"
+  },
+  {
+    "name_pt": "Armadura segmentada aprimorada",
+    "tier": "2",
+    "base_thresholds_pt": "13 / 27",
+    "base_score_pt": "5",
+    "feature_pt": "**_Volume:_** -1 na Evasão; ao sofrer dano grave, você deve marcar 1 Ponto de Fadiga",
+    "source": "EM p.52",
+    "filename": "Armadura segmentada aprimorada.md"
+  },
+  {
+    "name_pt": "Túnica de encantador",
+    "tier": "2",
+    "base_thresholds_pt": "9 / 20",
+    "base_score_pt": "4",
+    "feature_pt": "**_Mnemônica:_** uma vez por cena, você pode trocar uma carta de domínio por outra da reserva sem custo de troca",
+    "source": "EM p.52",
+    "filename": "Túnica de encantador.md"
+  },
+  {
+    "name_pt": "Manto da guarda-falcão",
+    "tier": "2",
+    "base_thresholds_pt": "9 / 20",
+    "base_score_pt": "4",
+    "feature_pt": "**_Planador:_** você pode planar até um ponto em alcance distante e é imune a dano de queda",
+    "source": "EM p.52",
+    "filename": "Manto da guarda-falcão.md"
+  },
+  {
+    "name_pt": "Túnica de teia de aranha",
+    "tier": "2",
+    "base_thresholds_pt": "9 / 20",
+    "base_score_pt": "4",
+    "feature_pt": "**_Escalador:_** +1 na Evasão; você pode andar nas paredes da mesma maneira que o faz no chão",
+    "source": "EM p.52",
+    "filename": "Túnica de teia de aranha.md"
+  },
+  {
+    "name_pt": "Hábito da tempestade",
+    "tier": "2",
+    "base_thresholds_pt": "9 / 20",
+    "base_score_pt": "4",
+    "feature_pt": "**_Absorção:_** uma vez por cena, ao sofrer dano mágico, você pode recuperar 1 Ponto de Armadura.",
+    "source": "EM p.52",
+    "filename": "Hábito da tempestade.md"
+  },
+  {
+    "name_pt": "Armadura de talas de madeira estranha",
+    "tier": "2",
+    "base_thresholds_pt": "10 / 21",
+    "base_score_pt": "5",
+    "feature_pt": "**_Passo veloz:_** você não pode ser _Imobilizado_ e pode se mover até alcance distante como parte de uma ação.",
+    "source": "EM p.52",
+    "filename": "Armadura de talas de madeira estranha.md"
+  },
+  {
+    "name_pt": "Couraça de couro de troll",
+    "tier": "2",
+    "base_thresholds_pt": "11 / 23",
+    "base_score_pt": "5",
+    "feature_pt": "**_Autorrestauração:_** ao fazer um descanso, recupere 1 Ponto de Armadura.",
+    "source": "EM p.52",
+    "filename": "Couraça de couro de troll.md"
+  },
+  {
+    "name_pt": "Armadura solar dourada",
+    "tier": "2",
+    "base_thresholds_pt": "12 / 26",
+    "base_score_pt": "5",
+    "feature_pt": "**_Resplandecente:_** uma vez por cena, ao gastar algum Ponto de Esperança, você pode recuperar 1 PA.",
+    "source": "EM p.52",
+    "filename": "Armadura solar dourada.md"
+  },
+  {
+    "name_pt": "Gibão avançado",
+    "tier": "3",
+    "base_thresholds_pt": "9 / 23",
+    "base_score_pt": "5",
+    "feature_pt": "**_Flexível:_** +1 em Evasão.",
+    "source": "LB p.127",
+    "filename": "Gibão avançado.md"
+  },
+  {
+    "name_pt": "Armadura de couro avançada",
+    "tier": "3",
+    "base_thresholds_pt": "11 / 27",
+    "base_score_pt": "5",
+    "feature_pt": "",
+    "source": "LB p.127",
+    "filename": "Armadura de couro avançada.md"
+  },
+  {
+    "name_pt": "Cota de malha avançada",
+    "tier": "3",
+    "base_thresholds_pt": "13 / 31",
+    "base_score_pt": "6",
+    "feature_pt": "**_Pesada:_** -1 em Evasão",
+    "source": "LB p.127",
+    "filename": "Cota de malha avançada.md"
+  },
+  {
+    "name_pt": "Armadura de placas avançada",
+    "tier": "3",
+    "base_thresholds_pt": "15 / 35",
+    "base_score_pt": "6",
+    "feature_pt": "**_Muito Pesada:_** -2 em Evasão; -1 em Agilidade",
+    "source": "LB p.127",
+    "filename": "Armadura de placas avançada.md"
+  },
+  {
+    "name_pt": "Armadura de Bellamoi",
+    "tier": "3",
+    "base_thresholds_pt": "11 / 27",
+    "base_score_pt": "5",
+    "feature_pt": "**_Revestimento Dourado:_** +1 em Presença",
+    "source": "LB p.127",
+    "filename": "Armadura de Bellamoi.md"
+  },
+  {
+    "name_pt": "Armadura de escamas de dragão",
+    "tier": "3",
+    "base_thresholds_pt": "11 / 27",
+    "base_score_pt": "5",
+    "feature_pt": "**_Impenetrável:_** uma vez por descanso curto, você pode marcar 1 PF em vez de marcar seu último PV",
+    "source": "LB p.127",
+    "filename": "Armadura de escamas de dragão.md"
+  },
+  {
+    "name_pt": "Armadura de placas com espinhos",
+    "tier": "3",
+    "base_thresholds_pt": "10 / 25",
+    "base_score_pt": "5",
+    "feature_pt": "**_Cortante:_** ao acertar um ataque contra um alvo cac, você recebe um bônus de +1d4 na rolagem de dano",
+    "source": "LB p.127",
+    "filename": "Armadura de placas com espinhos.md"
+  },
+  {
+    "name_pt": "Armadura Passalâmina",
+    "tier": "3",
+    "base_thresholds_pt": "16 / 39",
+    "base_score_pt": "6",
+    "feature_pt": "**_Física:_** você não pode marcar PA para reduzir dano mágico",
+    "source": "LB p.127",
+    "filename": "Armadura Passalâmina.md"
+  },
+  {
+    "name_pt": "Capa de Monett",
+    "tier": "3",
+    "base_thresholds_pt": "16 / 39",
+    "base_score_pt": "6",
+    "feature_pt": "**_Mágica:_** você não pode marcar PA para reduzir dano físico",
+    "source": "LB p.127",
+    "filename": "Capa de Monett.md"
+  },
+  {
+    "name_pt": "Runas da Fortificação",
+    "tier": "3",
+    "base_thresholds_pt": "17 / 43",
+    "base_score_pt": "6",
+    "feature_pt": "**_Excruciante:_** sempre que marcar 1 Ponto de Armadura, você também deve marcar 1 Ponto de Fadiga",
+    "source": "LB p.127",
+    "filename": "Runas da Fortificação.md"
+  },
+  {
+    "name_pt": "Túnica de mago avançada",
+    "tier": "3",
+    "base_thresholds_pt": "8 / 22",
+    "base_score_pt": "4",
+    "feature_pt": "**_Encantamento:_** receba um bônus em seus limiares de dano igual ao seu atributo de conjuração",
+    "source": "EM p.53",
+    "filename": "Túnica de mago avançada.md"
+  },
+  {
+    "name_pt": "Brigantina avançada",
+    "tier": "3",
+    "base_thresholds_pt": "11 / 26",
+    "base_score_pt": "5",
+    "feature_pt": "**_Forro:_** marque 1 PF para ignorar um dano menor",
+    "source": "EM p.53",
+    "filename": "Brigantina avançada.md"
+  },
+  {
+    "name_pt": "Armadura de escamas avançada",
+    "tier": "3",
+    "base_thresholds_pt": "13 / 30",
+    "base_score_pt": "5",
+    "feature_pt": "**_Inconveniente:_** -1 em Acuidade",
+    "source": "EM p.53",
+    "filename": "Armadura de escamas avançada.md"
+  },
+  {
+    "name_pt": "Armadura segmentada avançada",
+    "tier": "3",
+    "base_thresholds_pt": "15 / 34",
+    "base_score_pt": "6",
+    "feature_pt": "**_Volume:_** -1 na Evasão; ao sofrer dano grave, você deve marcar 1 Ponto de Fadiga",
+    "source": "EM p.53",
+    "filename": "Armadura segmentada avançada.md"
+  },
+  {
+    "name_pt": "Vestes de grão-mestre",
+    "tier": "3",
+    "base_thresholds_pt": "11 / 27",
+    "base_score_pt": "2",
+    "feature_pt": "**_Magnificência:_** bônus na Armadura igual à sua Presença",
+    "source": "EM p.53",
+    "filename": "Vestes de grão-mestre.md"
+  },
+  {
+    "name_pt": "Traje astral",
+    "tier": "3",
+    "base_thresholds_pt": "11 / 27",
+    "base_score_pt": "5",
+    "feature_pt": "**_Estelar:_** marque 1 Ponto de Fadiga para fazer um teste de conjuração com vantagem",
+    "source": "EM p.53",
+    "filename": "Traje astral.md"
+  },
+  {
+    "name_pt": "Capa tecetrevo",
+    "tier": "3",
+    "base_thresholds_pt": "11 / 27",
+    "base_score_pt": "5",
+    "feature_pt": "**_Favor da sorte:_** uma vez por cena, você pode transformar uma falha com Esperança num sucesso com Medo",
+    "source": "EM p.53",
+    "filename": "Capa tecetrevo.md"
+  },
+  {
+    "name_pt": "Lamelar do protetor celeste",
+    "tier": "3",
+    "base_thresholds_pt": "11 / 27",
+    "base_score_pt": "5",
+    "feature_pt": "**_Vigilante:_** +2 na Evasão",
+    "source": "EM p.53",
+    "filename": "Lamelar do protetor celeste.md"
+  },
+  {
+    "name_pt": "Armadura da pedra de sangue",
+    "tier": "3",
+    "base_thresholds_pt": "13 / 35",
+    "base_score_pt": "6",
+    "feature_pt": "**_Sede de sangue:_** ao obter um sucesso crítico em um ataque corpo a corpo armado, recupere 1 PV",
+    "source": "EM p.53",
+    "filename": "Armadura da pedra de sangue.md"
+  },
+  {
+    "name_pt": "Armadura coral de forja profunda",
+    "tier": "3",
+    "base_thresholds_pt": "13 / 35",
+    "base_score_pt": "6",
+    "feature_pt": "**_Submersão:_** você pode respirar debaixo d'água e faz testes de Agilidade com vantagem enquanto estiver submerso",
+    "source": "EM p.53",
+    "filename": "Armadura coral de forja profunda.md"
+  },
+  {
+    "name_pt": "Gibão lendário",
+    "tier": "4",
+    "base_thresholds_pt": "11 / 32",
+    "base_score_pt": "6",
+    "feature_pt": "**_Flexível:_** +1 em Evasão.",
+    "source": "LB p.127",
+    "filename": "Gibão lendário.md"
+  },
+  {
+    "name_pt": "Armadura de couro lendária",
+    "tier": "4",
+    "base_thresholds_pt": "13 / 36",
+    "base_score_pt": "6",
+    "feature_pt": "",
+    "source": "LB p.127",
+    "filename": "Armadura de couro lendária.md"
+  },
+  {
+    "name_pt": "Cota de malha lendária",
+    "tier": "4",
+    "base_thresholds_pt": "15 / 40",
+    "base_score_pt": "7",
+    "feature_pt": "**_Pesada:_** -1 em Evasão",
+    "source": "LB p.127",
+    "filename": "Cota de malha lendária.md"
+  },
+  {
+    "name_pt": "Armadura de placas lendária",
+    "tier": "4",
+    "base_thresholds_pt": "17 / 44",
+    "base_score_pt": "7",
+    "feature_pt": "**_Muito Pesada:_** -2 em Evasão; -1 em Agilidade",
+    "source": "LB p.127",
+    "filename": "Armadura de placas lendária.md"
+  },
+  {
+    "name_pt": "Cota de Seda de Dunamis",
+    "tier": "4",
+    "base_thresholds_pt": "13 / 36",
+    "base_score_pt": "7",
+    "feature_pt": "**_Lentidão Temporal:_** quando sofre um ataque, marque 1 Ponto de Armadura para somar um bônus de 1d4 na sua Evasão contra este ataque",
+    "source": "LB p.127",
+    "filename": "Cota de Seda de Dunamis.md"
+  },
+  {
+    "name_pt": "Armadura da Canalização",
+    "tier": "4",
+    "base_thresholds_pt": "13 / 36",
+    "base_score_pt": "5",
+    "feature_pt": "**_Canalização:_** +1 em testes de conjuração",
+    "source": "LB p.127",
+    "filename": "Armadura da Canalização.md"
+  },
+  {
+    "name_pt": "Armadura de tecido âmbar",
+    "tier": "4",
+    "base_thresholds_pt": "13 / 36",
+    "base_score_pt": "6",
+    "feature_pt": "**_Ardente:_** quando sofre um ataque de um adversário corpo a corpo, ele marca 1 Ponto de Fadiga",
+    "source": "LB p.127",
+    "filename": "Armadura de tecido âmbar.md"
+  },
+  {
+    "name_pt": "Armadura fortificada",
+    "tier": "4",
+    "base_thresholds_pt": "15 / 40",
+    "base_score_pt": "4",
+    "feature_pt": "**_Fortificação:_** ao marcar 1 Ponto de Armadura, você reduz a gravidade de um ataque em dois limiares em vez de um",
+    "source": "LB p.127",
+    "filename": "Armadura fortificada.md"
+  },
+  {
+    "name_pt": "Armadura de Opala da Verdade",
+    "tier": "4",
+    "base_thresholds_pt": "13 / 36",
+    "base_score_pt": "6",
+    "feature_pt": "**_Veraz:_** esta armadura brilha quando uma criatura Próxima fala uma mentira",
+    "source": "LB p.127",
+    "filename": "Armadura de Opala da Verdade.md"
+  },
+  {
+    "name_pt": "Cota de Malha Salvadora",
+    "tier": "4",
+    "base_thresholds_pt": "18 / 48",
+    "base_score_pt": "8",
+    "feature_pt": "**_Fatigante:_** -1 em todos os atributos e na Evasão",
+    "source": "LB p.127",
+    "filename": "Cota de Malha Salvadora.md"
+  },
+  {
+    "name_pt": "Túnica de mago lendária",
+    "tier": "4",
+    "base_thresholds_pt": "10 / 31",
+    "base_score_pt": "5",
+    "feature_pt": "**_Encantamento:_** receba um bônus em seus limiares de dano igual ao seu atributo de conjuração",
+    "source": "EM p.53",
+    "filename": "Túnica de mago lendária.md"
+  },
+  {
+    "name_pt": "Brigantina lendária",
+    "tier": "4",
+    "base_thresholds_pt": "13 / 35",
+    "base_score_pt": "6",
+    "feature_pt": "**_Forro:_** marque 1 PF para ignorar um dano menor",
+    "source": "EM p.53",
+    "filename": "Brigantina lendária.md"
+  },
+  {
+    "name_pt": "Armadura de escamas lendária",
+    "tier": "4",
+    "base_thresholds_pt": "15 / 39",
+    "base_score_pt": "6",
+    "feature_pt": "**_Inconveniente:_** -1 em Acuidade",
+    "source": "EM p.53",
+    "filename": "Armadura de escamas lendária.md"
+  },
+  {
+    "name_pt": "Armadura segmentada lendária",
+    "tier": "4",
+    "base_thresholds_pt": "17 / 43",
+    "base_score_pt": "7",
+    "feature_pt": "**_Volume:_** -1 na Evasão; ao sofrer dano grave, você deve marcar 1 Ponto de Fadiga",
+    "source": "EM p.53",
+    "filename": "Armadura segmentada lendária.md"
+  },
+  {
+    "name_pt": "Manto da teia sombria",
+    "tier": "4",
+    "base_thresholds_pt": "13 / 36",
+    "base_score_pt": "5",
+    "feature_pt": "**_Movimento fantasmagórico:_** uma vez por descanso, marque 1 Ponto de Fadiga para se mover até um ponto em alcance próximo atravessando objetos sólidos",
+    "source": "EM p.53",
+    "filename": "Manto da teia sombria.md"
+  },
+  {
+    "name_pt": "Laminar do vínculo divino",
+    "tier": "4",
+    "base_thresholds_pt": "13 / 36",
+    "base_score_pt": "6",
+    "feature_pt": "**_Divindade:_** ao marcar 1 PA, ganhe 1 Ponto de Esperança",
+    "source": "EM p.53",
+    "filename": "Laminar do vínculo divino.md"
+  },
+  {
+    "name_pt": "Armadura pavorosa dos círculos",
+    "tier": "4",
+    "base_thresholds_pt": "14 / 38",
+    "base_score_pt": "6",
+    "feature_pt": "**_Maldição:_** ao marcar PV por um ataque, role 1d4. Se rolar 4, o atacante deve marcar um número igual de PF",
+    "source": "EM p.53",
+    "filename": "Armadura pavorosa dos círculos.md"
+  },
+  {
+    "name_pt": "Exotraje rúnico",
+    "tier": "4",
+    "base_thresholds_pt": "12 / 39",
+    "base_score_pt": "7",
+    "feature_pt": "**_Sintonia:_** -1 no número máximo de cartas de domínio em sua mão, mas você recebe um bônus equivalente ao seu patamar em seus limiares de dano",
+    "source": "EM p.53",
+    "filename": "Exotraje rúnico.md"
+  },
+  {
+    "name_pt": "Armadura heroica exaltada",
+    "tier": "4",
+    "base_thresholds_pt": "13 / 35",
+    "base_score_pt": "7",
+    "feature_pt": "**_Bênção:_** uma vez por descanso longo, você pode gastar um número qualquer de Pontos de Esperança antes de fazer o movimento de morte arriscar tudo. Você recebe um bônus no Dado de Esperança igual aos pontos gastos",
+    "source": "EM p.53",
+    "filename": "Armadura heroica exaltada.md"
+  },
+  {
+    "name_pt": "Armadura ressonante",
+    "tier": "4",
+    "base_thresholds_pt": "15 / 40",
+    "base_score_pt": "7",
+    "feature_pt": "**_Vidro:_** ao sofrer dano grave ou superior, você pode marcar 2 PA para ignorar esse dano. Se fizer isso, você sofre -5 em seus limiares de dano até **reparar armadura** como um movimento de repouso",
+    "source": "EM p.53",
+    "filename": "Armadura ressonante.md"
+  }
+]

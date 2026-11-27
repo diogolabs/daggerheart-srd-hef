@@ -1,0 +1,470 @@
+[
+  {
+    "name_pt": "Animal Doméstico",
+    "tier": "1",
+    "examples_pt": "(Cão, coelho, gato etc.)",
+    "trait_bonus_pt": "Instinto +1",
+    "evasion_bonus_pt": "Evasão +2",
+    "attack_pt": "Corpo a corpo Instinto d6 fís",
+    "advantages_pt": "escalar, localizar, proteger",
+    "feature": [
+      {
+        "name": "Companhia",
+        "text": "Ao ajudar um aliado, você pode rolar **1d8** como seu dado de vantagem."
+      },
+      {
+        "name": "Frágil",
+        "text": "Ao sofrer dano maior ou superior, você sai da Forma de Fera."
+      }
+    ],
+    "filename": "Animal Doméstico.md"
+  },
+  {
+    "name_pt": "Aracnídeo Espreitador",
+    "tier": "1",
+    "examples_pt": "(Aranha-lobo, tarântula etc.)",
+    "trait_bonus_pt": "Acuidade +1",
+    "evasion_bonus_pt": "Evasão +2",
+    "attack_pt": "Corpo a corpo Acuidade d6+1 fís",
+    "advantages_pt": "atacar, escalar, mover-se furtivamente",
+    "feature": [
+      {
+        "name": "Lança-teia",
+        "text": "Você pode criar uma poderosa teia, útil em explorações e em batalhas. Ela é forte o bastante para suportar uma criatura. Você pode _Imobilizar_ temporariamente um alvo próximo se passar em um teste de Acuidade contra ele."
+      },
+      {
+        "name": "Picada Peçonhenta",
+        "text": "Quando acerta um ataque contra um alvo corpo a corpo, você o deixa temporariamente _Envenenado_. Uma criatura _Envenenada_ sofre **1d10** de dano físico direto cada vez que age."
+      }
+    ],
+    "filename": "Aracnídeo Espreitador.md"
+  },
+  {
+    "name_pt": "Carapaça Vigilante",
+    "tier": "2",
+    "examples_pt": "(Pangolim, tartaruga, tatu etc.)",
+    "trait_bonus_pt": "Força +1",
+    "evasion_bonus_pt": "Evasão +1",
+    "attack_pt": "Corpo a corpo Força d8+2 fís",
+    "advantages_pt": "cavar, localizar, proteger",
+    "feature": [
+      {
+        "name": "Canhão Ricochete",
+        "text": "**Marque 1 Ponto de Fadiga** para que um aliado arremesse ou lance você contra um adversário. Para fazer isso, o aliado faz um teste de ataque usando Agilidade ou Força (à escolha dele) contra um alvo próximo. Em um sucesso, o adversário sofre **d12+2** de dano físico usando a Proficiência de seu aliado. Você pode **gastar 1 Ponto de Esperança** para escolher outro adversário muito próximo do primeiro como alvo. O segundo alvo sofre metade do dano causado ao primeiro."
+      },
+      {
+        "name": "Carapaça Reforçada",
+        "text": "Seu exterior sólido concede resistência a dano físico. Além disso, você pode **marcar 1 Ponto de Armadura** para se recolher em sua carapaça. Enquanto estiver dentro dela, o dano físico que você sofre é reduzido em um número igual à sua Armadura (após aplicar a resistência), mas você não pode realizar outras ações sem sair dessa forma."
+      }
+    ],
+    "filename": "Carapaça Vigilante.md"
+  },
+  {
+    "name_pt": "Caçador Aéreo Mítico",
+    "tier": "4",
+    "examples_pt": "(Dragão, pterodáctilo, roca, serpe etc.)",
+    "trait_bonus_pt": "Acuidade +3",
+    "evasion_bonus_pt": "Evasão +4",
+    "attack_pt": "Corpo a corpo Acuidade d10+11 fís",
+    "advantages_pt": "atacar, enganar, localizar, orientar-se",
+    "feature": [
+      {
+        "name": "Besta de Carga",
+        "text": "Você pode carregar até três aliados voluntários com você enquanto se movimenta."
+      },
+      {
+        "name": "Ave de Rapina Mortal",
+        "text": "Você pode voar à vontade e se mover até um ponto em alcance distante como parte da sua ação. Quando ataca um alvo na mesma ação após se mover em linha reta até ficar corpo a corpo a ele a partir de alcance próximo ou maior, você pode rolar novamente todos os dados de dano com um resultado menor que sua Proficiência."
+      }
+    ],
+    "filename": "Caçador Aéreo Mítico.md"
+  },
+  {
+    "name_pt": "Explorador Aquático",
+    "tier": "1",
+    "examples_pt": "(Enguia, peixe, polvo etc.)",
+    "trait_bonus_pt": "Agilidade +1",
+    "evasion_bonus_pt": "Evasão +2",
+    "attack_pt": "Corpo a corpo Agilidade d4 fís",
+    "advantages_pt": "mover-se furtivamente, nadar, orientar-se",
+    "feature": [
+      {
+        "name": "Aquático",
+        "text": "Você pode respirar e se movimentar naturalmente embaixo d’água."
+      },
+      {
+        "name": "Frágil",
+        "text": "Ao sofrer dano maior ou superior, você sai da Forma de Fera."
+      }
+    ],
+    "filename": "Explorador Aquático.md"
+  },
+  {
+    "name_pt": "Explorador Ágil",
+    "tier": "1",
+    "examples_pt": "(Camundongo, doninha, raposa etc.)",
+    "trait_bonus_pt": "Agilidade +1",
+    "evasion_bonus_pt": "Evasão +2",
+    "attack_pt": "Corpo a corpo Agilidade d4 fís",
+    "advantages_pt": "enganar, localizar, mover-se furtivamente",
+    "feature": [
+      {
+        "name": "Ágil",
+        "text": "Seu movimento é silencioso e você pode **gastar 1 Ponto de Esperança** para se mover até um ponto distante sem precisar fazer um teste."
+      },
+      {
+        "name": "Frágil",
+        "text": "Ao sofrer dano maior ou superior, você sai da Forma de Fera."
+      }
+    ],
+    "filename": "Explorador Ágil.md"
+  },
+  {
+    "name_pt": "Fera Alada",
+    "tier": "2",
+    "examples_pt": "(Coruja, corvo, gavião etc.)",
+    "trait_bonus_pt": "Acuidade +1",
+    "evasion_bonus_pt": "Evasão +3",
+    "attack_pt": "Corpo a corpo Acuidade d4+2 fís",
+    "advantages_pt": "enganar, intimidar, localizar",
+    "feature": [
+      {
+        "name": "Ossos Ocos",
+        "text": "Você sofre uma penalidade de -2 nos seus limiares de dano."
+      },
+      {
+        "name": "Visão Aérea",
+        "text": "Você pode voar à vontade. Uma vez por descanso, e enquanto estiver no ar, você pode perguntar ao mestre algo sobre a paisagem abaixo sem precisar de teste. Na primeira vez em que um personagem fizer um teste para agir em relação a essa informação, ele o faz com vantagem."
+      }
+    ],
+    "filename": "Fera Alada.md"
+  },
+  {
+    "name_pt": "Fera Aquática Épica",
+    "tier": "4",
+    "examples_pt": "(Baleia, lula-gigante etc.)",
+    "trait_bonus_pt": "Agilidade +3",
+    "evasion_bonus_pt": "Evasão +3",
+    "attack_pt": "Corpo a corpo Agilidade d10+10 fís",
+    "advantages_pt": "intimidar, localizar, proteger, rastrear",
+    "feature": [
+      {
+        "name": "Mestre do Oceano",
+        "text": "Você pode respirar e se movimentar naturalmente debaixo d’água. Quando acerta um ataque contra um alvo corpo a corpo, você pode deixá-lo temporariamente _Imobilizado_."
+      },
+      {
+        "name": "Robusto",
+        "text": "Quando for marcar 1 Ponto de Armadura, role **1d6**. Em um resultado 5 ou mais, reduza a gravidade em um limiar sem marcar Ponto de Armadura."
+      }
+    ],
+    "filename": "Fera Aquática Épica.md"
+  },
+  {
+    "name_pt": "Fera Lendária",
+    "tier": "3",
+    "examples_pt": "(Aprimoramento de 1º patamar)",
+    "trait_bonus_pt": "",
+    "evasion_bonus_pt": "",
+    "attack_pt": "",
+    "advantages_pt": "",
+    "feature": [
+      {
+        "name": "Evoluído",
+        "text": "Escolha uma Forma de Fera de 1º patamar e torne-se uma versão maior e mais poderosa dela. Enquanto estiver nessa forma, você mantém todos os atributos e habilidades da forma original e recebe os seguintes bônus:\n\n- Bônus de +6 em rolagens de dano\n- Bônus de +1 no atributo da forma\n- Bônus de +2 na Evasão"
+      }
+    ],
+    "filename": "Fera Lendária.md"
+  },
+  {
+    "name_pt": "Fera Massiva",
+    "tier": "4",
+    "examples_pt": "(Elefante, mamute, rinoceronte etc.)",
+    "trait_bonus_pt": "Força +3",
+    "evasion_bonus_pt": "Evasão +1",
+    "attack_pt": "Corpo a corpo Força d12+12 fís",
+    "advantages_pt": "correr, intimidar, localizar, proteger",
+    "feature": [
+      {
+        "name": "Besta de Carga",
+        "text": "Você pode carregar até quatro aliados voluntários com você enquanto se movimenta."
+      },
+      {
+        "name": "Demolir",
+        "text": "**Gaste 1 Ponto de Esperança** para se mover até um ponto distante em linha reta e atacar todos os alvos corpo a corpo à linha. Alvos atingidos sofrem **d8+10** de dano físico usando sua Proficiência e ficam temporariamente _Vulneráveis_."
+      },
+      {
+        "name": "Impávido",
+        "text": "Você recebe um bônus de +2 em seus limiares de dano."
+      }
+    ],
+    "filename": "Fera Massiva.md"
+  },
+  {
+    "name_pt": "Fera Mítica",
+    "tier": "4",
+    "examples_pt": "(Aprimoramento de 1º ou 2º patamar)",
+    "trait_bonus_pt": "",
+    "evasion_bonus_pt": "",
+    "attack_pt": "",
+    "advantages_pt": "",
+    "feature": [
+      {
+        "name": "Evoluído",
+        "text": "Escolha uma Forma de Fera de 1º ou 2º patamar e torne-se uma versão maior e mais poderosa dela. Enquanto estiver nessa forma, você mantém os atributos e habilidades da forma original e recebe os seguintes bônus:\n\n- Bônus de +9 em rolagens de dano\n- Bônus de +2 no atributo da forma\n- Bônus de +3 na Evasão\n- Seu dado de dano aumenta em um passo (d6 para d8, d8 para d10 etc.)"
+      }
+    ],
+    "filename": "Fera Mítica.md"
+  },
+  {
+    "name_pt": "Fera Poderosa",
+    "tier": "2",
+    "examples_pt": "(Alce, touro, urso etc.)",
+    "trait_bonus_pt": "Força +3",
+    "evasion_bonus_pt": "Evasão +1",
+    "attack_pt": "Corpo a corpo Força d10+4 fís",
+    "advantages_pt": "intimidar, orientar-se, proteger",
+    "feature": [
+      {
+        "name": "Ataque Violento",
+        "text": "Quando tira 1 em um dado de dano, você pode rolar **1d10** e somar o resultado à rolagem de dano. Além disso, antes de fazer um teste de ataque, você pode **marcar 1 Ponto de Fadiga** para receber um bônus de +1 em sua Proficiência para esse ataque."
+      },
+      {
+        "name": "Couro Espesso",
+        "text": "Você recebe +2 de bônus nos seus limiares de dano."
+      }
+    ],
+    "filename": "Fera Poderosa.md"
+  },
+  {
+    "name_pt": "Grande Fera Alada",
+    "tier": "3",
+    "examples_pt": "(Águia-gigante, falcão etc.)",
+    "trait_bonus_pt": "Acuidade +2",
+    "evasion_bonus_pt": "Evasão +3",
+    "attack_pt": "Corpo a corpo Acuidade d8+6 fís",
+    "advantages_pt": "distrair, enganar, localizar",
+    "feature": [
+      {
+        "name": "Visão Aérea",
+        "text": "Você pode voar à vontade. Uma vez por descanso, e enquanto estiver no ar, você pode perguntar ao mestre algo sobre a paisagem abaixo sem precisar de teste. Na primeira vez em que um personagem fizer um teste para agir em relação a essa informação, ele o faz com vantagem."
+      },
+      {
+        "name": "Besta de Carga",
+        "text": "Você pode carregar até dois aliados voluntários com você enquanto se movimenta."
+      }
+    ],
+    "filename": "Grande Fera Alada.md"
+  },
+  {
+    "name_pt": "Grande Predador",
+    "tier": "3",
+    "examples_pt": "(Lobo-atroz, tigre-dentes-de-sabre, velociraptor etc.)",
+    "trait_bonus_pt": "Força +2",
+    "evasion_bonus_pt": "Evasão +2",
+    "attack_pt": "Corpo a corpo Força d12+8 fís",
+    "advantages_pt": "atacar, correr, mover-se furtivamente",
+    "feature": [
+      {
+        "name": "Besta de Carga",
+        "text": "Você pode carregar até dois aliados voluntários com você enquanto se movimenta."
+      },
+      {
+        "name": "Ataque Voraz",
+        "text": "Quando acerta um ataque em um alvo, você pode **gastar 1 Ponto de Esperança** para deixá-lo temporariamente _Vulnerável_ e receber um bônus de +1 em Proficiência nesse ataque."
+      }
+    ],
+    "filename": "Grande Predador.md"
+  },
+  {
+    "name_pt": "Híbrido Lendário",
+    "tier": "3",
+    "examples_pt": "(Esfinge, grifo etc.)",
+    "trait_bonus_pt": "Força +2",
+    "evasion_bonus_pt": "Evasão +3",
+    "attack_pt": "Corpo a corpo Força d10+8 fís",
+    "advantages_pt": "",
+    "feature": [
+      {
+        "name": "Habilidades Híbridas",
+        "text": "**Marque 1 Ponto de Fadiga adicional** para se transformar nesta criatura. Escolha duas opções quaisquer de Forma de Fera de 1º a 2º patamar. Escolha um total de quatro vantagens e duas habilidades dessas opções."
+      }
+    ],
+    "filename": "Híbrido Lendário.md"
+  },
+  {
+    "name_pt": "Híbrido Mítico",
+    "tier": "4",
+    "examples_pt": "(Cocatriz, mantícora, quimera etc.)",
+    "trait_bonus_pt": "Força +3",
+    "evasion_bonus_pt": "Evasão +2",
+    "attack_pt": "Corpo a corpo Força d12+10 fís",
+    "advantages_pt": "",
+    "feature": [
+      {
+        "name": "Habilidades Híbridas",
+        "text": "**Marque 2 Pontos de Fadiga adicionais** para se transformar nesta criatura. Escolha três opções quaisquer de Forma de Fera de 1º a 3º patamar. Escolha um total de cinco vantagens e três habilidades dessas opções."
+      }
+    ],
+    "filename": "Híbrido Mítico.md"
+  },
+  {
+    "name_pt": "Lagarto Poderoso",
+    "tier": "3",
+    "examples_pt": "(Crocodilo, jacaré, monstro-de-gila etc.)",
+    "trait_bonus_pt": "Instinto +2",
+    "evasion_bonus_pt": "Evasão +1",
+    "attack_pt": "Corpo a corpo Instinto d10+7 fís",
+    "advantages_pt": "atacar, mover-se furtivamente, rastrear",
+    "feature": [
+      {
+        "name": "Armadura Física",
+        "text": "Você recebe um bônus de +3 em seus limiares de dano."
+      },
+      {
+        "name": "Golpe Súbito",
+        "text": "Quando acerta um ataque contra um alvo corpo a corpo, você pode **gastar 1 Ponto de Esperança** para segurá-lo com a mandíbula, deixando-o temporariamente _Imobilizado_ e _Vulnerável_."
+      }
+    ],
+    "filename": "Lagarto Poderoso.md"
+  },
+  {
+    "name_pt": "Lagarto Terrível",
+    "tier": "4",
+    "examples_pt": "(Braquiossauro, tiranossauro etc.)",
+    "trait_bonus_pt": "Força +3",
+    "evasion_bonus_pt": "Evasão +2",
+    "attack_pt": "Corpo a corpo Força d12+10 fís",
+    "advantages_pt": "atacar, enganar, intimidar, rastrear",
+    "feature": [
+      {
+        "name": "Golpes Devastadores",
+        "text": "Quando causa dano grave em um alvo corpo a corpo, você pode **marcar 1 Ponto de Fadiga** para forçá-lo a marcar 1 PV adicional."
+      },
+      {
+        "name": "Disparada Massiva",
+        "text": "Você pode se mover até um ponto em alcance distante sem precisar fazer um teste. Você ignora terreno difícil (a critério do mestre) devido ao seu tamanho."
+      }
+    ],
+    "filename": "Lagarto Terrível.md"
+  },
+  {
+    "name_pt": "Predador Aquático",
+    "tier": "3",
+    "examples_pt": "(Golfinho, orca, tubarão etc.)",
+    "trait_bonus_pt": "Agilidade +2",
+    "evasion_bonus_pt": "Evasão +4",
+    "attack_pt": "Corpo a corpo Agilidade d10+6 fís",
+    "advantages_pt": "atacar, nadar, rastrear",
+    "feature": [
+      {
+        "name": "Aquático",
+        "text": "Você pode respirar e se movimentar naturalmente embaixo d’água."
+      },
+      {
+        "name": "Ataque Voraz",
+        "text": "Quando acerta um ataque em um alvo, você pode **gastar 1 Ponto de Esperança** para deixá-lo temporariamente _Vulnerável_ e receber um bônus de +1 em Proficiência nesse ataque."
+      }
+    ],
+    "filename": "Predador Aquático.md"
+  },
+  {
+    "name_pt": "Predador Furtivo",
+    "tier": "2",
+    "examples_pt": "(Guepardo, leão, onça etc.)",
+    "trait_bonus_pt": "Instinto +1",
+    "evasion_bonus_pt": "Evasão +3",
+    "attack_pt": "Corpo a corpo Instinto d8+6 fís",
+    "advantages_pt": "atacar, escalar, mover-se furtivamente",
+    "feature": [
+      {
+        "name": "Abate",
+        "text": "**Marque 1 Ponto de Fadiga** para se mover até ficar corpo a corpo a um alvo e fazer um teste de ataque contra ele. Em um sucesso, você recebe +2 em sua Proficiência para esse ataque e o alvo deve marcar 1 Ponto de Fadiga."
+      },
+      {
+        "name": "Disparada",
+        "text": "**Gaste 1 Ponto de Esperança** para se mover até um ponto em alcance distante sem precisar fazer um teste."
+      }
+    ],
+    "filename": "Predador Furtivo.md"
+  },
+  {
+    "name_pt": "Predador de Bando",
+    "tier": "1",
+    "examples_pt": "(Coiote, hiena, lobo etc.)",
+    "trait_bonus_pt": "Força +2",
+    "evasion_bonus_pt": "Evasão +1",
+    "attack_pt": "Corpo a corpo Força d8+2 fís",
+    "advantages_pt": "atacar, correr, rastrear",
+    "feature": [
+      {
+        "name": "Caça em Bando",
+        "text": "Quando você acerta um ataque contra o mesmo alvo de um aliado que agiu imediatamente antes de você, some **1d8** à sua rolagem de dano."
+      },
+      {
+        "name": "Golpe Debilitante",
+        "text": "Quando você acerta um ataque contra um alvo corpo a corpo, você pode **marcar 1 Ponto de Fadiga** para torná-lo temporariamente _Vulnerável_."
+      }
+    ],
+    "filename": "Predador de Bando.md"
+  },
+  {
+    "name_pt": "Ruminante Arisco",
+    "tier": "1",
+    "examples_pt": "(Cabra, cervo, gazela etc.)",
+    "trait_bonus_pt": "Agilidade +1",
+    "evasion_bonus_pt": "Evasão +3",
+    "attack_pt": "Corpo a corpo Agilidade d6 fís",
+    "advantages_pt": "correr, mover-se furtivamente, saltar",
+    "feature": [
+      {
+        "name": "Frágil",
+        "text": "Ao sofrer dano maior ou superior, você sai da Forma de Fera."
+      },
+      {
+        "name": "Presa Arisca",
+        "text": "Quando um teste de ataque contra você seria bem-sucedido, você pode **marcar 1 Ponto de Fadiga** para rolar **1d4** e somar o resultado à sua Evasão contra esse ataque."
+      }
+    ],
+    "filename": "Ruminante Arisco.md"
+  },
+  {
+    "name_pt": "Serpente Traiçoeira",
+    "tier": "2",
+    "examples_pt": "(Cascavel, naja, víbora etc.)",
+    "trait_bonus_pt": "Acuidade +1",
+    "evasion_bonus_pt": "Evasão +2",
+    "attack_pt": "Muito próximo Acuidade d8+4 fís",
+    "advantages_pt": "deslizar, enganar, escalar",
+    "feature": [
+      {
+        "name": "Bote Peçonhento",
+        "text": "Faça um ataque contra qualquer número de alvos muito próximos. Em um sucesso, o alvo fica temporariamente _Envenenado_. Uma criatura _Envenenada_ sofre **1d10** de dano físico direto a cada vez que age."
+      },
+      {
+        "name": "Silvo de Alerta",
+        "text": "**Marque 1 Ponto de Fadiga** para forçar qualquer número de alvos corpo a corpo a se afastarem até ficarem muito próximos."
+      }
+    ],
+    "filename": "Serpente Traiçoeira.md"
+  },
+  {
+    "name_pt": "Trotador Robusto",
+    "tier": "2",
+    "examples_pt": "(Camelo, cavalo, zebra etc.)",
+    "trait_bonus_pt": "Agilidade +1",
+    "evasion_bonus_pt": "Evasão +2",
+    "attack_pt": "Corpo a corpo Agilidade d8+1 fís",
+    "advantages_pt": "correr, orientar-se, saltar",
+    "feature": [
+      {
+        "name": "Atropelar",
+        "text": "**Marque 1 Ponto de Fadiga** para se mover até um ponto em alcance próximo em linha reta e atacar todos os alvos corpo a corpo à linha. Alvos atingidos sofrem **d8+1** de dano físico usando sua Proficiência e ficam temporariamente _Vulneráveis_."
+      },
+      {
+        "name": "Besta de Carga",
+        "text": "Você pode carregar até dois aliados voluntários com você enquanto se movimenta."
+      }
+    ],
+    "filename": "Trotador Robusto.md"
+  }
+]

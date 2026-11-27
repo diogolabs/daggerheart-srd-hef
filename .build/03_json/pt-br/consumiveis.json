@@ -1,0 +1,962 @@
+[
+  {
+    "roll": "01",
+    "name_pt": "Poção da Velocidade",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você recebe um bônus de +1 em seu próximo teste de Agilidade.",
+    "source": "LB p.132",
+    "filename": "Poção da Velocidade.md"
+  },
+  {
+    "roll": "02",
+    "name_pt": "Poção do Impulso",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você recebe um bônus de +1 em seu próximo teste de Força.",
+    "source": "LB p.132",
+    "filename": "Poção do Impulso.md"
+  },
+  {
+    "roll": "03",
+    "name_pt": "Poção do Controle",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você recebe um bônus de +1 em seu próximo teste de Acuidade.",
+    "source": "LB p.132",
+    "filename": "Poção do Controle.md"
+  },
+  {
+    "roll": "04",
+    "name_pt": "Poção da Sintonia",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você recebe um bônus de +1 em seu próximo teste de Instinto.",
+    "source": "LB p.132",
+    "filename": "Poção da Sintonia.md"
+  },
+  {
+    "roll": "05",
+    "name_pt": "Poção do Charme",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você recebe um bônus de +1 em seu próximo teste de Presença.",
+    "source": "LB p.132",
+    "filename": "Poção do Charme.md"
+  },
+  {
+    "roll": "06",
+    "name_pt": "Poção da Iluminação",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você recebe um bônus de +1 em seu próximo teste de Conhecimento.",
+    "source": "LB p.132",
+    "filename": "Poção da Iluminação.md"
+  },
+  {
+    "roll": "07",
+    "name_pt": "Poção de Vida Menor",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Recupere 1d4 Pontos de Vida.",
+    "source": "LB p.132",
+    "filename": "Poção de Vida Menor.md"
+  },
+  {
+    "roll": "08",
+    "name_pt": "Poção de Vigor Menor",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Recupere 1d4 Pontos de Fadiga.",
+    "source": "LB p.132",
+    "filename": "Poção de Vigor Menor.md"
+  },
+  {
+    "roll": "09",
+    "name_pt": "Veneno de Presâmia",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode aplicar este veneno a uma arma que causa dano físico para somar 1d6 em sua próxima rolagem de dano com ela.",
+    "source": "LB p.132",
+    "filename": "Veneno de Presâmia.md"
+  },
+  {
+    "roll": "10",
+    "name_pt": "Folhas de Varik",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode comer as folhas para receber 2 Pontos de Esperança.",
+    "source": "LB p.132",
+    "filename": "Folhas de Varik.md"
+  },
+  {
+    "roll": "11",
+    "name_pt": "Frasco de Gota Lunar",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Quando beber o conteúdo deste frasco, você consegue enxergar na escuridão até seu próximo descanso.",
+    "source": "LB p.132",
+    "filename": "Frasco de Gota Lunar.md"
+  },
+  {
+    "roll": "12",
+    "name_pt": "Fragmento Arcano Instável",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode fazer um teste de Acuidade para lançar este fragmento em um grupo distante de adversários. Alvos atingidos sofrem 1d20 de dano mág.",
+    "source": "LB p.132",
+    "filename": "Fragmento Arcano Instável.md"
+  },
+  {
+    "roll": "13",
+    "name_pt": "Poção da Estabilidade",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode fazer um movimento de repouso adicional.",
+    "source": "LB p.132",
+    "filename": "Poção da Estabilidade.md"
+  },
+  {
+    "roll": "14",
+    "name_pt": "Veneno de Presâmia Aprimorado",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode aplicar este veneno a uma arma que causa dano físico para somar 1d8 em sua próxima rolagem de dano com ela.",
+    "source": "LB p.132",
+    "filename": "Veneno de Presâmia Aprimorado.md"
+  },
+  {
+    "roll": "15",
+    "name_pt": "Pó do Estalo",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Marque 1 Ponto de Fadiga para recuperar 1 Ponto de Vida.",
+    "source": "LB p.132",
+    "filename": "Pó do Estalo.md"
+  },
+  {
+    "roll": "16",
+    "name_pt": "Frasco de Fumaça Negra",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Ao ser alvo de um ataque, use este frasco e role um número de d6 igual à sua Agilidade. Some o valor mais alto à sua Evasão contra este ataque.",
+    "source": "LB p.132",
+    "filename": "Frasco de Fumaça Negra.md"
+  },
+  {
+    "roll": "17",
+    "name_pt": "Raiz da Cambalhota",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Coma esta raiz para saltar para um ponto em alcance distante uma vez sem precisar fazer teste.",
+    "source": "LB p.132",
+    "filename": "Raiz da Cambalhota.md"
+  },
+  {
+    "roll": "18",
+    "name_pt": "Molde de Argila",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode gastar 1 Ponto de Esperança para usar esta argila, deixando seu rosto irreconhecível até seu próximo descanso.",
+    "source": "LB p.132",
+    "filename": "Molde de Argila.md"
+  },
+  {
+    "roll": "19",
+    "name_pt": "Poção de Vida",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Recupere 1d4+1 Pontos de Vida.",
+    "source": "LB p.132",
+    "filename": "Poção de Vida.md"
+  },
+  {
+    "roll": "20",
+    "name_pt": "Poção de Vigor",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Recupere 1d4+1 Pontos de Fadiga.",
+    "source": "LB p.132",
+    "filename": "Poção de Vigor.md"
+  },
+  {
+    "roll": "21",
+    "name_pt": "Remendo de Armadura",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Ao usar este item, gaste um número qualquer de Pontos de Esperança e recuperar o mesmo número de PA.",
+    "source": "LB p.132",
+    "filename": "Remendo de Armadura.md"
+  },
+  {
+    "roll": "22",
+    "name_pt": "Unguento de Guelras",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode aplicar este unguento em seu pescoço para respirar sob a água por um número de minutos igual ao seu nível.",
+    "source": "LB p.132",
+    "filename": "Unguento de Guelras.md"
+  },
+  {
+    "roll": "23",
+    "name_pt": "Pergaminho da Cópia",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Ao tocar outro pergaminho com este, você copia perfeitamente os conteúdos do segundo pergaminho. Após ser usado, este pergaminho se torna um pedaço de papel mundano.",
+    "source": "LB p.132",
+    "filename": "Pergaminho da Cópia.md"
+  },
+  {
+    "roll": "24",
+    "name_pt": "Fragmento Arcano Aprimorado",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode fazer um teste de Acuidade para lançar este fragmento em um grupo distante de adversários. Alvos atingidos sofrem 2d20 de dano mág.",
+    "source": "LB p.132",
+    "filename": "Fragmento Arcano Aprimorado.md"
+  },
+  {
+    "roll": "25",
+    "name_pt": "Poção da Velocidade Maior",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você recebe um bônus de +1 em Agilidade até seu próximo descanso.",
+    "source": "LB p.132",
+    "filename": "Poção da Velocidade Maior.md"
+  },
+  {
+    "roll": "26",
+    "name_pt": "Poção do Impulso Maior",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você recebe um bônus de +1 em Força até seu próximo descanso.",
+    "source": "LB p.132",
+    "filename": "Poção do Impulso Maior.md"
+  },
+  {
+    "roll": "27",
+    "name_pt": "Poção do Controle Maior",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você recebe um bônus de +1 em Acuidade até seu próximo descanso.",
+    "source": "LB p.132",
+    "filename": "Poção do Controle Maior.md"
+  },
+  {
+    "roll": "28",
+    "name_pt": "Poção da Sintonia Maior",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você recebe um bônus de +1 em Instinto até seu próximo descanso.",
+    "source": "LB p.132",
+    "filename": "Poção da Sintonia Maior.md"
+  },
+  {
+    "roll": "29",
+    "name_pt": "Poção do Charme Maior",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você recebe um bônus de +1 em Presença até seu próximo descanso.",
+    "source": "LB p.132",
+    "filename": "Poção do Charme Maior.md"
+  },
+  {
+    "roll": "30",
+    "name_pt": "Poção da Iluminação Maior",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você recebe um bônus de +1 em Conhecimento até seu próximo descanso.",
+    "source": "LB p.132",
+    "filename": "Poção da Iluminação Maior.md"
+  },
+  {
+    "roll": "31",
+    "name_pt": "Sangue dos Yorgi",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode beber este sangue para desaparecer do local em que está e imediatamente aparecer em um ponto em alcance muito distante que você consiga ver.",
+    "source": "LB p.132",
+    "filename": "Sangue dos Yorgi.md"
+  },
+  {
+    "roll": "32",
+    "name_pt": "Poção Secreta de Homet",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Após beber esta poção, seu próximo sucesso em um teste de ataque deve ser considerado um sucesso crítico.",
+    "source": "LB p.132",
+    "filename": "Poção Secreta de Homet.md"
+  },
+  {
+    "roll": "33",
+    "name_pt": "Saliva de Espinho-vermelho",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode aplicar esta saliva a uma arma que cause dano físico para acrescentar 1d12 à sua próxima rolagem de dano feita com ela.",
+    "source": "LB p.132",
+    "filename": "Saliva de Espinho-vermelho.md"
+  },
+  {
+    "roll": "34",
+    "name_pt": "Pedra Canalizadora",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode usar esta pedra para pegar uma magia ou grimório da sua reserva, usá-lo uma vez e então devolvê-lo à reserva.",
+    "source": "LB p.132",
+    "filename": "Pedra Canalizadora.md"
+  },
+  {
+    "roll": "35",
+    "name_pt": "Pó Mítico",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode aplicar este pó em uma arma que causa dano mágico para acrescentar 1d12 à sua próxima rolagem de dano feita com ela.",
+    "source": "LB p.132",
+    "filename": "Pó Mítico.md"
+  },
+  {
+    "roll": "36",
+    "name_pt": "Pasta Ácida",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Esta pasta corrói paredes e outras superfícies em meio a clarões de luz.",
+    "source": "LB p.132",
+    "filename": "Pasta Ácida.md"
+  },
+  {
+    "roll": "37",
+    "name_pt": "Fogareiro da Esperança",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Quando você usa este fogareiro, aliados próximos rolam 1d6 ao gastar 1 Ponto de Esperança. Se rolarem 6, eles recebem o efeito da Esperança sem precisar gastá-la. O Fogareiro dura até o final da cena.",
+    "source": "LB p.133",
+    "filename": "Fogareiro da Esperança.md"
+  },
+  {
+    "roll": "38",
+    "name_pt": "Fragmento Arcano Maior",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode fazer um teste de Acuidade para lançar este fragmento em um grupo distante de adversários. Alvos atingidos sofrem 4d20 de dano mág.",
+    "source": "LB p.133",
+    "filename": "Fragmento Arcano Maior.md"
+  },
+  {
+    "roll": "39",
+    "name_pt": "Osso-pena",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Use este osso para controlar sua velocidade de queda por um número de minutos equivalente ao seu nível.",
+    "source": "LB p.133",
+    "filename": "Osso-pena.md"
+  },
+  {
+    "roll": "40",
+    "name_pt": "Círculo do Vazio",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Marque 1 Ponto de Fadiga para criar um espaço anti-magia que se estende até o alcance distante. Nenhuma magia pode ser conjurada nesta área e criaturas dentro dela são imunes a dano mágico.",
+    "source": "LB p.133",
+    "filename": "Círculo do Vazio.md"
+  },
+  {
+    "roll": "41",
+    "name_pt": "Seiva da Árvore do Sol",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Consuma esta seiva e role 1d6. Se tirar 5 ou 6, recupere 2 PV. Se tirar 2 ou 4, recupere 3 PF. Se tirar 1, veja o que existe do outro lado do véu da morte e volte com uma cicatriz.",
+    "source": "LB p.133",
+    "filename": "Seiva da Árvore do Sol.md"
+  },
+  {
+    "roll": "42",
+    "name_pt": "Veneno da Presa Gotejante",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Uma criatura que consumir este veneno sofre 8d10 de dano mágico direto.",
+    "source": "LB p.133",
+    "filename": "Veneno da Presa Gotejante.md"
+  },
+  {
+    "roll": "43",
+    "name_pt": "Poção de Vida Maior",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Recupere 1d4+2 Pontos de Vida.",
+    "source": "LB p.133",
+    "filename": "Poção de Vida Maior.md"
+  },
+  {
+    "roll": "44",
+    "name_pt": "Poção de Vigor Maior",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Recupere 1d4+2 Pontos de Fadiga.",
+    "source": "LB p.133",
+    "filename": "Poção de Vigor Maior.md"
+  },
+  {
+    "roll": "45",
+    "name_pt": "Almíscar do Ogro",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode usar este almíscar para evitar ser rastreado de forma mundana ou mágica até seu próximo descanso.",
+    "source": "LB p.133",
+    "filename": "Almíscar do Ogro.md"
+  },
+  {
+    "roll": "46",
+    "name_pt": "Asas Mágicas",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você recebe asas que o permitem voar por uma quantidade de minutos equivalente ao seu nível.",
+    "source": "LB p.133",
+    "filename": "Asas Mágicas.md"
+  },
+  {
+    "roll": "47",
+    "name_pt": "Jarra de Vozes Perdidas",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode abrir esta jarra para libertar um eco ensurdecedor de vozes por uma quantidade de minutos igual ao seu Instinto. Criaturas distantes não estão preparadas para o som e sofrem 6d8 de dano mágico.",
+    "source": "LB p.133",
+    "filename": "Jarra de Vozes Perdidas.md"
+  },
+  {
+    "roll": "48",
+    "name_pt": "Chá de Erva-dragão",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode beber este chá para lançar um único sopro de fogo. Faça um teste de Instinto contra todos os adversários próximos na sua frente. Alvos atingidos sofrem d20 de dano físico com sua Proficiência.",
+    "source": "LB p.133",
+    "filename": "Chá de Erva-dragão.md"
+  },
+  {
+    "roll": "49",
+    "name_pt": "Semente da Ponte",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Vinhas grossas crescem do local onde você está até um ponto à sua escolha em alcance distante, permitindo que você atravesse; elas se dissipam no seu próximo descanso curto.",
+    "source": "LB p.133",
+    "filename": "Semente da Ponte.md"
+  },
+  {
+    "roll": "50",
+    "name_pt": "Seiva do Sono",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode beber esta poção para ter uma noite inteira de Descanso. Você recupera todos seus PF ao acordar.",
+    "source": "LB p.133",
+    "filename": "Seiva do Sono.md"
+  },
+  {
+    "roll": "51",
+    "name_pt": "Ceia de Xúria",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode comer esta refeição para recuperar todos os seus PV e seus PF, além de receber 1d4 Pontos de Esperança.",
+    "source": "LB p.133",
+    "filename": "Ceia de Xúria.md"
+  },
+  {
+    "roll": "52",
+    "name_pt": "Mel da União",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Este mel pode ser usado para colar objetos permanentemente em outros.",
+    "source": "LB p.133",
+    "filename": "Mel da União.md"
+  },
+  {
+    "roll": "53",
+    "name_pt": "Musgo Doce",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode consumir este musgo durante um descanso para recuperar 1d10 PV ou 1d10 PF.",
+    "source": "LB p.133",
+    "filename": "Musgo Doce.md"
+  },
+  {
+    "roll": "54",
+    "name_pt": "Poção do Encolhimento",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Beba esta poção para reduzir seu tamanho à metade até decidir voltar ao normal ou até seu próximo descanso. Enquanto estiver menor, você recebe um bônus de +2 em Agilidade e -1 em sua Proficiência.",
+    "source": "LB p.133",
+    "filename": "Poção do Encolhimento.md"
+  },
+  {
+    "roll": "55",
+    "name_pt": "Poção do Crescimento",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Beba esta poção para duplicar seu tamanho até decidir voltar ao normal ou até seu próximo descanso. Enquanto estiver maior, você recebe um bônus de +2 em Força e +1 em sua Proficiência.",
+    "source": "LB p.133",
+    "filename": "Poção do Crescimento.md"
+  },
+  {
+    "roll": "56",
+    "name_pt": "Pedra do Conhecimento",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Se você morrer com esta pedra nas mãos, um aliado pode escolher uma das cartas em sua mão e colocá-la na própria mão ou reserva. Após isso, a pedra se esfarela.",
+    "source": "LB p.133",
+    "filename": "Pedra do Conhecimento.md"
+  },
+  {
+    "roll": "57",
+    "name_pt": "Orbe Cegante",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode ativar este orbe para criar um clarão de luz brilhante. Todos os alvos próximos ficam _Vulneráveis_ até marcarem PV.",
+    "source": "LB p.133",
+    "filename": "Orbe Cegante.md"
+  },
+  {
+    "roll": "58",
+    "name_pt": "Chá da Morte",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Após beber este chá, seu próximo sucesso crítico em um ataque mata o alvo instantaneamente. Se não tiver nenhum sucesso crítico até seu próximo descanso longo, você morre.",
+    "source": "LB p.133",
+    "filename": "Chá da Morte.md"
+  },
+  {
+    "roll": "59",
+    "name_pt": "Espelho-Maravilha",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Quando sofre dano, você pode gastar 1 Ponto de Esperança para negar o dano sofrido. Após isso, este espelho se despedaça.",
+    "source": "LB p.133",
+    "filename": "Espelho-Maravilha.md"
+  },
+  {
+    "roll": "60",
+    "name_pt": "Gota Estelar",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode usar esta gota estelar para invocar uma tempestade de cometas, que causam 8d20 de dano físico a todos os alvos em alcance muito distante.",
+    "source": "LB p.133",
+    "filename": "Gota Estelar.md"
+  },
+  {
+    "roll": "01",
+    "name_pt": "Vela Protetora",
+    "set_pt": "Adicionais",
+    "description_pt": "Acenda esta vela para preencher a área próxima com um halo de luz. Uma criatura fora do halo não pode entrar nele se tiver más intenções com relação a uma criatura dentro dele. A vela queima por uma hora.",
+    "source": "EM p.57",
+    "filename": "Vela Protetora.md"
+  },
+  {
+    "roll": "02",
+    "name_pt": "Pó Iridiano",
+    "set_pt": "Adicionais",
+    "description_pt": "Este pó multicolorido gruda em tudo e impede que criaturas cobertas por ele fiquem _Escondidas_.",
+    "source": "EM p.57",
+    "filename": "Pó Iridiano.md"
+  },
+  {
+    "roll": "03",
+    "name_pt": "Semente Verglasiana",
+    "set_pt": "Adicionais",
+    "description_pt": "Use esta lasca de gelo para congelar instantaneamente uma área de água até os limites do alcance próximo.",
+    "source": "EM p.57",
+    "filename": "Semente Verglasiana.md"
+  },
+  {
+    "roll": "04",
+    "name_pt": "Bezoar do Copeiro",
+    "set_pt": "Adicionais",
+    "description_pt": "Se comer este bezoar, você se torna imune a venenos até seu próximo descanso longo.",
+    "source": "EM p.57",
+    "filename": "Bezoar do Copeiro.md"
+  },
+  {
+    "roll": "05",
+    "name_pt": "Poção do Manto de Musgo",
+    "set_pt": "Adicionais",
+    "description_pt": "Beba este chá para se misturar perfeitamente em ambientes naturais até seu próximo descanso.",
+    "source": "EM p.57",
+    "filename": "Poção do Manto de Musgo.md"
+  },
+  {
+    "roll": "06",
+    "name_pt": "Pastilha do Pássaro-Lira",
+    "set_pt": "Adicionais",
+    "description_pt": "Dissolva este losango na boca para imitar perfeitamente qualquer voz que você já tenha ouvido. Este efeito dura até o fim da cena.",
+    "source": "EM p.57",
+    "filename": "Pastilha do Pássaro-Lira.md"
+  },
+  {
+    "roll": "07",
+    "name_pt": "Frasco de Queda Suave",
+    "set_pt": "Adicionais",
+    "description_pt": "Beba esta poção para ignorar dano de queda pelos próximos 10 minutos.",
+    "source": "EM p.57",
+    "filename": "Frasco de Queda Suave.md"
+  },
+  {
+    "roll": "08",
+    "name_pt": "Saliva Quimérica",
+    "set_pt": "Adicionais",
+    "description_pt": "Aplique essa saliva em uma arma que causa dano físico, esse dano vira mágico até seu próximo descanso.",
+    "source": "EM p.57",
+    "filename": "Saliva Quimérica.md"
+  },
+  {
+    "roll": "09",
+    "name_pt": "Pacote de Poeira Espacial",
+    "set_pt": "Adicionais",
+    "description_pt": "Essa poeira faz qualquer coisa coberta por ela se tornar mais leve que o ar. Um pacote contém poeira suficiente para cobrir o conteúdo de uma cesta de piquenique. Os efeitos duram uma hora.",
+    "source": "EM p.57",
+    "filename": "Pacote de Poeira Espacial.md"
+  },
+  {
+    "roll": "10",
+    "name_pt": "Erva de Fumo",
+    "set_pt": "Adicionais",
+    "description_pt": "Ao Reduzir Fadiga num descanso curto, você pode fumar esta folha não intoxicante para recuperar +1 PF. Quaisquer outros personagens que tenham escolhido Reduzir Fadiga também recebem esse benefício.",
+    "source": "EM p.57",
+    "filename": "Erva de Fumo.md"
+  },
+  {
+    "roll": "11",
+    "name_pt": "Pó de Vidência da Morte",
+    "set_pt": "Adicionais",
+    "description_pt": "Salpique este pó sobre um cadáver que morreu recentemente para conjurar uma reprise espectral do último minuto de vida dele.",
+    "source": "EM p.57",
+    "filename": "Pó de Vidência da Morte.md"
+  },
+  {
+    "roll": "12",
+    "name_pt": "Sal do Matador",
+    "set_pt": "Adicionais",
+    "description_pt": "Espalhe este sal em uma linha ao longo de peitoris de janelas ou soleiras de portas. Até que essa linha seja rompida, ela é uma barreira mágica intransponível para mortos-vivos.",
+    "source": "EM p.57",
+    "filename": "Sal do Matador.md"
+  },
+  {
+    "roll": "13",
+    "name_pt": "Leite de Iacamelo",
+    "set_pt": "Adicionais",
+    "description_pt": "Após consumir este leite, você recupera 1 PV adicional na próxima vez que recuperar 1 PV ou mais.",
+    "source": "EM p.57",
+    "filename": "Leite de Iacamelo.md"
+  },
+  {
+    "roll": "14",
+    "name_pt": "Cogumelo Luminescente",
+    "set_pt": "Adicionais",
+    "description_pt": "Pique este cogumelo em pedaços para que ele emita um brilho azul até seu próximo descanso longo.",
+    "source": "EM p.57",
+    "filename": "Cogumelo Luminescente.md"
+  },
+  {
+    "roll": "15",
+    "name_pt": "Óleo de Lodo Vermelho",
+    "set_pt": "Adicionais",
+    "description_pt": "Envolva sua arma com este óleo. O próximo ataque que você acertar usando ela causa +1d8 de dano mágico e deixa o alvo temporariamente _Incendiado_. Enquanto estiver _Incendiado_, o alvo sofre 1d4 pontos de dano mágico sempre que é posto em foco.",
+    "source": "EM p.57",
+    "filename": "Óleo de Lodo Vermelho.md"
+  },
+  {
+    "roll": "16",
+    "name_pt": "Barraca Instantânea",
+    "set_pt": "Adicionais",
+    "description_pt": "Desdobre esta pequena caixa mecânica em uma barraca de acampamento grande o suficiente para abrigar seis pessoas com segurança. A barraca desmorona no final de seu próximo descanso longo.",
+    "source": "EM p.57",
+    "filename": "Barraca Instantânea.md"
+  },
+  {
+    "roll": "17",
+    "name_pt": "Patas de Aranha",
+    "set_pt": "Adicionais",
+    "description_pt": "Coma estas patas de aranha para conseguir caminhar nas paredes até seu próximo descanso.",
+    "source": "EM p.57",
+    "filename": "Patas de Aranha.md"
+  },
+  {
+    "roll": "18",
+    "name_pt": "Garrafa de Névoa Ciscana",
+    "set_pt": "Adicionais",
+    "description_pt": "Quebre esta garrafa para preencher a área próxima com uma névoa mágica. Uma criatura que entrar na névoa recupera 1 PF e fica _Escondida_.",
+    "source": "EM p.57",
+    "filename": "Garrafa de Névoa Ciscana.md"
+  },
+  {
+    "roll": "19",
+    "name_pt": "Semente Explode-Espinho",
+    "set_pt": "Adicionais",
+    "description_pt": "Arremesse esta semente em um ponto que você possa ver. Ela explode em um emaranhado de videiras constritoras que _Imobiliza_ temporariamente todas as criaturas em alcance próximo daquele ponto.",
+    "source": "EM p.57",
+    "filename": "Semente Explode-Espinho.md"
+  },
+  {
+    "roll": "20",
+    "name_pt": "Espírito Engarrafado",
+    "set_pt": "Adicionais",
+    "description_pt": "Ao marcar seu último Ponto de Vida, esta garrafa se estilhaça para liberar o espírito no interior. O espírito recupera todos os seus PV antes de desaparecer do Plano Mortal.",
+    "source": "EM p.58",
+    "filename": "Espírito Engarrafado.md"
+  },
+  {
+    "roll": "21",
+    "name_pt": "Bomba Gravitacional",
+    "set_pt": "Adicionais",
+    "description_pt": "Arremesse esta esfera mecânica do tamanho de um pêssego num ponto em alcance distante. Ela implode e puxa todas as criaturas e objetos próximos para pontos em alcance corpo a corpo dela.",
+    "source": "EM p.58",
+    "filename": "Bomba Gravitacional.md"
+  },
+  {
+    "roll": "22",
+    "name_pt": "Semente Florfoqueira",
+    "set_pt": "Adicionais",
+    "description_pt": "Plante esta semente no solo. Ela cresce instantaneamente como uma pequena flor que registra tudo o que ouve por até uma semana. Quando arrancada do solo, a flor recita o que gravou e murcha em seguida.",
+    "source": "EM p.58",
+    "filename": "Semente Florfoqueira.md"
+  },
+  {
+    "roll": "23",
+    "name_pt": "Ficha do Deslocamento",
+    "set_pt": "Adicionais",
+    "description_pt": "Coma esta ficha para conjurar duas ilusões de si mesmo que você pode controlar. Cada ilusão permanece até sofrer dano ou até seu próximo descanso.",
+    "source": "EM p.58",
+    "filename": "Ficha do Deslocamento.md"
+  },
+  {
+    "roll": "24",
+    "name_pt": "Pó de Malebruxa Noturna",
+    "set_pt": "Adicionais",
+    "description_pt": "Sopre este pó no rosto de um adversário para evitar que ele recupere PF até seu próximo descanso longo.",
+    "source": "EM p.58",
+    "filename": "Pó de Malebruxa Noturna.md"
+  },
+  {
+    "roll": "25",
+    "name_pt": "Linha Autocosturante",
+    "set_pt": "Adicionais",
+    "description_pt": "Use esta linha para recuperar 1 Ponto de Vida ou 2 Pontos de Armadura.",
+    "source": "EM p.58",
+    "filename": "Linha Autocosturante.md"
+  },
+  {
+    "roll": "26",
+    "name_pt": "Tijolo da Sorte do Pedreiro",
+    "set_pt": "Adicionais",
+    "description_pt": "Ao arremessar este tijolo cinza no chão, ele imediatamente se transforma em uma parede de pedra sólida com 1,5m de altura, 3m de largura e 1,5m de profundidade.",
+    "source": "EM p.58",
+    "filename": "Tijolo da Sorte do Pedreiro.md"
+  },
+  {
+    "roll": "27",
+    "name_pt": "Poção Mnemônica",
+    "set_pt": "Adicionais",
+    "description_pt": "Beba esta poção para usar uma Experiência sem gastar Pontos de Esperança.",
+    "source": "EM p.58",
+    "filename": "Poção Mnemônica.md"
+  },
+  {
+    "roll": "28",
+    "name_pt": "Bálsamo da Salamandra",
+    "set_pt": "Adicionais",
+    "description_pt": "Aplique este bálsamo em sua pele para se tornar imune a calor até o próximo descanso.",
+    "source": "EM p.58",
+    "filename": "Bálsamo da Salamandra.md"
+  },
+  {
+    "roll": "29",
+    "name_pt": "Óleo de Lodo Verde",
+    "set_pt": "Adicionais",
+    "description_pt": "Envolva sua arma com este óleo. O próximo ataque que você acertar usando ela causa +1d8 de dano mágico e deixa o alvo temporariamente _Corroído_. Alvos _Corroídos_ sofrem -2 em seus limiares de dano.",
+    "source": "EM p.58",
+    "filename": "Óleo de Lodo Verde.md"
+  },
+  {
+    "roll": "30",
+    "name_pt": "Orbe Solar",
+    "set_pt": "Adicionais",
+    "description_pt": "Quebre este orbe para fazer a área muito distante parecer um dia ensolarado pelas próximas 24h.",
+    "source": "EM p.58",
+    "filename": "Orbe Solar.md"
+  },
+  {
+    "roll": "31",
+    "name_pt": "Orbe Lunar",
+    "set_pt": "Adicionais",
+    "description_pt": "Quebre este orbe para fazer a área muito distante parecer uma noite de luar pelas próximas 24h.",
+    "source": "EM p.58",
+    "filename": "Orbe Lunar.md"
+  },
+  {
+    "roll": "32",
+    "name_pt": "Frasco de Midas",
+    "set_pt": "Adicionais",
+    "description_pt": "Despeje o líquido alquímico deste pequeno frasco sobre um item mundano para transmutá-lo instantaneamente em um punhado de ouro.",
+    "source": "EM p.58",
+    "filename": "Frasco de Midas.md"
+  },
+  {
+    "roll": "33",
+    "name_pt": "Cajado da Reversão",
+    "set_pt": "Adicionais",
+    "description_pt": "Quebre este cajado contra o chão para reverter uma transformação ou efeito mágico em alcance distante.",
+    "source": "EM p.58",
+    "filename": "Cajado da Reversão.md"
+  },
+  {
+    "roll": "34",
+    "name_pt": "Bebida do Berserker",
+    "set_pt": "Adicionais",
+    "description_pt": "Ao beber este líquido, você recebe um bônus em Força e sofre uma penalidade em Conhecimento e Astúcia, todos equivalentes ao seu Instinto (mínimo de 1). Este efeito dura até você fazer um movimento de morte ou até seu próximo descanso.",
+    "source": "EM p.58",
+    "filename": "Bebida do Berserker.md"
+  },
+  {
+    "roll": "35",
+    "name_pt": "Lasca de Brasita",
+    "set_pt": "Adicionais",
+    "description_pt": "Escolha um ponto em alcance distante. Todos os alvos próximos do ponto escolhido devem passar num teste de reação (16) ou sofrem 3d6 de dano mágico e ficam temporariamente _Em Chamas_. Alvos _Em Chamas_ devem rolar 1d4 sempre que fizerem um teste. Se rolar 1, ele marca 1 PV. Se rolar 4, encerra a condição _Em Chamas_.",
+    "source": "EM p.58",
+    "filename": "Lasca de Brasita.md"
+  },
+  {
+    "roll": "36",
+    "name_pt": "Lasca de Articita",
+    "set_pt": "Adicionais",
+    "description_pt": "Escolha um ponto em alcance distante. Todos os alvos próximos do ponto escolhido devem passar num teste de reação (16) ou sofrem 3d6 de dano mágico e ficam temporariamente _Imobilizados_ por gelo.",
+    "source": "EM p.58",
+    "filename": "Lasca de Articita.md"
+  },
+  {
+    "roll": "37",
+    "name_pt": "Lasca de Fulgurito",
+    "set_pt": "Adicionais",
+    "description_pt": "Escolha um ponto em alcance distante. Todos os alvos próximos do ponto escolhido devem passar num teste de reação (16) ou sofrem 3d6 de dano mágico e marcam 1d4 PF quando um raio estala na área.",
+    "source": "EM p.58",
+    "filename": "Lasca de Fulgurito.md"
+  },
+  {
+    "roll": "38",
+    "name_pt": "Xarope do Demiurgo",
+    "set_pt": "Adicionais",
+    "description_pt": "Beba este xarope para receber +1 em sua Proficiência para o próximo teste de ataque que você acertar.",
+    "source": "EM p.58",
+    "filename": "Xarope do Demiurgo.md"
+  },
+  {
+    "roll": "39",
+    "name_pt": "Chá de Garra de Galeto",
+    "set_pt": "Adicionais",
+    "description_pt": "Beba este chá para recuperar suas habilidades como se tivesse feito um descanso longo.",
+    "source": "EM p.58",
+    "filename": "Chá de Garra de Galeto.md"
+  },
+  {
+    "roll": "40",
+    "name_pt": "Poção da Vigilância",
+    "set_pt": "Adicionais",
+    "description_pt": "Beba esta poção para receber +1 em sua Evasão até marcar 1 Ponto de Vida.",
+    "source": "EM p.58",
+    "filename": "Poção da Vigilância.md"
+  },
+  {
+    "roll": "41",
+    "name_pt": "Poção da Cacofonia",
+    "set_pt": "Adicionais",
+    "description_pt": "Ao beber esta poção, qualquer coisa que você diga ou faça na próxima hora se torna impossível para uma testemunha contar. Quaisquer tentativas que ela faça para comunicar o que viu, ouviu e/ou sentiu parecerão confusas ou sem sentido.",
+    "source": "EM p.58",
+    "filename": "Poção da Cacofonia.md"
+  },
+  {
+    "roll": "42",
+    "name_pt": "Hidromel do Pesadelo",
+    "set_pt": "Adicionais",
+    "description_pt": "Beba esta poção para descobrir o medo mais profundo da próxima pessoa com quem você fizer contato visual. Ao fazer isso, o mestre recebe 1 Ponto de Medo.",
+    "source": "EM p.58",
+    "filename": "Hidromel do Pesadelo.md"
+  },
+  {
+    "roll": "43",
+    "name_pt": "Estaca da Abjuração",
+    "set_pt": "Adicionais",
+    "description_pt": "Crave esta estaca no chão e faça uma declaração. Até seu próximo descanso, criaturas distantes da estaca que transgredirem essa declaração devem marcar 1 Ponto de Fadiga. A estaca dura até seu próximo descanso, quando ela se quebra e perde seu efeito.",
+    "source": "EM p.58",
+    "filename": "Estaca da Abjuração.md"
+  },
+  {
+    "roll": "44",
+    "name_pt": "Sudário do Psicopompo",
+    "set_pt": "Adicionais",
+    "description_pt": "Ponha este sudário sobre o cadáver de uma criatura que morreu recentemente. O espírito dela entra no sudário e vira um assistente espectral até o próximo nascer do sol, quando ele atravessa o véu da morte e leva o sudário consigo.",
+    "source": "EM p.58",
+    "filename": "Sudário do Psicopompo.md"
+  },
+  {
+    "roll": "45",
+    "name_pt": "Frasco de Tinta das Profundezas",
+    "set_pt": "Adicionais",
+    "description_pt": "Beba a tinta deste frasco para se transformar em um cefalópode aproximadamente do seu tamanho pela próxima hora. Você recebe uma pele de aspecto borrachudo, ossos macios, a capacidade de respirar debaixo d'água e novos membros (até ter um total de oito).",
+    "source": "EM p.58",
+    "filename": "Frasco de Tinta das Profundezas.md"
+  },
+  {
+    "roll": "46",
+    "name_pt": "Tônico de Leitura Mental",
+    "set_pt": "Adicionais",
+    "description_pt": "Ao beber este tônico, a única coisa que você poderá ouvir até seu próximo descanso são os pensamentos superficiais das criaturas muito próximas.",
+    "source": "EM p.58",
+    "filename": "Tônico de Leitura Mental.md"
+  },
+  {
+    "roll": "47",
+    "name_pt": "Poção da Invisibilidade",
+    "set_pt": "Adicionais",
+    "description_pt": "Você fica _Escondido_ até seu próximo descanso ou até causar dano a outra criatura.",
+    "source": "EM p.58",
+    "filename": "Poção da Invisibilidade.md"
+  },
+  {
+    "roll": "48",
+    "name_pt": "Soro do Formigueiro",
+    "set_pt": "Adicionais",
+    "description_pt": "Beba esta poção para se tornar um enxame de 16 milhões de formigas até o fim da cena. Você mantém e tem acesso a todos os seus equipamentos, itens e recursos.",
+    "source": "EM p.58",
+    "filename": "Soro do Formigueiro.md"
+  },
+  {
+    "roll": "49",
+    "name_pt": "Bálsamo da Pele de Aço",
+    "set_pt": "Adicionais",
+    "description_pt": "Aplique este bálsamo em sua pele para receber um bônus em seus limiares de dano igual ao seu patamar até o fim da cena.",
+    "source": "EM p.58",
+    "filename": "Bálsamo da Pele de Aço.md"
+  },
+  {
+    "roll": "50",
+    "name_pt": "Toranja da Cria Divina",
+    "set_pt": "Adicionais",
+    "description_pt": "Coma esta fruta cítrica para recuperar todos os seus Pontos de Vida e Pontos de Fadiga.",
+    "source": "EM p.59",
+    "filename": "Toranja da Cria Divina.md"
+  },
+  {
+    "roll": "51",
+    "name_pt": "Poção Pele de Cobra",
+    "set_pt": "Adicionais",
+    "description_pt": "Beba esta poção para remover sua camada externa de pele e curar uma cicatriz.",
+    "source": "EM p.59",
+    "filename": "Poção Pele de Cobra.md"
+  },
+  {
+    "roll": "52",
+    "name_pt": "Alma de Conjurador",
+    "set_pt": "Adicionais",
+    "description_pt": "Ao liberar esta alma aprisionada, você pode conjurar um feitiço de uma carta em sua reserva como se estivesse em sua mão. Isso não funciona com cartas que foram postas na reserva permanentemente.",
+    "source": "EM p.59",
+    "filename": "Alma de Conjurador.md"
+  },
+  {
+    "roll": "53",
+    "name_pt": "Lâmina Quintessencial",
+    "set_pt": "Adicionais",
+    "description_pt": "Use esta lâmina mágica para cortar um vínculo mágico ou metafísico, como um encantamento, contrato, amarra mágica ou juramento divino. Ao fazer isso, esta lâmina se estilhaça.",
+    "source": "EM p.59",
+    "filename": "Lâmina Quintessencial.md"
+  },
+  {
+    "roll": "54",
+    "name_pt": "Máscara da Persona Ecoada",
+    "set_pt": "Adicionais",
+    "description_pt": "Use esta máscara na próxima vez que subir de nível para trocar os valores de qualquer um de seus atributos. Ao fazer isso, a máscara se torna seu rosto permanentemente.",
+    "source": "EM p.59",
+    "filename": "Máscara da Persona Ecoada.md"
+  },
+  {
+    "roll": "55",
+    "name_pt": "Sino da Necromontaria",
+    "set_pt": "Adicionais",
+    "description_pt": "Este sino enferrujado e que não emite som pode ser quebrado contra o chão para invocar um corcel esquelético que surge da terra e serve a você até o próximo nascer do sol.",
+    "source": "EM p.59",
+    "filename": "Sino da Necromontaria.md"
+  },
+  {
+    "roll": "56",
+    "name_pt": "Dracomanto",
+    "set_pt": "Adicionais",
+    "description_pt": "Vista este antigo manto encantado de couro de dragão para receber características dracônicas até o fim da cena, quando ele se desfaz. Até lá, você pode voar e recebe +5 em seus limites de dano e +1 na Proficiência.",
+    "source": "EM p.59",
+    "filename": "Dracomanto.md"
+  },
+  {
+    "roll": "57",
+    "name_pt": "Cofrinho do Apostador",
+    "set_pt": "Adicionais",
+    "description_pt": "Gaste qualquer quantidade de punhados de ouro depositando-os na fenda deste pote de cerâmica em forma de porco. Ao arremessar o pote num ponto em alcance distante, ele explode e causa 1d20 de dano mágico para cada punhado de ouro gasto a todas as criaturas próximas. Todo o ouro no interior é destruído.",
+    "source": "EM p.59",
+    "filename": "Cofrinho do Apostador.md"
+  },
+  {
+    "roll": "58",
+    "name_pt": "Tônico do Coração de Leão",
+    "set_pt": "Adicionais",
+    "description_pt": "Beba este tônico para receber +1 em sua Proficiência até a próxima vez que rolar com Medo.",
+    "source": "EM p.59",
+    "filename": "Tônico do Coração de Leão.md"
+  },
+  {
+    "roll": "59",
+    "name_pt": "Lágrimas do Herói Imortal",
+    "set_pt": "Adicionais",
+    "description_pt": "Ao beber esta poção, a morte não pode tocar você até seu próximo descanso longo. Ao marcar seu último PV, em vez de fazer um movimento de morte, você faz um último teste antes de cair num sono sem sonhos até que um aliado use o movimento de repouso Tratar Feridas para recuperar os PV que você perdeu.",
+    "source": "EM p.59",
+    "filename": "Lágrimas do Herói Imortal.md"
+  },
+  {
+    "roll": "60",
+    "name_pt": "Poção Passopluma",
+    "set_pt": "Adicionais",
+    "description_pt": "Beba esta poção para fazer com que pequenas asas brotem de seus tornozelos, concedendo um bônus em sua Evasão equivalente a seu patamar até seu próximo descanso.",
+    "source": "EM p.59",
+    "filename": "Poção Passopluma.md"
+  }
+]

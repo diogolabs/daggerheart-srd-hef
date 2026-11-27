@@ -1,0 +1,962 @@
+[
+  {
+    "roll": "01",
+    "name_pt": "Saco de Dormir de Qualidade",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Durante o repouso, você automaticamente recupera 1 Ponto de Fadiga.",
+    "source": "LB p.129",
+    "filename": "Saco de Dormir de Qualidade.md"
+  },
+  {
+    "roll": "02",
+    "name_pt": "Apito-flauta",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Este apito artesanal tem um som bastante marcante. Quando assoprado, seu timbre estridente pode ser ouvido em um raio de 1 km e meio.",
+    "source": "LB p.129",
+    "filename": "Apito-flauta.md"
+  },
+  {
+    "roll": "03",
+    "name_pt": "Aljava de Carga",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Quando acertar um ataque feito com uma flecha que estava nesta aljava, você recebe um bônus na rolagem de dano igual ao seu patamar.",
+    "source": "LB p.129",
+    "filename": "Aljava de Carga.md"
+  },
+  {
+    "roll": "04",
+    "name_pt": "Tocha de Alistair",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode acender esta tocha mágica sempre que desejar. A luz das chamas preenche um espaço muito maior do que deveria, o suficiente para iluminar uma caverna como se fosse dia dentro dela.",
+    "source": "LB p.129",
+    "filename": "Tocha de Alistair.md"
+  },
+  {
+    "roll": "05",
+    "name_pt": "Orbes da Comunicação",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Criaturas segurando esse par de orbes podem se comunicar independentemente da distância que estejam uma da outra.",
+    "source": "LB p.129",
+    "filename": "Orbes da Comunicação.md"
+  },
+  {
+    "roll": "06",
+    "name_pt": "Algemas",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Um par de algemas com uma chave.",
+    "source": "LB p.129",
+    "filename": "Algemas.md"
+  },
+  {
+    "roll": "07",
+    "name_pt": "Capa Arcana",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Se tiver um atributo de conjuração, a criatura usando esta capa pode ajustar sua cor, textura e tamanho.",
+    "source": "LB p.129",
+    "filename": "Capa Arcana.md"
+  },
+  {
+    "roll": "08",
+    "name_pt": "Rede Trançada",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode fazer um teste de Acuidade usando esta rede para prender uma criatura pequena. Um alvo preso pode escapar passando em um teste de ataque (16).",
+    "source": "LB p.129",
+    "filename": "Rede Trançada.md"
+  },
+  {
+    "roll": "09",
+    "name_pt": "Jarro de Fogo",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Derramar o líquido estranho deste jarro produz fogo imediatamente. Ele recarrega a cada descanso longo.",
+    "source": "LB p.129",
+    "filename": "Jarro de Fogo.md"
+  },
+  {
+    "roll": "10",
+    "name_pt": "Cajado Suspenso",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Este cajado achatado está entalhado com runas. Quando ativado, ele fica imediatamente suspenso no ar. Até que seja desativado, ele não faz o menor movimento, não respeita as regras da realidade e não sai do lugar.",
+    "source": "LB p.129",
+    "filename": "Cajado Suspenso.md"
+  },
+  {
+    "roll": "11",
+    "name_pt": "Pedra do Glamour",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Use esta pedra pequena para gravar a aparência de uma pessoa que você pode ver. Gaste 1 Ponto de Esperança para, como uma ilusão, recriar esta aparência magicamente em seu corpo.",
+    "source": "LB p.129",
+    "filename": "Pedra do Glamour.md"
+  },
+  {
+    "roll": "12",
+    "name_pt": "Baú Vazio",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Este baú mágico aparenta estar vazio. Após dizer uma palavra ou ação específica para abrir o baú, você consegue ver os objetos que estão armazenados nele.",
+    "source": "LB p.129",
+    "filename": "Baú Vazio.md"
+  },
+  {
+    "roll": "13",
+    "name_pt": "Caixinha do Companheiro",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Esta caixinha pode abrigar um companheiro animal pequeno. Enquanto o companheiro estiver lá dentro, tanto ele quanto a caixinha são imunes a todos os tipos de dano e a quaisquer efeitos prejudiciais.",
+    "source": "LB p.129",
+    "filename": "Caixinha do Companheiro.md"
+  },
+  {
+    "roll": "14",
+    "name_pt": "Flechas Perfurantes",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "3 vezes por descanso, ao acertar um ataque com uma destas flechas, você pode somar sua Proficiência à rolagem de dano.",
+    "source": "LB p.129",
+    "filename": "Flechas Perfurantes.md"
+  },
+  {
+    "roll": "15",
+    "name_pt": "Pedra da Resiliência",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Incruste esta pedra em uma armadura que ainda não tenha uma habilidade; ela recebe a habilidade abaixo. **_Resiliente:_** antes de marcar seu último Ponto de Armadura, role 1d6. Em um resultado 6, reduza a gravidade do dano em 1 limiar sem marcar 1 PA.",
+    "source": "LB p.129",
+    "filename": "Pedra da Resiliência.md"
+  },
+  {
+    "roll": "16",
+    "name_pt": "Chave Mestra",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Ao usar esta chave para abrir uma porta trancada, você faz o teste de Acuidade com vantagem.",
+    "source": "LB p.129",
+    "filename": "Chave Mestra.md"
+  },
+  {
+    "roll": "17",
+    "name_pt": "Prisma Arcano",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Ative este prisma em um local à sua escolha. Aliados próximos dele recebem um bônus de +1 em seus testes de conjuração. Enquanto estiver ativo, o prisma não pode ser movido. Uma vez desativado, você não pode ativar o prisma novamente até o próximo descanso longo.",
+    "source": "LB p.129",
+    "filename": "Prisma Arcano.md"
+  },
+  {
+    "roll": "18",
+    "name_pt": "Receita de Poção de Vigor Menor",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Como um movimento de repouso, você pode usar o osso de uma criatura para criar uma Poção de Vigor Menor.",
+    "source": "LB p.129",
+    "filename": "Receita de Poção de Vigor Menor.md"
+  },
+  {
+    "roll": "19",
+    "name_pt": "Receita de Poção de Vida Menor",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Como um movimento de repouso, você pode usar um frasco de sangue para criar uma Poção de Vida Menor.",
+    "source": "LB p.129",
+    "filename": "Receita de Poção de Vida Menor.md"
+  },
+  {
+    "roll": "20",
+    "name_pt": "Bússolas Harmônicas",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Duas bússolas que sempre apontam uma na direção da outra, não importa a distância entre elas.",
+    "source": "LB p.130",
+    "filename": "Bússolas Harmônicas.md"
+  },
+  {
+    "roll": "21",
+    "name_pt": "Espírito Sussurrante",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Este espírito menor se acomoda na curva do seu canal auditivo, sussurrando conselhos úteis durante o combate. Uma vez por descanso curto, você pode fazer um teste de ataque com vantagem.",
+    "source": "LB p.130",
+    "filename": "Espírito Sussurrante.md"
+  },
+  {
+    "roll": "22",
+    "name_pt": "Luvas-lagartixa",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode escalar superfícies verticais e andar no teto.",
+    "source": "LB p.130",
+    "filename": "Luvas-lagartixa.md"
+  },
+  {
+    "roll": "23",
+    "name_pt": "Arquivo Infausto",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Anote o nome, descrição e detalhes de até três criaturas hostis dentro deste livro. Você recebe um bônus de +1 em seus testes contra essas criaturas.",
+    "source": "LB p.130",
+    "filename": "Arquivo Infausto.md"
+  },
+  {
+    "roll": "24",
+    "name_pt": "Receita de Frasco de Fumaça Negra",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Como movimento de repouso, você pode marcar 1 Ponto de Fadiga para criar um Frasco de Fumaça Negra.",
+    "source": "LB p.130",
+    "filename": "Receita de Frasco de Fumaça Negra.md"
+  },
+  {
+    "roll": "25",
+    "name_pt": "Pedra da Brutalidade",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Incruste esta pedra em uma arma que ainda não tem uma habilidade; ela recebe a habilidade abaixo. **_Brutal:_** quando rolar o valor máximo em um dado de dano, role +1 dado de dano.",
+    "source": "LB p.130",
+    "filename": "Pedra da Brutalidade.md"
+  },
+  {
+    "roll": "26",
+    "name_pt": "Pedra do Poder",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Incruste esta pedra em uma arma que ainda não tem uma habilidade; ela recebe a habilidade abaixo. **_Poderosa:_** ao acertar um ataque, role +1 dado de dano e descarte o de resultado mais baixo.",
+    "source": "LB p.130",
+    "filename": "Pedra do Poder.md"
+  },
+  {
+    "roll": "27",
+    "name_pt": "Paraquedas",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Quando estiver caindo, marque 1 Ponto de Fadiga para usar este item e planar em segurança até o chão.",
+    "source": "LB p.130",
+    "filename": "Paraquedas.md"
+  },
+  {
+    "roll": "28",
+    "name_pt": "Anel do Silêncio",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Gaste 1 Ponto de Esperança para ativar este anel. Seus passos não emitem sons até seu próximo descanso.",
+    "source": "LB p.130",
+    "filename": "Anel do Silêncio.md"
+  },
+  {
+    "roll": "29",
+    "name_pt": "Pingente Tranquilizante",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Quando estiver prestes a marcar seu último PF, role 1d6. Se rolar 5 ou mais, você não precisa marcá-lo.",
+    "source": "LB p.130",
+    "filename": "Pingente Tranquilizante.md"
+  },
+  {
+    "roll": "30",
+    "name_pt": "Frasco Duplo",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Este frasco pode conter dois líquidos diferentes. Alterne entre eles ativando um pequeno interruptor lateral.",
+    "source": "LB p.130",
+    "filename": "Frasco Duplo.md"
+  },
+  {
+    "roll": "31",
+    "name_pt": "Bolsa de Areia Errática",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Com um sucesso em um teste de Presença (10), você convence esta pequena bolsa a ser muito mais pesada ou leve. Além disso, se passar em um teste de Acuidade (10), você pode soprar um pouco de areia no rosto de um alvo para deixá-lo temporariamente _Vulnerável_.",
+    "source": "LB p.130",
+    "filename": "Bolsa de Areia Errática.md"
+  },
+  {
+    "roll": "32",
+    "name_pt": "Anel da Resistência",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Uma vez por descanso longo, ative este anel após ser atingido por um ataque para reduzir o dano à metade.",
+    "source": "LB p.130",
+    "filename": "Anel da Resistência.md"
+  },
+  {
+    "roll": "33",
+    "name_pt": "Pena de Fênix",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Se tiver pelo menos uma Pena de Fênix consigo quando ficar inconsciente, você recebe um bônus de +1 no teste que determina se vai ou não ficar com uma cicatriz.",
+    "source": "LB p.130",
+    "filename": "Pena de Fênix.md"
+  },
+  {
+    "roll": "34",
+    "name_pt": "Caixa das Muitas Posses",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Uma vez por descanso longo, você pode abrir essa pequena caixa e rolar 1d12. Se rolar de 1 a 6, ela está vazia. Se rolar de 7 a 10, ela tem um consumível comum aleatório. Se rolar de 11 a 12, ela tem dois consumíveis comuns aleatórios.",
+    "source": "LB p.130",
+    "filename": "Caixa das Muitas Posses.md"
+  },
+  {
+    "roll": "35",
+    "name_pt": "Amuleto do Alcance",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você pode engastar este amuleto a uma arma de alcance corpo a corpo. 3 vezes por descanso, você pode ativar este amuleto para atacar um alvo próximo.",
+    "source": "LB p.130",
+    "filename": "Amuleto do Alcance.md"
+  },
+  {
+    "roll": "36",
+    "name_pt": "Semente de Portal",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Plante esta semente no chão para que um portal surja no local em 24h. Você pode usá-lo para viajar até qualquer outro lugar onde tenha plantado uma Semente de Portal. Um portal é destruído se sofrer dano mágico.",
+    "source": "LB p.130",
+    "filename": "Semente de Portal.md"
+  },
+  {
+    "roll": "37",
+    "name_pt": "Corrente dos Princípios",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Como um movimento de repouso, você pode meditar sobre um ideal ou princípio que lhe é importante, focando sua força de vontade nesta corrente. Uma vez por descanso longo, você pode gastar 1 Ponto de Esperança para rolar 1d20 como seu Dado de Esperança em testes diretamente relacionados a este princípio.",
+    "source": "LB p.130",
+    "filename": "Corrente dos Princípios.md"
+  },
+  {
+    "roll": "38",
+    "name_pt": "Amuleto do Desaparecimento",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Uma vez por descanso longo, ative este amuleto para ficar _Escondido_ até se mover. Enquanto estiver _Escondido_ desta forma, você continua invisível mesmo que o adversário vá para onde normalmente poderia vê-lo.",
+    "source": "LB p.130",
+    "filename": "Amuleto do Desaparecimento.md"
+  },
+  {
+    "roll": "39",
+    "name_pt": "Medalhão da Esperança",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Em um descanso longo, se você tiver 6 Pontos de Esperança, você pode gastar 1 Ponto de Esperança para impregnar este medalhão com sua determinação. Quando sua Esperança chegar a 0, você pode usar o medalhão para receber imediatamente 1 Ponto de Esperança. Você precisa recarregar este item antes de usá-lo dessa forma novamente.",
+    "source": "LB p.130",
+    "filename": "Medalhão da Esperança.md"
+  },
+  {
+    "roll": "40",
+    "name_pt": "Bolsa Infinita",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Ao armazenar objetos nesta bolsa, eles ficam em uma dimensão de bolso cujo espaço nunca acaba. Você pode pegar um item de lá sempre que desejar.",
+    "source": "LB p.130",
+    "filename": "Bolsa Infinita.md"
+  },
+  {
+    "roll": "41",
+    "name_pt": "Relíquia da Velocidade",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Sua Agilidade aumenta em +1. Você só pode usar uma relíquia.",
+    "source": "LB p.130",
+    "filename": "Relíquia da Velocidade.md"
+  },
+  {
+    "roll": "42",
+    "name_pt": "Relíquia do Impulso",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Sua Força aumenta em +1. Você só pode usar uma relíquia.",
+    "source": "LB p.130",
+    "filename": "Relíquia do Impulso.md"
+  },
+  {
+    "roll": "43",
+    "name_pt": "Relíquia do Controle",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Sua Acuidade aumenta em +1. Você só pode usar uma relíquia.",
+    "source": "LB p.130",
+    "filename": "Relíquia do Controle.md"
+  },
+  {
+    "roll": "44",
+    "name_pt": "Relíquia da Sintonia",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Seu Instinto aumenta em +1. Você só pode usar uma relíquia.",
+    "source": "LB p.130",
+    "filename": "Relíquia da Sintonia.md"
+  },
+  {
+    "roll": "45",
+    "name_pt": "Relíquia do Charme",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Sua Presença aumenta em +1. Você só pode usar uma relíquia.",
+    "source": "LB p.130",
+    "filename": "Relíquia do Charme.md"
+  },
+  {
+    "roll": "46",
+    "name_pt": "Relíquia da Iluminação",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Seu Conhecimento aumenta em +1. Você só pode usar uma relíquia.",
+    "source": "LB p.130",
+    "filename": "Relíquia da Iluminação.md"
+  },
+  {
+    "roll": "47",
+    "name_pt": "Relíquia do Aperfeiçoamento",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você recebe um bônus de +1 em uma Experiência à sua escolha. Você só pode usar uma relíquia.",
+    "source": "LB p.130",
+    "filename": "Relíquia do Aperfeiçoamento.md"
+  },
+  {
+    "roll": "48",
+    "name_pt": "Pingente do Oscilume",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Enquanto estiver com este pingente, suas armas de alcance corpo a corpo que causam dano físico são cobertas por filamentos brilhantes, permitindo-as atacar alvos muito próximos.",
+    "source": "LB p.131",
+    "filename": "Pingente do Oscilume.md"
+  },
+  {
+    "roll": "49",
+    "name_pt": "Botas do Passo D'água",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Você consegue caminhar sobre a superfície da água como se estivesse em terreno macio.",
+    "source": "LB p.131",
+    "filename": "Botas do Passo D'água.md"
+  },
+  {
+    "roll": "50",
+    "name_pt": "Companheiro de Argila",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Quando esculpir esta bola de argila no formato de um companheiro animal, ela se comporta como aquele animal. Por exemplo, uma aranha de argila pode soltar teias feitas de argila, enquanto um pássaro de argila consegue voar. O companheiro de argila retém suas memórias e identidade mesmo que mude de forma, mas pode adotar novos maneirismos.",
+    "source": "LB p.131",
+    "filename": "Companheiro de Argila.md"
+  },
+  {
+    "roll": "51",
+    "name_pt": "Receita de Pó Mítico",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Como um movimento de repouso você pode usar um punhado de ouro em pó para criar Pó Mítico.",
+    "source": "LB p.131",
+    "filename": "Receita de Pó Mítico.md"
+  },
+  {
+    "roll": "52",
+    "name_pt": "Fragmento de Memória",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Uma vez por descanso longo você pode gastar 2 Pontos de Esperança para trocar uma carta de domínio da sua mão por uma da sua reserva sem pagar seu custo de troca.",
+    "source": "LB p.131",
+    "filename": "Fragmento de Memória.md"
+  },
+  {
+    "roll": "53",
+    "name_pt": "Gema da Velocidade",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Incruste esta gema em uma arma. Ao fazer isso, você pode usar Agilidade para fazer testes de ataque com ela.",
+    "source": "LB p.131",
+    "filename": "Gema da Velocidade.md"
+  },
+  {
+    "roll": "54",
+    "name_pt": "Gema do Impulso",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Incruste esta gema em uma arma. Ao fazer isso, você pode usar Força para fazer testes de ataque com ela.",
+    "source": "LB p.131",
+    "filename": "Gema do Impulso.md"
+  },
+  {
+    "roll": "55",
+    "name_pt": "Gema do Controle",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Incruste esta gema em uma arma. Ao fazer isso, você pode usar Acuidade para fazer testes de ataque com ela.",
+    "source": "LB p.131",
+    "filename": "Gema do Controle.md"
+  },
+  {
+    "roll": "56",
+    "name_pt": "Gema da Sintonia",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Incruste esta gema em uma arma. Ao fazer isso, você pode usar Instinto para fazer testes de ataque com ela.",
+    "source": "LB p.131",
+    "filename": "Gema da Sintonia.md"
+  },
+  {
+    "roll": "57",
+    "name_pt": "Gema do Charme",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Incruste esta gema em uma arma. Ao fazer isso, você pode usar Presença para fazer testes de ataque com ela.",
+    "source": "LB p.131",
+    "filename": "Gema do Charme.md"
+  },
+  {
+    "roll": "58",
+    "name_pt": "Gema da Iluminação",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Incruste esta gema em uma arma. Ao fazer isso, você pode usar Conhecimento para fazer testes de ataque com ela.",
+    "source": "LB p.131",
+    "filename": "Gema da Iluminação.md"
+  },
+  {
+    "roll": "59",
+    "name_pt": "Anel da Vontade de Ferro",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Uma vez por sessão, quando o mestre gastar Pontos de Medo, você pode gastar 4 Pontos de Esperança para cancelar os efeitos gerados por este gasto de Medo.",
+    "source": "LB p.131",
+    "filename": "Anel da Vontade de Ferro.md"
+  },
+  {
+    "roll": "60",
+    "name_pt": "Cinturão da Unidade",
+    "set_pt": "Conjunto Básico",
+    "description_pt": "Uma vez por sessão, você pode gastar 5 Pontos de Esperança para iniciar um teste em dupla com três personagens em vez de dois.",
+    "source": "LB p.131",
+    "filename": "Cinturão da Unidade.md"
+  },
+  {
+    "roll": "01",
+    "name_pt": "Estrepes",
+    "set_pt": "Adicionais",
+    "description_pt": "Você pode espalhar esses estrepes em uma área muito próxima ao seu redor. Uma criatura que passar por cima dessa área deve marcar 1 Ponto de Fadiga.",
+    "source": "EM p.54",
+    "filename": "Estrepes.md"
+  },
+  {
+    "roll": "02",
+    "name_pt": "Arpéu",
+    "set_pt": "Adicionais",
+    "description_pt": "Você faz testes para escalar superfícies íngremes com vantagem.",
+    "source": "EM p.54",
+    "filename": "Arpéu.md"
+  },
+  {
+    "roll": "03",
+    "name_pt": "Bolsa de Esferas",
+    "set_pt": "Adicionais",
+    "description_pt": "Esta bolsa contém esferas de metal perfeitamente lisas.",
+    "source": "EM p.54",
+    "filename": "Bolsa de Esferas.md"
+  },
+  {
+    "roll": "04",
+    "name_pt": "Caixa de Pó Dracônico",
+    "set_pt": "Adicionais",
+    "description_pt": "Esta caixa de rapé está cheia de um pó combustível.",
+    "source": "EM p.54",
+    "filename": "Caixa de Pó Dracônico.md"
+  },
+  {
+    "roll": "05",
+    "name_pt": "Anel do Falcão-noturno",
+    "set_pt": "Adicionais",
+    "description_pt": "Gaste 1 Ponto de Esperança para ativar a gema neste anel até o fim da cena. Enquanto ativada, a gema muda de cor para indicar tesouros escondidos nas proximidades do portador: cores quentes para perto e frias para longe.",
+    "source": "EM p.54",
+    "filename": "Anel do Falcão-noturno.md"
+  },
+  {
+    "roll": "06",
+    "name_pt": "Lente Espiã Élfica",
+    "set_pt": "Adicionais",
+    "description_pt": "Você pode usar esta lente para ampliar sua visão em 100 vezes.",
+    "source": "EM p.54",
+    "filename": "Lente Espiã Élfica.md"
+  },
+  {
+    "roll": "07",
+    "name_pt": "Granulado Gourmet",
+    "set_pt": "Adicionais",
+    "description_pt": "Este pó salgado torna delicioso e saudável qualquer alimento sobre o qual ele seja polvilhado, não importa o quão insosso ou podre seja.",
+    "source": "EM p.54",
+    "filename": "Granulado Gourmet.md"
+  },
+  {
+    "roll": "08",
+    "name_pt": "Haste Retrátil",
+    "set_pt": "Adicionais",
+    "description_pt": "Você pode dividir esta haste de 5,5 metros em seis segmentos interligados de 90 centímetros cada.",
+    "source": "EM p.54",
+    "filename": "Haste Retrátil.md"
+  },
+  {
+    "roll": "09",
+    "name_pt": "Pena da Asa-negra",
+    "set_pt": "Adicionais",
+    "description_pt": "Esta pena de escrever nunca fica sem tinta e não precisa ser afiada.",
+    "source": "EM p.54",
+    "filename": "Pena da Asa-negra.md"
+  },
+  {
+    "roll": "10",
+    "name_pt": "Faca Dobrável de Silee",
+    "set_pt": "Adicionais",
+    "description_pt": "Esta faca de 7,5cm tem uma lâmina que corta qualquer coisa facilmente, exceto a alça na qual está presa.",
+    "source": "EM p.54",
+    "filename": "Faca Dobrável de Silee.md"
+  },
+  {
+    "roll": "11",
+    "name_pt": "Brinquedo de Corda",
+    "set_pt": "Adicionais",
+    "description_pt": "Este pequeno dispositivo mecânico tem a forma de um filhote de estrigilobo e pode ser programado para realizar truques simples.",
+    "source": "EM p.54",
+    "filename": "Brinquedo de Corda.md"
+  },
+  {
+    "roll": "12",
+    "name_pt": "Dados Adulterados",
+    "set_pt": "Adicionais",
+    "description_pt": "Se passar em um teste de Acuidade, você pode escolher o resultado deste conjunto de dados adulterados. Se rolar com Medo, qualquer um que estiver observando saberá que os dados são adulterados.",
+    "source": "EM p.54",
+    "filename": "Dados Adulterados.md"
+  },
+  {
+    "roll": "13",
+    "name_pt": "Corneta de Casca-Oca",
+    "set_pt": "Adicionais",
+    "description_pt": "Você pode soprar esta corneta para invocar uma pequena criatura da floresta para realizar uma tarefa simples.",
+    "source": "EM p.54",
+    "filename": "Corneta de Casca-Oca.md"
+  },
+  {
+    "roll": "14",
+    "name_pt": "Corda Automática",
+    "set_pt": "Adicionais",
+    "description_pt": "Você pode comandar esta corda para amarrar ou desamarrar a si mesma.",
+    "source": "EM p.54",
+    "filename": "Corda Automática.md"
+  },
+  {
+    "roll": "15",
+    "name_pt": "Bússola do Ladrão",
+    "set_pt": "Adicionais",
+    "description_pt": "Enquanto estiver dentro de um recinto, esta bússola aponta o caminho para a saída mais próxima. Enquanto estiver ao ar livre, aponta para a entrada mais próxima.",
+    "source": "EM p.54",
+    "filename": "Bússola do Ladrão.md"
+  },
+  {
+    "roll": "16",
+    "name_pt": "Sino do Viajante",
+    "set_pt": "Adicionais",
+    "description_pt": "Uma vez por descanso longo, você pode tocar este sino para, durante 1 hora, fazer abrir magicamente um caminho seguro e mais curto através de terreno desfavorável.",
+    "source": "EM p.54",
+    "filename": "Sino do Viajante.md"
+  },
+  {
+    "roll": "17",
+    "name_pt": "Tocha Mandragoriana",
+    "set_pt": "Adicionais",
+    "description_pt": "Esta tocha emite uma luz que apenas o portador pode ver.",
+    "source": "EM p.54",
+    "filename": "Tocha Mandragoriana.md"
+  },
+  {
+    "roll": "18",
+    "name_pt": "Botas do Mistério Flexível",
+    "set_pt": "Adicionais",
+    "description_pt": "Ao usar estas botas, você não deixa rastros ou pegadas.",
+    "source": "EM p.54",
+    "filename": "Botas do Mistério Flexível.md"
+  },
+  {
+    "roll": "19",
+    "name_pt": "Jarro de Zéfiro",
+    "set_pt": "Adicionais",
+    "description_pt": "Você pode abrir este jarro vazio durante o mau tempo para capturar a tempestade e deixar o céu limpo. A tempestade permanece presa dentro dele até ser libertada quando o jarro for aberto novamente.",
+    "source": "EM p.54",
+    "filename": "Jarro de Zéfiro.md"
+  },
+  {
+    "roll": "20",
+    "name_pt": "Anel do Retorno",
+    "set_pt": "Adicionais",
+    "description_pt": "Ao arremessar sua arma principal enquanto usa este anel, ela aparece em sua mão imediatamente após o ataque.",
+    "source": "EM p.54",
+    "filename": "Anel do Retorno.md"
+  },
+  {
+    "roll": "21",
+    "name_pt": "Rede do Martim-Pescador",
+    "set_pt": "Adicionais",
+    "description_pt": "Uma vez por descanso longo, você pode usar essa rede para retirar um peixe vivo de qualquer quantidade de água, não importa o quão improvável seja haver peixes ali.",
+    "source": "EM p.55",
+    "filename": "Rede do Martim-Pescador.md"
+  },
+  {
+    "roll": "22",
+    "name_pt": "Cinturão do Titã",
+    "set_pt": "Adicionais",
+    "description_pt": "Uma vez por cena, você pode ativar este cinturão para receber +1 em sua Proficiência no próximo ataque.",
+    "source": "EM p.55",
+    "filename": "Cinturão do Titã.md"
+  },
+  {
+    "roll": "23",
+    "name_pt": "Véu de Ferro",
+    "set_pt": "Adicionais",
+    "description_pt": "Este véu de elos de corrente torna o usuário invisível para criaturas feéricas.",
+    "source": "EM p.55",
+    "filename": "Véu de Ferro.md"
+  },
+  {
+    "roll": "24",
+    "name_pt": "Bolsa da Bola-de-Pelos",
+    "set_pt": "Adicionais",
+    "description_pt": "Uma vez por descanso, você pode retirar desta bolsa 2d20 criaturas peludas inofensivas do tamanho de gatos, mas de origem e espécie indeterminadas.",
+    "source": "EM p.55",
+    "filename": "Bolsa da Bola-de-Pelos.md"
+  },
+  {
+    "roll": "25",
+    "name_pt": "Tornozeleira do Passo Silencioso",
+    "set_pt": "Adicionais",
+    "description_pt": "Desde que você não se desloque mais rápido do que uma velocidade de caminhada, esta tornozeleira deixa todos os seus passos silenciosos.",
+    "source": "EM p.55",
+    "filename": "Tornozeleira do Passo Silencioso.md"
+  },
+  {
+    "roll": "26",
+    "name_pt": "Lupa do Encantador",
+    "set_pt": "Adicionais",
+    "description_pt": "Você pode usar esta lupa para ver através de ilusões e encantamentos.",
+    "source": "EM p.55",
+    "filename": "Lupa do Encantador.md"
+  },
+  {
+    "roll": "27",
+    "name_pt": "Esfera-Espelho de Escher",
+    "set_pt": "Adicionais",
+    "description_pt": "Uma vez por descanso longo, você pode ordenar que este orbe prateado do tamanho de um punho grave uma imagem omnidirecional dos arredores em sua superfície, que perdura até seu próximo descanso longo.",
+    "source": "EM p.55",
+    "filename": "Esfera-Espelho de Escher.md"
+  },
+  {
+    "roll": "28",
+    "name_pt": "Moeda do Trapaceiro",
+    "set_pt": "Adicionais",
+    "description_pt": "Ao jogar esta moeda, você pode gastar 1 Ponto de Esperança para determinar o lado no qual ela cairá.",
+    "source": "EM p.55",
+    "filename": "Moeda do Trapaceiro.md"
+  },
+  {
+    "roll": "29",
+    "name_pt": "Sino do Coveiro",
+    "set_pt": "Adicionais",
+    "description_pt": "Este sino toca quando um fantasma ou outro morto-vivo se move para dentro do alcance distante dele.",
+    "source": "EM p.55",
+    "filename": "Sino do Coveiro.md"
+  },
+  {
+    "roll": "30",
+    "name_pt": "Relicário do Santo Cego",
+    "set_pt": "Adicionais",
+    "description_pt": "Você recebe +1 em seu Dado de Esperança ao fazer o movimento de morte arriscar tudo.",
+    "source": "EM p.55",
+    "filename": "Relicário do Santo Cego.md"
+  },
+  {
+    "roll": "31",
+    "name_pt": "Mapa da Revelação",
+    "set_pt": "Adicionais",
+    "description_pt": "Mostra a localização da criatura com a qual está sintonizado (só pode sintonizar uma criatura por vez).",
+    "source": "EM p.55",
+    "filename": "Mapa da Revelação.md"
+  },
+  {
+    "roll": "32",
+    "name_pt": "Placa de Obsidiana de Dagginae",
+    "set_pt": "Adicionais",
+    "description_pt": "Esta fina folha de vidro vulcânico é usada por arquivistas para fazer anotações. Qualquer informação gravada em sua superfície desaparece, mas reaparece ao receber um comando definido pelo portador.",
+    "source": "EM p.55",
+    "filename": "Placa de Obsidiana de Dagginae.md"
+  },
+  {
+    "roll": "33",
+    "name_pt": "Mochila de Gadiman",
+    "set_pt": "Adicionais",
+    "description_pt": "Uma vez por descanso, você pode gastar 1 Ponto de Esperança para tirar de dentro desta bolsa um item mundano de até 0,03 metro cúbico (área equivalente a 30 litros).",
+    "source": "EM p.55",
+    "filename": "Mochila de Gadiman.md"
+  },
+  {
+    "roll": "34",
+    "name_pt": "Moeda do Eclipse",
+    "set_pt": "Adicionais",
+    "description_pt": "Uma vez por descanso, jogue uma moeda. Se tirar cara, você recebe +1 em testes de ataque até acertar o próximo ataque. Se tirar coroa, sua Evasão aumenta em +1 até que um ataque falhe contra você.",
+    "source": "EM p.55",
+    "filename": "Moeda do Eclipse.md"
+  },
+  {
+    "roll": "35",
+    "name_pt": "Chapéu de Feiticeiro",
+    "set_pt": "Adicionais",
+    "description_pt": "Este chapéu azul e cônico está coberto de estrelas prateadas. Uma vez por descanso, você pode conjurar um feitiço de sua reserva com custo de troca igual ou inferior ao seu patamar. Você não pode fazer isso com cartas que foram postas na reserva permanentemente.",
+    "source": "EM p.55",
+    "filename": "Chapéu de Feiticeiro.md"
+  },
+  {
+    "roll": "36",
+    "name_pt": "Luvas Pele de Carniçal",
+    "set_pt": "Adicionais",
+    "description_pt": "Ao atacar com uma arma física enquanto usa essas luvas, o dano é considerado físico e mágico.",
+    "source": "EM p.55",
+    "filename": "Luvas Pele de Carniçal.md"
+  },
+  {
+    "roll": "37",
+    "name_pt": "Luvas da Velocidade",
+    "set_pt": "Adicionais",
+    "description_pt": "Se uma arma exigir que você marque 1 PF para recarregá-la, você não precisa marcá-lo.",
+    "source": "EM p.55",
+    "filename": "Luvas da Velocidade.md"
+  },
+  {
+    "roll": "38",
+    "name_pt": "Periapto da Insônia",
+    "set_pt": "Adicionais",
+    "description_pt": "Quando você faz um descanso e mesmo assim não recupera PV ou PF, você recebe +2 em testes de ataque e rolagens de dano até seu próximo descanso.",
+    "source": "EM p.55",
+    "filename": "Periapto da Insônia.md"
+  },
+  {
+    "roll": "39",
+    "name_pt": "Sela do Ginete Selvagem",
+    "set_pt": "Adicionais",
+    "description_pt": "Qualquer animal equipado com esta sela recebe a capacidade de entender os comandos do seu cavaleiro.",
+    "source": "EM p.55",
+    "filename": "Sela do Ginete Selvagem.md"
+  },
+  {
+    "roll": "40",
+    "name_pt": "Braceletes da Alma-Gêmea",
+    "set_pt": "Adicionais",
+    "description_pt": "Duas criaturas podem usar este par de braceletes. Você pode gastar 1 Ponto de Esperança para trocar de lugar com quem estiver usando o outro bracelete.",
+    "source": "EM p.55",
+    "filename": "Braceletes da Alma-Gêmea.md"
+  },
+  {
+    "roll": "41",
+    "name_pt": "Oráculo dos Nomes",
+    "set_pt": "Adicionais",
+    "description_pt": "Uma vez por sessão, você pode rolar este conjunto de dados rúnicos para revelar o nome completo da última pessoa que você tocou.",
+    "source": "EM p.55",
+    "filename": "Oráculo dos Nomes.md"
+  },
+  {
+    "roll": "42",
+    "name_pt": "Armação Reveladora",
+    "set_pt": "Adicionais",
+    "description_pt": "Esses óculos revelam pontos fracos em objetos e criaturas. Três vezes por descanso, você pode gastar 1 Ponto de Esperança para ganhar vantagem em um teste de ataque.",
+    "source": "EM p.55",
+    "filename": "Armação Reveladora.md"
+  },
+  {
+    "roll": "43",
+    "name_pt": "Broche da Dupla-Égide",
+    "set_pt": "Adicionais",
+    "description_pt": "Uma vez por descanso, jogue uma moeda. Se tirar cara, você se torna imune ao próximo dano físico que sofrer. Se tirar coroa, você se torna imune ao próximo dano mágico que sofrer.",
+    "source": "EM p.55",
+    "filename": "Broche da Dupla-Égide.md"
+  },
+  {
+    "roll": "44",
+    "name_pt": "Braceletes do Impulso",
+    "set_pt": "Adicionais",
+    "description_pt": "Ao acertar um ataque armado, você pode empurrar o alvo para um ponto em alcance próximo dele.",
+    "source": "EM p.55",
+    "filename": "Braceletes do Impulso.md"
+  },
+  {
+    "roll": "45",
+    "name_pt": "Disco de Força",
+    "set_pt": "Adicionais",
+    "description_pt": "Este disco cintilante de força mágica tem 1,2m de diâmetro e é magicamente ligado a uma pedra. O disco sempre flutua 90cm ao norte da pedra, na mesma elevação dela. A pedra tem 1/100 da massa total do disco.",
+    "source": "EM p.55",
+    "filename": "Disco de Força.md"
+  },
+  {
+    "roll": "46",
+    "name_pt": "Luvas de Toupeira",
+    "set_pt": "Adicionais",
+    "description_pt": "Gaste 1 Ponto de Esperança para nadar pela terra como se ela fosse água pelos próximos 10 minutos.",
+    "source": "EM p.55",
+    "filename": "Luvas de Toupeira.md"
+  },
+  {
+    "roll": "47",
+    "name_pt": "Pingente do Guardião do Tempo",
+    "set_pt": "Adicionais",
+    "description_pt": "Você pode realizar um movimento de repouso adicional a cada descanso.",
+    "source": "EM p.55",
+    "filename": "Pingente do Guardião do Tempo.md"
+  },
+  {
+    "roll": "48",
+    "name_pt": "Pingente da Adaga de Ferro",
+    "set_pt": "Adicionais",
+    "description_pt": "Uma vez por descanso longo, você pode gastar 1 Ponto de Esperança para dizer ao pingente o nome de uma criatura. Até seu próximo descanso longo, ele empurra você levemente em direção ao local da criatura.",
+    "source": "EM p.55",
+    "filename": "Pingente da Adaga de Ferro.md"
+  },
+  {
+    "roll": "49",
+    "name_pt": "Coleira da Elevação",
+    "set_pt": "Adicionais",
+    "description_pt": "Qualquer animal equipado com esta coleira recebe a capacidade de falar e entender a fala comum.",
+    "source": "EM p.55",
+    "filename": "Coleira da Elevação.md"
+  },
+  {
+    "roll": "50",
+    "name_pt": "Santuário Temporal",
+    "set_pt": "Adicionais",
+    "description_pt": "Se fizer um descanso no santuário temporal, você pode realizar um movimento de repouso adicional.",
+    "source": "EM p.55",
+    "filename": "Santuário Temporal.md"
+  },
+  {
+    "roll": "51",
+    "name_pt": "Elmo do Heroísmo",
+    "set_pt": "Adicionais",
+    "description_pt": "Quando você obtém sucesso crítico em um ataque, todos os aliados próximos recebem 1 Ponto de Esperança.",
+    "source": "EM p.56",
+    "filename": "Elmo do Heroísmo.md"
+  },
+  {
+    "roll": "52",
+    "name_pt": "Anéis da Amizade",
+    "set_pt": "Adicionais",
+    "description_pt": "Duas criaturas podem usar este par de anéis em forma de cobras enroladas. Com a permissão dela, você pode gastar Pontos de Esperança da criatura que estiver usando o outro anel como se fossem seus pontos.",
+    "source": "EM p.56",
+    "filename": "Anéis da Amizade.md"
+  },
+  {
+    "roll": "53",
+    "name_pt": "Anéis do Companheirismo",
+    "set_pt": "Adicionais",
+    "description_pt": "Duas criaturas podem usar este par de anéis de madeira. Com a permissão dela, você pode marcar Pontos de Fadiga da criatura que estiver usando o outro anel como se fossem seus pontos.",
+    "source": "EM p.56",
+    "filename": "Anéis do Companheirismo.md"
+  },
+  {
+    "roll": "54",
+    "name_pt": "Anéis da Aliança",
+    "set_pt": "Adicionais",
+    "description_pt": "Duas criaturas podem usar este par de anéis de ouro rosado. Uma vez por sessão, você pode iniciar um teste em dupla com quem estiver usando o outro anel sem gastar Pontos de Esperança. Este teste em dupla também não conta para seu limite de testes em dupla por sessão.",
+    "source": "EM p.56",
+    "filename": "Anéis da Aliança.md"
+  },
+  {
+    "roll": "55",
+    "name_pt": "Diadema do Fobófago",
+    "set_pt": "Adicionais",
+    "description_pt": "Quando o mestre gastar 1 Ponto de Medo, role 1d4. Uma vez por cena, quando obtiver um resultado 4 nessa rolagem, você recupera 1 Ponto de Fadiga.",
+    "source": "EM p.56",
+    "filename": "Diadema do Fobófago.md"
+  },
+  {
+    "roll": "56",
+    "name_pt": "Xale de Penas",
+    "set_pt": "Adicionais",
+    "description_pt": "Se um adversário em alcance corpo a corpo atacar você, ele precisa passar em um teste de reação (12) ou deve marcar 1 Ponto de Vida.",
+    "source": "EM p.56",
+    "filename": "Xale de Penas.md"
+  },
+  {
+    "roll": "57",
+    "name_pt": "Pingente da Distorção",
+    "set_pt": "Adicionais",
+    "description_pt": "Uma vez por descanso, marque 1 PF para se teletransportar para um local que você possa ver claramente.",
+    "source": "EM p.56",
+    "filename": "Pingente da Distorção.md"
+  },
+  {
+    "roll": "58",
+    "name_pt": "Molduras de Portal",
+    "set_pt": "Adicionais",
+    "description_pt": "Estas duas pequenas molduras ornamentadas, uma vermelha e uma azul, estão conectadas. Qualquer coisa que entra em uma sai da outra.",
+    "source": "EM p.56",
+    "filename": "Molduras de Portal.md"
+  },
+  {
+    "roll": "59",
+    "name_pt": "Relíquia da Comunhão",
+    "set_pt": "Adicionais",
+    "description_pt": "Uma vez por descanso, você pode gastar 1 Ponto de Esperança para usar a Experiência de um aliado como se ela fosse sua. Você só pode carregar uma dessas relíquias.",
+    "source": "EM p.56",
+    "filename": "Relíquia da Comunhão.md"
+  },
+  {
+    "roll": "60",
+    "name_pt": "Relíquia do Áugure",
+    "set_pt": "Adicionais",
+    "description_pt": "Uma vez por descanso longo, você pode ativar sua habilidade de Esperança sem gastar Pontos de Esperança. Você só pode carregar uma dessas relíquias.",
+    "source": "EM p.56",
+    "filename": "Relíquia do Áugure.md"
+  }
+]

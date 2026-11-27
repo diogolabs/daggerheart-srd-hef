@@ -1,0 +1,792 @@
+[
+  {
+    "name_pt": "Artista Marcial",
+    "description_pt": "Seja um artista marcial para usar uma variedade de estilos de luta ao eliminar seus inimigos.",
+    "spellcast_trait_pt": "",
+    "foundation": [
+      {
+        "name": "Postura Marcial",
+        "text": "Você é capaz de canalizar sua determinação interior para assumir posturas marciais que lhe concedem benefícios especiais em combate.\n\nPegue a ficha de Posturas Marciais e escolha duas posturas de 1º patamar. Sempre que você subir de nível, escolha uma postura adicional de patamar igual ou inferior ao seu."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Defesa Apurada",
+        "text": "Quando for alvo de um ataque, você pode **gastar 1 Ponto de Concentração** para aumentar sua Evasão contra esse ataque em um valor igual ao seu patamar."
+      },
+      {
+        "name": "Canhão Concentrado",
+        "text": "**Gaste 1 Ponto de Concentração** para fazer um teste de Instinto contra um adversário distante. Se atingi-lo, cause **d20+3** pontos de dano mágico com sua Proficiência."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Superar Limites",
+        "text": "Uma vez por descanso, você pode realizar uma façanha atlética inacreditável, como correr sobre a água, saltar entre telhados distantes ou escalar um prédio, sem precisar fazer testes. Se fizer isso, você recebe 1 Ponto de Esperança e recupera 1 Ponto de Fadiga."
+      },
+      {
+        "name": "Estado de Fluxo",
+        "text": "Você pode **marcar 1 PF**, em vez de gastar 1 Ponto de Concentração, para mudar sua Postura Marcial. Além disso, você pode **gastar 1 Ponto de Concentração**, em vez de marcar 1 PF, para iniciar uma Sequência de Golpes."
+      }
+    ],
+    "filename": "Artista Marcial.md",
+    "extra_sections_pt": {
+      "POSTURAS MARCIAIS": "Ao escolher a subclasse artista marcial, pegue uma ficha de Posturas Marciais para registrar as posturas que você conhece. Você também pode registrar sua postura ativa no momento e sua quantidade atual de Pontos de Concentração.\n\n#### POSTURAS\n\nPosturas são poses corporais especiais que permitem aos artistas marciais atacar, reagir ou se defender em combate. Enquanto ativa, cada postura concede ao personagem um talento, um bônus ou uma habilidade diferente.\n\nAo escolher a carta fundamental de artista marcial, escolha duas posturas de 1º patamar. Preencha o círculo ao lado de cada postura para indicar que seu personagem a conhece e tem acesso a ela. Marque uma nova postura, de patamar igual ou inferior ao seu, sempre que subir de nível.\n\n#### PONTOS DE CONCENTRAÇÃO\n\nPontos de Concentração (PC) representam o equilíbrio, a clareza e o controle de seu personagem. Uma vez por descanso, em um momento tranquilo, você pode limpar sua mente e reorientar seus instintos marciais. Apague totalmente seu contador de PC, depois role uma quantidade de **d6** igual ao seu Instinto e receba um número de PC igual ao maior resultado obtido. Você pode ter um máximo de 6 PC por vez.\n\n#### ASSUMINDO POSTURAS\n\nVocê pode **gastar 1 PC** para assumir uma postura marcial e receber seus efeitos. Você só pode assumir as posturas que conhece. Quando você assume uma postura, ela se torna sua postura ativa até que você a abandone.\n\nVocê só pode ter uma postura ativa por vez. Até você assumir uma postura, considera-se que você não tem postura ativa.\n\n#### ABANDONANDO POSTURAS\n\nCaso você já esteja com uma postura ativa ao assumir uma postura diferente, você abandona automaticamente a postura anterior. Você também abandona sua postura ativa quando sofre dano grave ou caso marque seu último PV. Do contrário, você abandona sua postura ativa no fim da cena. Ao abandonar uma postura, você perde todos os benefícios oferecidos por ela.\n\n#### HABILIDADES DE POSTURAS\n\nA seguir, todas as posturas marciais divididas por patamar.\n\n##### 1º PATAMAR\n\n**_Postura Aprimorada:_** Receba um bônus nas rolagens de dano igual ao valor de um atributo à sua escolha.\n\n**_Postura Ágil:_** Ao fazer um ataque, você pode **gastar 1 PC** ou **marcar 1 PF** para atingir uma criatura adicional dentro do alcance desse ataque.\n\n**_Postura Confiante:_** Receba +1 em seus testes de ataque.\n\n**_Postura Revigorante:_** Ao acertar um ataque, role **1d4**. Em um resultado 4, receba 1 Ponto de Concentração.\n\n##### 2º PATAMAR\n\n**_Postura Agressiva:_** Você sofre –1 na Evasão, mas, ao acertar um ataque, pode rolar um dado de dano adicional e descartar o pior resultado.\n\n**_Postura Defensiva:_** Testes de ataque feitos contra você por criaturas em alcance corpo a corpo sofrem desvantagem a menos que o atacante marque 1 PF para ignorar este efeito.\n\n**_Postura Resistente:_** Receba +2 em seus limiares de dano. Enquanto esta postura estiver ativa, você não pode ser movido contra sua vontade.\n\n**_Postura Transcendental:_** Ao acertar um ataque, você pode escolher se causa dano físico ou mágico.\n\n##### 3º PATAMAR\n\n**_Postura Assustadora:_** Alvos atingidos por seus ataques devem marcar 1 Ponto de Fadiga.\n\n**_Postura Estável:_** Você pode **gastar 1 Ponto de Concentração**, em vez de marcar 1 Ponto de Armadura, para reduzir dano.\n\n**_Postura de Gancho:_** Quando acertar um ataque em alcance corpo a corpo, você pode **gastar 1 Ponto de Concentração** ou **marcar 1 Ponto de Fadiga** para _Imobilizar_ temporariamente o alvo ou arremessá-lo para um ponto em alcance próximo.\n\n**_Postura Vigilante:_** Ao ser alvo de um ataque, você pode **marcar 1 Ponto de Fadiga** para aumentar sua Evasão contra esse ataque em **+1d6**.\n\n##### 4º PATAMAR\n\n**_Postura Aguçada:_** **Gaste 1 Ponto de Concentração** antes de fazer um teste de ataque para receber +1 em sua Proficiência na rolagem de dano deste ataque.\n\n**_Postura Esmagadora:_** Ao causar dano grave, você pode **gastar 1 Ponto de Esperança** para obrigar o alvo a marcar 1 Ponto de Vida adicional.\n\n**_Postura de Isolamento:_** Você recebe vantagem em testes de ataque quando não há outras criaturas muito próximas de você ou do seu alvo.\n\n**_Postura Severa:_** Ao rolar 1 em um dado de dano, você pode considerar que rolou o valor mais alto daquele dado."
+    }
+  },
+  {
+    "name_pt": "Baluarte",
+    "description_pt": "Seja um baluarte para continuar lutando mesmo após sofrer golpes poderosos.",
+    "spellcast_trait_pt": "",
+    "foundation": [
+      {
+        "name": "Resoluto",
+        "text": "Você recebe um bônus permanente de +1 em seus limiares de dano."
+      },
+      {
+        "name": "Vontade de Ferro",
+        "text": "Ao sofrer dano físico, você pode **marcar 1 Ponto de Armadura adicional** para reduzir a gravidade."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Irrefreável",
+        "text": "Você recebe um bônus permanente de +2 em seus limiares de dano."
+      },
+      {
+        "name": "Irmãos de Armas",
+        "text": "Quando um aliado muito próximo sofrer dano, você pode **marcar 1 Ponto de Armadura** para reduzir a gravidade em um limiar."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Impávido",
+        "text": "Você recebe um bônus permanente de +3 em seus limiares de dano."
+      },
+      {
+        "name": "Protetor Leal",
+        "text": "Quando um aliado próximo tiver 2 PV ou menos e for sofrer dano, você pode **marcar 1 Ponto de Fadiga** para tomar sua frente e sofrer o dano em seu lugar."
+      }
+    ],
+    "filename": "Baluarte.md"
+  },
+  {
+    "name_pt": "Beletrista",
+    "description_pt": "Seja um beletrista para cativar multidões com as palavras.",
+    "spellcast_trait_pt": "Presença",
+    "foundation": [
+      {
+        "name": "Discurso Inspirador",
+        "text": "Uma vez por descanso longo, você pode fazer um discurso emocionante e inspirador. Todos os aliados até o alcance distante recuperam 2 Pontos de Fadiga."
+      },
+      {
+        "name": "Alma de Poeta",
+        "text": "Após fazer um teste para impressionar, persuadir ou ofender alguém, você pode **gastar 1 Ponto de Esperança** para somar **1d4** à rolagem."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Eloquente",
+        "text": "Suas palavras comoventes elevam o moral. Uma vez por sessão, ao encorajar um aliado, você pode fazer um dos seguintes:\n\n- Permitir que ele encontre uma ferramenta ou objeto mundano de que necessite.\n- Ajudá-lo sem gastar Esperança.\n- Dar um movimento de repouso adicional para ele usar em seu próximo descanso."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Poesia Épica",
+        "text": "Seu Dado de Inspiração aumenta para **d10**. Além disso, ao prestar ajuda a um aliado, você pode descrever o momento como se estivesse contando o heroísmo dele em uma história. Ao fazer isso, role **1d10** como seu dado de vantagem."
+      }
+    ],
+    "filename": "Beletrista.md"
+  },
+  {
+    "name_pt": "Discípulo da Guerra",
+    "description_pt": "Seja um discípulo da guerra para usar seu treinamento mágico de forma agressiva.",
+    "spellcast_trait_pt": "Conhecimento",
+    "foundation": [
+      {
+        "name": "Mago de Batalha",
+        "text": "Você estudou para se tornar uma força insuperável no campo de batalha. Receba 1 Ponto de Vida adicional."
+      },
+      {
+        "name": "Encare o Medo",
+        "text": "Ao ter sucesso com Medo em um teste de ataque, você causa **1d10** de dano mágico adicional."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Conjurar Escudo",
+        "text": "Você consegue manter uma barreira mágica protetora. Enquanto tiver ao menos 2 Pontos de Esperança, some sua Proficiência à sua Evasão."
+      },
+      {
+        "name": "Movido por Medo",
+        "text": "O dano mágico adicional de sua habilidade \"Encare o Medo\" aumenta para **2d10**."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Triunfo do Caos",
+        "text": "Ao ter sucesso em um ataque, você pode **marcar 1 Ponto de Fadiga** após a rolagem de dano para forçar o alvo a marcar 1 PV adicional."
+      },
+      {
+        "name": "Não Tenha Medo",
+        "text": "O dano mágico adicional de sua habilidade \"Encare o Medo\" aumenta para **3d10**."
+      }
+    ],
+    "filename": "Discípulo da Guerra.md"
+  },
+  {
+    "name_pt": "Discípulo do Conhecimento",
+    "description_pt": "Seja um discípulo do conhecimento para ter uma profunda compreensão do mundo ao seu redor.",
+    "spellcast_trait_pt": "Conhecimento",
+    "foundation": [
+      {
+        "name": "Promissor",
+        "text": "Pegue uma carta de domínio adicional, do seu nível ou inferior, de um domínio ao qual você tenha acesso."
+      },
+      {
+        "name": "Adepto",
+        "text": "Quando usar uma Experiência, você pode **marcar 1 PF** em vez de gastar 1 Ponto de Esperança. Se o fizer, dobre seu modificador de Experiência para essa rolagem."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Talentoso",
+        "text": "Pegue uma carta de domínio adicional, do seu nível ou inferior, de um domínio ao qual você tenha acesso."
+      },
+      {
+        "name": "Troca Perfeita",
+        "text": "Uma vez por descanso, quando troca uma carta de domínio de sua reserva, você pode reduzir o custo de troca em 1."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Brilhante",
+        "text": "Pegue uma carta de domínio adicional, do seu nível ou inferior, de um domínio ao qual você tenha acesso."
+      },
+      {
+        "name": "Bem Vivido",
+        "text": "Ao usar uma Experiência, role **1d6**. Se tirar 5 ou mais, você pode usá-la sem gastar Pontos de Esperança."
+      }
+    ],
+    "filename": "Discípulo do Conhecimento.md"
+  },
+  {
+    "name_pt": "Elementalista",
+    "description_pt": "Seja um elementalista para canalizar magia bruta e moldá-la na forma de um elemento específico.",
+    "spellcast_trait_pt": "Instinto",
+    "foundation": [
+      {
+        "name": "Elementalismo",
+        "text": "Escolha um dos seguintes elementos na criação de personagem: água, ar, fogo, relâmpago, terra.\n\nVocê pode moldar esse elemento para causar efeitos inofensivos. Além disso, ao **gastar 1 Ponto de Esperança** e descrever como seu controle sobre esse elemento ajuda em um teste que você esteja prestes a fazer, você recebe um bônus de +2 nesse teste ou um bônus de +3 na rolagem de dano."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Evasão Natural",
+        "text": "Você pode convocar seu elemento para se proteger. Quando um teste de ataque contra você é bem-sucedido, você pode **marcar 1 Ponto de Fadiga** e descrever como usa seu elemento para se defender. Ao fazer isso, role **1d6** e some o resultado à sua Evasão contra esse ataque."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Transcendência",
+        "text": "Uma vez por descanso longo, você pode se transformar em uma manifestação física de seu elemento. Ao fazer isso, descreva sua transformação e escolha dois dos benefícios abaixo para receber até seu próximo descanso:\n\n- Bônus de +4 no seu limiar grave\n- Bônus de +1 em um atributo à sua escolha\n- Bônus de +1 em sua Proficiência\n- Bônus de +2 na sua Evasão"
+      }
+    ],
+    "filename": "Elementalista.md"
+  },
+  {
+    "name_pt": "Escolhido da Bravura",
+    "description_pt": "Seja um escolhido da bravura para se alimentar da força dos inimigos.",
+    "spellcast_trait_pt": "",
+    "foundation": [
+      {
+        "name": "Coragem",
+        "text": "Ao falhar em um teste com Medo, receba 1 Ponto de Esperança."
+      },
+      {
+        "name": "Ritual de Batalha",
+        "text": "Uma vez por descanso longo, antes de fazer algo muito perigoso ou enfrentar um oponente claramente superior a você, descreva sua preparação para isso. Então, recupere 2 Pontos de Fadiga e receba 2 Pontos de Esperança."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Enfrentar o Desafio",
+        "text": "Você se mantém vigilante frente ao perigo crescente. Enquanto tiver 2 PV ou menos desmarcados, você pode usar **1d20** como seu Dado de Esperança."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Camaradagem",
+        "text": "Sua bravura inspira seus aliados. Você pode iniciar um teste em dupla adicional por sessão. Além disso, um aliado só precisa gastar 2 Pontos de Esperança para iniciar um teste em dupla com você."
+      }
+    ],
+    "filename": "Escolhido da Bravura.md"
+  },
+  {
+    "name_pt": "Escolhido da Matança",
+    "description_pt": "Seja um escolhido da matança para derrubar os adversários com uma força imensa.",
+    "spellcast_trait_pt": "",
+    "foundation": [
+      {
+        "name": "Matança",
+        "text": "Você recebe uma reserva de dados chamada Dados de Matança. Ao rolar com Esperança, você pode colocar **1d6** nesta carta em vez de receber 1 Ponto de Esperança, adicionando o dado à reserva. Você pode armazenar um número máximo de Dados de Matança igual à sua Proficiência. Ao fazer um teste de ataque ou uma rolagem de dano, você pode gastar um número qualquer de Dados de Matança, rolando-os e somando seus resultados à rolagem. No fim de cada sessão, Dados de Matança não utilizados são perdidos; você recebe 1 Ponto de Esperança por dado perdido desta forma."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Especialista em Armas",
+        "text": "Você pode empunhar várias armas com facilidade perigosa. Quando acerta um ataque, você pode **gastar 1 Ponto de Esperança** para somar um dos dados de dano da sua arma secundária à rolagem de dano. Além disso, uma vez por descanso longo, ao rolar seus Dados de Matança, role novamente quaisquer 1."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Preparação Marcial",
+        "text": "Você é um guerreiro inspirador para todos que viajam com você. Seu grupo recebe acesso ao movimento de repouso Preparação Marcial. Para usar este movimento durante um descanso, descreva como você instrui e treina com o grupo. Você e cada aliado que escolher este movimento de repouso recebem **1d6** como Dado de Matança. Um personagem com um Dado de Matança pode gastá-lo para rolar o dado e somar seu resultado a um teste de ataque ou rolagem de dano à sua escolha."
+      }
+    ],
+    "filename": "Escolhido da Matança.md"
+  },
+  {
+    "name_pt": "Esmagador",
+    "description_pt": "Seja um esmagador para pulverizar seus oponentes com golpes devastadores.",
+    "spellcast_trait_pt": "",
+    "foundation": [
+      {
+        "name": "Durão",
+        "text": "Você recebe um bônus permanente de +3 em seu limiar de dano grave."
+      },
+      {
+        "name": "Sobrecarga",
+        "text": "Ao acertar um ataque, você pode **gastar 1 Ponto de Esperança** para arremessar o alvo para um ponto em alcance próximo ou fazê-lo marcar 1 Ponto de Fadiga."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Cercado",
+        "text": "Quando fizer um ataque armado em alcance corpo a corpo, você pode **gastar uma quantidade qualquer de Pontos de Esperança** para atingir um número de criaturas adicionais em alcance corpo a corpo equivalente aos pontos gastos."
+      },
+      {
+        "name": "Olho por Olho",
+        "text": "Uma vez por descanso, quando um adversário em alcance corpo a corpo fizer você marcar Pontos de Vida, você pode **marcar 1 Ponto de Fadiga** para forçá-lo a marcar a mesma quantidade de PV que você marcou."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Júbilo do Combate",
+        "text": "Quando rolar um sucesso crítico em um teste de ataque armado em alcance corpo a corpo, você recebe 1 Ponto de Esperança adicional, recupera 1 PF adicional e recebe um bônus de +1 na Proficiência para a rolagem de dano deste ataque."
+      },
+      {
+        "name": "Ainda Não Terminei",
+        "text": "Quando sofre dano grave, você pode receber 1 Ponto de Esperança ou recuperar 1 Ponto de Fadiga."
+      }
+    ],
+    "filename": "Esmagador.md"
+  },
+  {
+    "name_pt": "Gatuno",
+    "description_pt": "Seja um gatuno para manipular as sombras e se esgueirar pelo ambiente.",
+    "spellcast_trait_pt": "Acuidade",
+    "foundation": [
+      {
+        "name": "Passo Sombrio",
+        "text": "Você pode se movimentar de uma sombra para outra. Ao entrar em uma área de escuridão ou na sombra de outra criatura ou objeto, você pode **marcar 1 PF** para desaparecer de onde está e reaparecer dentro de outra sombra até o alcance distante. Ao reaparecer, considera-se que você está _Oculto_."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Nuvem de Escuridão",
+        "text": "Faça um **teste de conjuração (15)**. Se bem-sucedido, você cria uma nuvem de escuridão temporária que cobre qualquer área dentro do alcance próximo. Criaturas no interior da nuvem não podem enxergar o lado de fora, e vice-versa. Considera-se que você está _Oculto_ para qualquer adversário cuja linha de visão esteja bloqueada pela nuvem."
+      },
+      {
+        "name": "Adrenalina",
+        "text": "Enquanto estiver _Vulnerável_, some seu nível às suas rolagens de dano."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Sombra Fugaz",
+        "text": "Você recebe um bônus permanente de +1 na Evasão. Além disso, pode usar sua habilidade \"Passo Sombrio\" para se mover até o alcance muito distante."
+      },
+      {
+        "name": "Desaparecimento",
+        "text": "**Marque 1 Ponto de Fadiga** para ficar _Oculto_ a qualquer momento. Enquanto estiver _Oculto_ devido a esta habilidade, você se recupera automaticamente da condição _Imobilizado_, se estiver com ela. Você permanece _Oculto_ desta forma até rolar com Medo ou até seu próximo descanso."
+      }
+    ],
+    "filename": "Gatuno.md"
+  },
+  {
+    "name_pt": "Mafioso",
+    "description_pt": "Seja um mafioso para ter uma rede de contatos onde quer que vá.",
+    "spellcast_trait_pt": "Acuidade",
+    "foundation": [
+      {
+        "name": "Conexões",
+        "text": "Quando chega a uma cidade ou lugar importante, você conhece alguém lá. Dê um nome a essa conexão, anote como ela pode ser útil e escolha um fato da lista a seguir:\n\n- A conexão me deve um favor, mas encontrá-la será difícil.\n- A conexão vai pedir algo em troca.\n- A conexão sempre está em apuros.\n- Costumávamos ser parceiros. É uma longa história.\n- Nossa separação não foi das melhores."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Contatos",
+        "text": "Uma vez por sessão, você pode convocar brevemente um contato escuso. Escolha um dos benefícios abaixo e descreva o que fez seu contato vir ajudá-lo neste momento:\n\n- Ele fornece 1 punhado de ouro, uma ferramenta única ou um objeto mundano necessário para a situação.\n- A ajuda dele fornece um bônus de +3 no resultado de seu Dado de Esperança ou de Medo no seu próximo teste.\n- Na próxima vez que você causar dano, ele dispara das sombras, somando **+2d8** à sua rolagem de dano."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Reforços Confiáveis",
+        "text": "Você pode usar sua habilidade \"Contatos\" três vezes por sessão. As seguintes opções são adicionadas à lista de benefícios que você pode escolher quando a usa:\n\n- Quando você marca 1 Ponto de Vida ou mais, ele pode correr em sua defesa, reduzindo o número de PV marcados em 1.\n- Quando você faz um teste de Presença em uma conversa, ele pode ajudar, permitindo que você use **1d20** como seu Dado de Esperança."
+      }
+    ],
+    "filename": "Mafioso.md"
+  },
+  {
+    "name_pt": "Membro dos Executores",
+    "description_pt": "Seja um membro dos executores para derrubar seus alvos com precisão letal.",
+    "spellcast_trait_pt": "Agilidade",
+    "foundation": [
+      {
+        "name": "Primeiro Golpe",
+        "text": "Quando acertar um ataque pela primeira vez na cena, você causa o dobro de dano."
+      },
+      {
+        "name": "Emboscada",
+        "text": "Sua habilidade \"Marca da Morte\" usa **d6** em vez de d4."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Golpe Mortal",
+        "text": "Ao causar dano grave a uma criatura, você pode **marcar 1 PF** para fazê-la marcar 1 Ponto de Vida adicional."
+      },
+      {
+        "name": "Evasão do Escorpião",
+        "text": "Você recebe um bônus de +2 na Evasão contra ataques feitos por uma criatura _Marcada de Morte_."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Golpe Certeiro",
+        "text": "Uma vez por descanso longo, ao falhar em um ataque, você pode **gastar 1 Ponto de Esperança** para transformar o ataque em um sucesso."
+      },
+      {
+        "name": "Apunhalar",
+        "text": "Sua habilidade \"Marca da Morte\" usa **d8** em vez de d6."
+      }
+    ],
+    "filename": "Membro dos Executores.md"
+  },
+  {
+    "name_pt": "Membro dos Veneficistas",
+    "description_pt": "Seja um membro dos veneficistas para debilitar seus alvos com venenos punitivos.",
+    "spellcast_trait_pt": "Conhecimento",
+    "foundation": [
+      {
+        "name": "Compostos Tóxicos",
+        "text": "**Marque 1 PF** para colocar **1d4+1** marcadores nesta carta. Quando acertar um ataque armado, você pode gastar um marcador para envenenar o alvo. Você conhece os seguintes venenos:\n\n- **_Pétala Espectral:_** O alvo fica temporariamente _Vulnerável_.\n- **_Esporos de Cemitério:_** O alvo também marca 1 PF.\n- **_Erva Sanguessuga:_** Você causa **1d6** pontos de dano adicional neste ataque.\n\nNo seu próximo descanso longo, marcadores não utilizados são perdidos."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Compêndio de Venenos",
+        "text": "Você passa a conhecer estes venenos:\n\n- **_Vinha da Meia-noite:_** O alvo sofre desvantagem em testes de ataque até que ele marque 1 PF para se recuperar deste veneno.\n- **_Raiz-górgona:_** O alvo fica temporariamente _Imobilizado_."
+      },
+      {
+        "name": "Peçonha Dupla",
+        "text": "Ao usar um veneno que você conhece em um alvo _Marcado de Morte_, você pode gastar um marcador adicional para envenenar o alvo com o efeito de um segundo veneno que você conheça."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Venomante",
+        "text": "Você passa a conhecer estes venenos:\n\n- **_Semente da Praga:_** O alvo sofre –3 em seus limiares de dano até o fim da cena. Este efeito não é cumulativo.\n- **_Folha do Medo:_** Você causa dano adicional igual ao resultado do seu Dado de Medo neste ataque.\n- **_Espinha de Cadáver:_** O alvo sofre desvantagem em testes de reação até o fim da cena."
+      },
+      {
+        "name": "Bênção da Víbora",
+        "text": "Você é imune a venenos e outras toxinas."
+      }
+    ],
+    "filename": "Membro dos Veneficistas.md"
+  },
+  {
+    "name_pt": "Portador Divino",
+    "description_pt": "Seja um portador divino para dominar o campo de batalha com uma arma lendária.",
+    "spellcast_trait_pt": "Força",
+    "foundation": [
+      {
+        "name": "Arma Espiritual",
+        "text": "Se você tem equipada uma arma com alcance corpo a corpo ou muito próximo, ela pode voar da sua mão para atacar um adversário próximo e então retornar para você. Você pode **marcar 1 PF** para escolher um adversário adicional dentro do alcance como alvo, usando o mesmo teste de ataque."
+      },
+      {
+        "name": "Toque Piedoso",
+        "text": "Uma vez por descanso longo, toque uma criatura para que ela recupere 2 PV ou 2 PF."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Devoção",
+        "text": "Ao rolar seus Dados de Oração, você pode rolar um dado adicional e descartar o menor resultado. Além disso, você pode usar seu \"Toque Piedoso\" duas vezes por descanso longo em vez de uma."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Ressonância Sagrada",
+        "text": "Ao rolar o dano de sua \"Arma Espiritual\", se dois ou mais dados resultarem no mesmo número, dobre o valor de cada dado com resultado igual. Por exemplo, se você tirar dois 5, eles contam como dois 10."
+      }
+    ],
+    "filename": "Portador Divino.md"
+  },
+  {
+    "name_pt": "Primordialista",
+    "description_pt": "Seja um primordialista para estender a versatilidade de seus feitiços de maneiras poderosas.",
+    "spellcast_trait_pt": "Instinto",
+    "foundation": [
+      {
+        "name": "Manipular Magia",
+        "text": "Sua herança primordial permite que você altere a própria essência da magia. Após conjurar um feitiço ou atacar com uma arma que causa dano mágico, você pode **marcar 1 Ponto de Fadiga** para fazer um dos seguintes:\n\n- Estender o alcance do ataque ou feitiço em um passo (por exemplo, de muito próximo para próximo)\n- Receber um bônus de +2 no resultado do teste\n- Dobrar um dado de dano à sua escolha\n- Acertar um alvo adicional dentro do alcance"
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Auxílio Encantado",
+        "text": "Você pode aprimorar a magia alheia com sua essência. Ao ajudar um aliado com um teste de conjuração, você pode rolar **1d8** como seu dado de vantagem. Uma vez por descanso longo, após um aliado fazer um teste de conjuração com sua ajuda, você pode trocar os resultados dos Dados de Dualidade um pelo outro."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Carga Arcana",
+        "text": "Você pode reunir energia mágica para aprimorar suas capacidades. Ao sofrer dano mágico, você fica _Carregado_; alternativamente, você pode **gastar 2 Pontos de Esperança** para ficar _Carregado_. Enquanto estiver _Carregado_, ao acertar um ataque que causa dano mágico, você pode zerar sua _Carga_ para receber um bônus de +10 em sua rolagem de dano ou um bônus de +3 na Dificuldade de um teste de reação que o feitiço exija do alvo. Você deixa de estar _Carregado_ em seu próximo descanso longo."
+      }
+    ],
+    "filename": "Primordialista.md"
+  },
+  {
+    "name_pt": "Protetor da Renovação",
+    "description_pt": "Seja um protetor da renovação para curar o grupo com poderosos efeitos mágicos.",
+    "spellcast_trait_pt": "Instinto",
+    "foundation": [
+      {
+        "name": "Serenidade da Natureza",
+        "text": "Uma vez por descanso longo, você pode criar um espaço de serenidade natural em alcance próximo. Ao gastar alguns minutos descansando no espaço, recupere PF do grupo (distribuído entre você e seus aliados à sua escolha) em um número igual ao seu Instinto."
+      },
+      {
+        "name": "Regeneração",
+        "text": "Toque uma criatura e **gaste 3 Pontos de Esperança**. Ela recupera **1d4** Pontos de Vida."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Presença Curativa",
+        "text": "Você pode usar sua habilidade \"Regeneração\" em criaturas muito próximas."
+      },
+      {
+        "name": "Proteção Druídica",
+        "text": "Uma vez por descanso longo, **gaste 2 Pontos de Esperança** para recuperar 2 PV de **1d4** aliados próximos."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Defensor",
+        "text": "Sua transformação animal incorpora um espírito curativo protetor. Quando você está em Forma de Fera e um aliado próximo marca 2 ou mais Pontos de Vida, você pode **marcar 1 Ponto de Fadiga** para reduzir o número de PV marcados por esse aliado em 1."
+      }
+    ],
+    "filename": "Protetor da Renovação.md"
+  },
+  {
+    "name_pt": "Protetor dos Elementos",
+    "description_pt": "Seja um protetor dos elementos para incorporar as forças primordiais da natureza.",
+    "spellcast_trait_pt": "Instinto",
+    "foundation": [
+      {
+        "name": "Encarnação Elemental",
+        "text": "**Marque 1 Ponto de Fadiga** para _Canalizar_ um dos seguintes elementos até sofrer dano grave ou até seu próximo descanso:\n\n- **_Fogo:_** Quando um adversário corpo a corpo causa dano a você, ele sofre **1d10** pontos de dano mágico.\n- **_Terra:_** Você recebe um bônus igual à sua Proficiência em todos os seus limiares de dano.\n- **_Água:_** Quando você causa dano a um adversário corpo a corpo, todos os outros adversários muito próximos devem marcar 1 Ponto de Fadiga.\n- **_Ar:_** Você pode pairar para receber vantagem em testes de Agilidade."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Aura Elemental",
+        "text": "Uma vez por descanso, enquanto estiver _Canalizando_, você pode manifestar uma aura correspondente ao seu elemento. Ela afeta alvos próximos até o fim da sua _Canalização_.\n\n- **_Fogo:_** Quando um adversário marca 1 ou mais Pontos de Vida, ele também deve marcar 1 Ponto de Fadiga.\n- **_Terra:_** Seus aliados recebem um bônus de +1 em Força.\n- **_Água:_** Quando um adversário causa dano a você, você pode **marcar 1 Ponto de Fadiga** para movê-lo para qualquer ponto muito próximo de onde ele está.\n- **_Ar:_** Quando você ou um aliado sofre dano de um ataque oriundo de fora do alcance corpo a corpo, reduza esse dano em **1d8**."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Soberania Elemental",
+        "text": "Você incorpora ainda mais seu elemento. Enquanto estiver _Canalizando_, você recebe o seguinte benefício:\n\n- **_Fogo:_** Você recebe um bônus de +1 em sua Proficiência para ataques e feitiços que causam dano.\n- **_Terra:_** Quando for marcar Pontos de Vida, role **1d6** para cada Ponto de Vida a ser marcado. A cada 6 que você rolar, reduza o número de PV marcados em 1.\n- **_Água:_** Quando um ataque contra você é bem-sucedido, você pode **marcar 1 Ponto de Fadiga** para deixar o atacante temporariamente _Vulnerável_.\n- **_Ar:_** Você recebe um bônus de +1 na Evasão e pode voar."
+      }
+    ],
+    "filename": "Protetor dos Elementos.md"
+  },
+  {
+    "name_pt": "Rastreador",
+    "description_pt": "Seja um rastreador para caçar suas presas e atacar com força letal.",
+    "spellcast_trait_pt": "Agilidade",
+    "foundation": [
+      {
+        "name": "Predador Implacável",
+        "text": "Quando fizer uma rolagem de dano, você pode **marcar 1 Ponto de Fadiga** para receber um bônus de +1 na Proficiência. Além disso, quando você causa dano grave a um adversário, ele deve marcar 1 Ponto de Fadiga."
+      },
+      {
+        "name": "Avante",
+        "text": "Quando estiver viajando para um lugar que já visitou, ou se possuir um objeto que já esteve nesse lugar, você pode identificar o caminho mais curto e direto até esse destino."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Predador Veloz",
+        "text": "Quando um adversário _Marcado_ ataca você, você recebe um bônus de +2 na Evasão contra esse ataque."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Predador Apex",
+        "text": "Antes de fazer um teste de ataque contra um adversário _Marcado_, você pode **gastar 1 Ponto de Esperança**. Em um sucesso, o mestre perde 1 Ponto de Medo."
+      }
+    ],
+    "filename": "Rastreador.md"
+  },
+  {
+    "name_pt": "Sentinela Alada",
+    "description_pt": "Seja uma sentinela alada para levantar voo e desferir golpes aéreos devastadores.",
+    "spellcast_trait_pt": "Força",
+    "foundation": [
+      {
+        "name": "Asas de Luz",
+        "text": "Você pode voar e, enquanto estiver voando, pode:\n\n- **Marcar 1 Ponto de Fadiga** para erguer e carregar uma criatura voluntária aproximadamente do seu tamanho ou menor.\n- **Gastar 1 Ponto de Esperança** para causar **1d8** de dano adicional em um ataque bem-sucedido."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Visagem Etérea",
+        "text": "Sua feição sobrenatural causa admiração e temor. Enquanto estiver voando, você tem vantagem em testes de Presença. Quando tem um sucesso com Esperança em testes de Presença, em vez de você receber Esperança, você pode fazer o mestre perder 1 Ponto de Medo."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Ascensão",
+        "text": "Você recebe um bônus permanente de +4 no seu limiar de dano grave."
+      },
+      {
+        "name": "Poder dos Deuses",
+        "text": "Enquanto estiver voando, você causa **1d12** em vez de 1d8 de dano adicional com suas \"Asas de Luz\"."
+      }
+    ],
+    "filename": "Sentinela Alada.md"
+  },
+  {
+    "name_pt": "Servo do Colérico",
+    "description_pt": "Seja um servo do Colérico para destruir quem age contra você.",
+    "spellcast_trait_pt": "Presença",
+    "foundation": [
+      {
+        "name": "Fúria do Patrono",
+        "text": "**Gaste 1 PB** para imbuir seus ataques com o poder do seu Patrono, o que dura até você causar dano grave ou até o fim da cena. Ao rolar dano enquanto este efeito estiver ativo, você também rola um número de Dados de Patrono igual ao seu patamar e soma seus resultados ao dano causado."
+      },
+      {
+        "name": "Vingança Mortal",
+        "text": "Ao marcar qualquer número de PV por conta de um ataque, você pode **gastar 1 Ponto de Benesse** e rolar uma quantidade de Dados de Patrono igual aos PV marcados. Para cada resultado 4 ou maior, o atacante marca 1 PV."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Alcance Ameaçador",
+        "text": "**Gaste 1 Ponto de Benesse** para aumentar o alcance de sua arma principal em um passo (de corpo a corpo para muito próximo, de muito próximo para próximo e assim por diante) até, no máximo, alcance muito distante. Este efeito termina quando você acertar um ataque com essa arma."
+      },
+      {
+        "name": "Enfraquecer Meus Inimigos",
+        "text": "Ao obter sucesso com Esperança em um teste contra um alvo, você pode **gastar uma quantidade qualquer de Pontos de Benesse** para fazer o alvo marcar um número de PF igual aos pontos gastos."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Ataque Apavorante",
+        "text": "**Gaste 1 PB** para rolar novamente quaisquer dados de dano. Você pode continuar gastando PB para usar esta habilidade várias vezes numa mesma rolagem de dano."
+      },
+      {
+        "name": "Cólera Transcendental",
+        "text": "Uma vez por descanso, ao sofrer dano, você pode **gastar uma quantidade qualquer de PB** para rolar um número de Dados de Patrono equivalente aos pontos gastos e escolher um número de criaturas próximas igual ao resultado mais alto da rolagem. Cada criatura escolhida marca 1 PV."
+      }
+    ],
+    "filename": "Servo do Colérico.md"
+  },
+  {
+    "name_pt": "Servo do Eterno",
+    "description_pt": "Seja um servo do Eterno para resistir aos inimigos e escapar da morte.",
+    "spellcast_trait_pt": "Presença",
+    "foundation": [
+      {
+        "name": "Manto do Patrono",
+        "text": "**Gaste 1 Ponto de Benesse** para se envolver com o aspecto apavorante do seu patrono, o que dura até você sofrer dano grave ou até o fim da cena. Enquanto este efeito estiver ativo, você recebe um bônus em seus limiares de dano equivalente ao seu patamar e tem vantagem em testes para intimidar um alvo."
+      },
+      {
+        "name": "Abraço Imortal",
+        "text": "Uma vez por descanso, **gaste uma quantidade qualquer de Pontos de Benesse** para rolar um número de Dados de Patrono equivalente aos pontos gastos. Para cada resultado 4 ou maior, recupere 1 Ponto de Vida."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Súplica Pungente",
+        "text": "Quando um adversário fizer um ataque contra você ou contra um aliado muito próximo, você pode **gastar 1 PB** para que o teste seja feito com desvantagem. Em caso de falha, o adversário também marca 1 Ponto de Fadiga."
+      },
+      {
+        "name": "Absorver Dano",
+        "text": "Uma vez por descanso, você pode **gastar 1 PB** para reduzir o dano recebido à metade."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Égide Sombria",
+        "text": "Uma vez por descanso longo, ao sofrer dano, você pode **gastar 1 PB** em vez de marcar Pontos de Vida."
+      },
+      {
+        "name": "Maldição Drenante",
+        "text": "Quando um adversário fizer um ataque contra você ou contra um aliado muito próximo, você pode **gastar 1 PB** para _Drenar_ o atacante. Ao fazer isso, o adversário marca 1 Ponto de Fadiga e você pode recuperar 1 PF. Enquanto estiver _Drenado_, o alvo usa **d12**, em vez de d20, em seus testes de ataque (inclusive se tiver vantagem ou desvantagem), até falhar em um teste."
+      }
+    ],
+    "filename": "Servo do Eterno.md"
+  },
+  {
+    "name_pt": "Sábio Rústico",
+    "description_pt": "Seja um sábio rústico para fortalecer a si mesmo e ao seu grupo por meio de seu ofício.",
+    "spellcast_trait_pt": "Conhecimento",
+    "foundation": [
+      {
+        "name": "Ervas Medicinais",
+        "text": "Quando você ou um aliado presente na cena recuperar 1 ou mais PV ou PF por meio de algum consumível, você ou o aliado recupera 1 ponto adicional."
+      },
+      {
+        "name": "Talismã Encantado",
+        "text": "Uma vez por descanso, você pode imbuir um item pequeno com sua essência protetora. **Gaste uma quantidade qualquer de Pontos de Esperança** e coloque um número equivalente de marcadores nesta carta. Quando a pessoa que estiver com o talismã sofrer dano, gaste um marcador para reduzir o número de PV a serem marcados em 1. No seu próximo descanso, marcadores não usados são perdidos."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Caminhar Entre Mundos",
+        "text": "Em um momento tranquilo, faça um **teste de conjuração (13)**. Em um sucesso, uma vez por descanso, você pode **marcar 1 PF** para atravessar o véu entre a vida e a morte e conversar com quaisquer espíritos próximos. Coloque um número de marcadores igual ao seu atributo de conjuração nesta carta. Remova um marcador cada vez que um espírito responder a uma pergunta. Quando o último marcador for removido, ou no fim da cena, você retorna ao Plano Mortal no mesmo lugar onde estava antes."
+      },
+      {
+        "name": "Praga Incômoda",
+        "text": "Você tem vantagem em testes de ataque contra criaturas _Esconjuradas_."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Círculo de Poder",
+        "text": "Uma vez por descanso, desenhe um círculo no chão, delineando uma área muito próxima ao seu redor, e coloque um número de marcadores nesta carta igual ao seu atributo de conjuração. Enquanto estiverem dentro desse círculo, você e seus aliados recebem +2 em seus limiares de dano, Evasão e testes de ataque. Remova um marcador cada vez que você ou um aliado dentro do círculo fizer um teste ou evadir um ataque. Esta magia dura até que o último marcador seja removido ou até que você saia do círculo."
+      }
+    ],
+    "filename": "Sábio Rústico.md"
+  },
+  {
+    "name_pt": "Sábio da Lua",
+    "description_pt": "Seja um sábio da lua para incorporar poder celestial e ampliar sua magia.",
+    "spellcast_trait_pt": "Instinto",
+    "foundation": [
+      {
+        "name": "Glamour Noturno",
+        "text": "Faça um **teste de conjuração (13)** para assumir uma aparência glamorosa e ficar _Encantador_. Um personagem _Encantador_ tem vantagem em testes que se beneficiam de sua aparência ilusória. Além disso, adversários próximos precisam marcar 1 Ponto de Fadiga para atacá-lo.\n\nA menos que você **marque 1 PF** para continuar _Encantador_, a condição termina quando você marcar PV ou causar dano."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Raio Lunar",
+        "text": "Uma vez por sessão, você pode conjurar uma coluna de luar, iluminando a área próxima até o fim da cena. Enquanto estiver banhado por este luar, você e seus aliados recebem +1 em testes de conjuração e conseguem enxergar através de ilusões."
+      },
+      {
+        "name": "Ira da Luz Pálida",
+        "text": "Quando uma criatura _Esconjurada_ muito distante falhar em um teste de ataque, ela deve marcar 1 PF."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Fases da Lua",
+        "text": "No início de cada sessão, role **1d6** e o coloque sobre esta carta. Você recebe o efeito correspondente até o fim da sessão.\n\n| d6 | Fase lunar | Efeito |\n| :---: | --- | --- |\n| **1** | Nova | **Gaste 1 Ponto de Esperança** para negar dano menor |\n| **2–3** | Crescente | +2 em rolagens de dano |\n| **4** | Cheia | +3 nos limiares de dano |\n| **5–6** | Minguante | +1 na Evasão |\n\nUma vez por descanso, você pode **gastar 1 Ponto de Esperança** para aumentar o valor da rolagem em um número. Aumentar um resultado 6 o transforma em um resultado 1."
+      }
+    ],
+    "filename": "Sábio da Lua.md"
+  },
+  {
+    "name_pt": "Treinador",
+    "description_pt": "Seja um treinador para formar um laço profundo com um animal.",
+    "spellcast_trait_pt": "Agilidade",
+    "foundation": [
+      {
+        "name": "Companheiro Animal",
+        "text": "Você tem um companheiro animal à sua escolha (e a critério do mestre). Ele estará ao seu lado a não ser que você ordene o contrário.\n\nPegue a ficha de companheiro animal. Quando você subir de nível, escolha também uma das opções de aumento de nível na ficha do seu companheiro."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Treinamento Especializado",
+        "text": "Escolha uma opção de aumento de nível adicional para seu companheiro animal."
+      },
+      {
+        "name": "Unidos na Batalha",
+        "text": "Se um adversário está em alcance corpo a corpo de seu companheiro animal e ataca você, você recebe um bônus de +2 na Evasão contra esse ataque."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Treinamento Avançado",
+        "text": "Escolha duas opções de aumento de nível adicionais para seu companheiro animal."
+      },
+      {
+        "name": "Amigo Leal",
+        "text": "Uma vez por descanso longo, quando o dano de um ataque faria você marcar seu último PV ou seu companheiro marcar o último PF e vocês dois estiverem próximos um do outro, um de vocês pode correr até o lado do outro (em alcance corpo a corpo) e sofrer o dano no lugar dele."
+      }
+    ],
+    "filename": "Treinador.md",
+    "extra_sections_pt": {
+      "COMPANHEIRO DO PATRULHEIRO": "Ao escolher a subclasse treinador, pegue uma ficha de companheiro animal. Anote nela informações importantes sobre o seu companheiro e deixe-a junto de sua própria ficha para facilitar a consulta.\n\n##### 1ª ETAPA: NOME\n\nColabore com o mestre para decidir que tipo de animal você tem como companheiro. Dê um nome a ele e adicione uma imagem que o represente na ficha de companheiro.\n\n##### 2ª ETAPA: EVASÃO\n\nAnote a Evasão dele, que começa em 10.\n\n##### 3ª ETAPA: EXPERIÊNCIAS\n\nCrie duas Experiências para o companheiro animal, com base em seu treinamento e na história de vocês.\n\nAmbas as Experiências começam com +2. Sempre que você receber uma nova Experiência, seu companheiro recebe uma também. Todas as Experiências novas começam com +2.\n\n#### EXEMPLOS DE EXPERIÊNCIAS DE COMPANHEIRO ANIMAL\n\n_Ágil, Alerta Máximo, Amigável, Animal de Serviço, Companheiro Real, Distração Corajosa, Escudeiro, Especialista em Escalada, Guardião da Floresta, Horripilante, Intimidador, Leal até o Fim, Montaria Confiável, Ninguém Fica para Trás, Nós Sempre nos Encontramos, Orientação, Protetor, Vigilante, Você não Pode Acertar o que Não Pode Ver_\n\n##### 4ª ETAPA: ATAQUE E DANO\n\nPor fim, descreva o método que seu companheiro animal usa para causar dano (seu ataque padrão) e anote isso na seção \"Ataque e Dano\". No 1º nível, o dado de dano de seu companheiro animal é **d6** e ele tem alcance corpo a corpo. Defina se ele causa dano físico ou mágico.\n\n#### MECÂNICAS DO COMPANHEIRO ANIMAL\n\nAs seções abaixo cobrem o básico das mecânicas envolvendo seu companheiro animal.\n\n##### ESPERANÇA, EXPERIÊNCIAS E TESTES\n\nFaça um teste de conjuração para criar um elo com seu companheiro animal e mandá-lo agir. Gaste 1 Ponto de Esperança para somar uma Experiência do companheiro aplicável ao teste dele. Em um sucesso com Esperança, se sua próxima ação se relacionar ao sucesso dele, você faz o teste com vantagem.\n\n##### ATAQUE DO COMPANHEIRO ANIMAL\n\nAo mandar o companheiro animal atacar, ele recebe todos os benefícios que você receberia (como os efeitos de \"Marca da Presa\"). Em um sucesso, a rolagem de dano dele usa sua Proficiência e o dado de dano dele.\n\n##### DANO COMO PONTOS DE FADIGA\n\n- Quando seu companheiro sofre qualquer quantidade de dano, ele marca 1 Ponto de Fadiga. Ao marcar o último PF, ele sai de cena (escondendo-se, fugindo ou algo parecido). Ele fica indisponível até o início do seu próximo descanso longo, quando retorna com 1 PF recuperado.\n- Quando você escolhe um movimento de repouso para recuperar seus Pontos de Fadiga, seu companheiro recupera a mesma quantidade.\n\n#### AUMENTO DE NÍVEL DO COMPANHEIRO\n\nQuando você sobe de nível, escolha uma opção disponível abaixo para seu companheiro e anote-a na ficha:\n\n- **_Afago:_** Uma vez por descanso, ao passar um momento de tranquilidade dando carinho e atenção ao seu companheiro animal, você pode receber 1 Ponto de Esperança ou cada um de vocês pode recuperar 1 Ponto de Fadiga.\n- **_Apegado:_** Quando você marca seu último Ponto de Vida, seu companheiro animal vem rapidamente para socorrê-lo. Role um número de **d6** igual ao número de PF que ele ainda tem disponível (não marcados) e marque-os. Se tirar 6 em qualquer uma dessas rolagens, seu companheiro animal ajuda você. Recupere seu último Ponto de Vida e volte à cena.\n- **_Atento:_** Seu companheiro animal recebe um bônus permanente de +2 na Evasão.\n- **_Blindado:_** Quando seu companheiro animal sofre dano, você pode **marcar 1 de seus Pontos de Armadura** em vez de marcar 1 Ponto de Fadiga dele.\n- **_Feroz:_** Aumente o dado de dano ou alcance de seu companheiro em um passo (d6 para d8, próximo para distante etc.).\n- **_Inteligente:_** Seu companheiro recebe um bônus permanente de +1 em uma Experiência de companheiro à sua escolha.\n- **_Luz no Fim do Túnel:_** Use este espaço como 1 Ponto de Esperança adicional que seu personagem pode marcar.\n- **_Resiliente:_** Seu companheiro recebe 1 PF adicional."
+    }
+  },
+  {
+    "name_pt": "Trovador",
+    "description_pt": "Seja um trovador para tecer canções que fortalecem seus aliados.",
+    "spellcast_trait_pt": "Presença",
+    "foundation": [
+      {
+        "name": "Artista Talentoso",
+        "text": "Você pode cantar ou tocar três tipos diferentes de canção, cada uma uma vez por descanso longo; descreva como você se apresenta para as pessoas para receber o benefício listado:\n\n- **_Canção Relaxante:_** Você e todos os aliados próximos recuperam 1 Ponto de Vida.\n- **_Canção Épica:_** Deixe um alvo próximo temporariamente _Vulnerável_.\n- **_Canção Comovente:_** Você e todos os aliados próximos recebem 1 Ponto de Esperança."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Maestro",
+        "text": "Suas canções inspiram coragem naqueles que as ouvem. Ao conceder um Dado de Inspiração a um aliado, ele pode receber 1 Ponto de Esperança ou recuperar 1 PF."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Virtuoso",
+        "text": "Você está entre os maiores de sua arte e sua perícia não tem precedentes. Cada canção de \"Artista Talentoso\" pode ser apresentada duas vezes por descanso longo, em vez de uma."
+      }
+    ],
+    "filename": "Trovador.md"
+  },
+  {
+    "name_pt": "Vingador",
+    "description_pt": "Seja um vingador para subjugar as ameaças contra você ou seus aliados.",
+    "spellcast_trait_pt": "",
+    "foundation": [
+      {
+        "name": "Vem Tranquilo",
+        "text": "Receba 1 Ponto de Fadiga adicional."
+      },
+      {
+        "name": "Revanche",
+        "text": "Quando um adversário corpo a corpo acerta um ataque contra você, você pode **marcar 2 Pontos de Fadiga** para forçá-lo a marcar 1 Ponto de Vida."
+      }
+    ],
+    "specialization": [
+      {
+        "name": "Represália",
+        "text": "Quando um adversário causar dano a um aliado corpo a corpo, você recebe um bônus de +1 na sua Proficiência no próximo ataque que acertar contra ele."
+      }
+    ],
+    "mastery": [
+      {
+        "name": "Nêmesis",
+        "text": "**Gaste 2 Pontos de Esperança** para _Priorizar_ um adversário até seu próximo descanso. Ao atacar um adversário _Priorizado_, você pode trocar os resultados dos Dados de Esperança e Medo um pelo outro. Você só pode _Priorizar_ um adversário por vez."
+      }
+    ],
+    "filename": "Vingador.md"
+  }
+]

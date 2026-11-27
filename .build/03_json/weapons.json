@@ -1,0 +1,4340 @@
+[
+  {
+    "name": "Broadsword",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d8 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Reliable",
+        "text": "+1 to attack rolls"
+      }
+    ]
+  },
+  {
+    "name": "Katana",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d10+3 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Quick",
+        "text": "When you make an attack, you can mark a Stress to target another creature within range."
+      }
+    ]
+  },
+  {
+    "name": "Longsword",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d10+3 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Battleaxe",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+3 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Brass Knuckles",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8+1 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Greatsword",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+3 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Massive",
+        "text": "-1 to Evasion; on a successful attack, roll an additional damage die and discard the lowest result."
+      }
+    ]
+  },
+  {
+    "name": "Mace",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8+1 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Warhammer",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d12+3 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Heavy",
+        "text": "-1 to Evasion"
+      }
+    ]
+  },
+  {
+    "name": "Dagger",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8+1 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Quarterstaff",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Instinct",
+    "range": "Melee",
+    "damage": "d10+3 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Cutlass",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d8+1 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Rapier",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d8 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Quick",
+        "text": "When you make an attack, you can mark a Stress to target another creature within range."
+      }
+    ]
+  },
+  {
+    "name": "Scimitar",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d8+1 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Twisted Dagger",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Knowledge",
+    "range": "Melee",
+    "damage": "d8 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Piercing",
+        "text": "Damage dealt with this weapon treats the target's Major threshold as having a -2 penalty."
+      }
+    ]
+  },
+  {
+    "name": "Halberd",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Very Close",
+    "damage": "d10+2 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Cumbersome",
+        "text": "-1 to Finesse"
+      }
+    ]
+  },
+  {
+    "name": "Spear",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Very Close",
+    "damage": "d8+3 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Whipsword",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Very Close",
+    "damage": "d8 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Versatile",
+        "text": "This weapon can also be used with these statistics—Finesse, Melee, d10."
+      }
+    ]
+  },
+  {
+    "name": "Rope Dart",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Instinct",
+    "range": "Close",
+    "damage": "d6+1 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Shortbow",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Far",
+    "damage": "d6+3 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Crossbow",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Far",
+    "damage": "d6+1 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Longbow",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Very Far",
+    "damage": "d8+3 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Cumbersome",
+        "text": "-1 to Finesse"
+      }
+    ]
+  },
+  {
+    "name": "Arcane Gauntlets",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+3 mag",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Brightsword",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+3 mag",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Hallowed Axe",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8+1 mag",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Shadowblade",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d8 phy/mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Otherworldly",
+        "text": "On a successful attack, you can deal physical or magic damage."
+      }
+    ]
+  },
+  {
+    "name": "Glowing Rings",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Agility",
+    "range": "Very Close",
+    "damage": "d10+2 mag",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Hand Runes",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Very Close",
+    "damage": "d10 mag",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Enchanted Chakram",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Finesse",
+    "range": "Close",
+    "damage": "d6+1 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Ricochet",
+        "text": "When you throw this weapon, it returns to your hand. When you make an attack, you can mark a Stress to target another creature within Very Close range of the first target with that attack."
+      }
+    ]
+  },
+  {
+    "name": "Returning Blade",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Finesse",
+    "range": "Close",
+    "damage": "d8 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Returning",
+        "text": "When this weapon is thrown within its range, it appears in your hand immediately after the attack."
+      }
+    ]
+  },
+  {
+    "name": "Casting Dagger",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Close",
+    "damage": "d6 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Versatile",
+        "text": "This weapon can also be used with these statistics—Instinct, Melee, d8."
+      }
+    ]
+  },
+  {
+    "name": "Shortstaff",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Close",
+    "damage": "d8+1 mag",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Dualstaff",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Far",
+    "damage": "d6+3 mag",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Scepter",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Presence",
+    "range": "Far",
+    "damage": "d6 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Versatile",
+        "text": "This weapon can also be used with these statistics—Presence, Melee, d8."
+      }
+    ]
+  },
+  {
+    "name": "Runelock Pistol",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Far",
+    "damage": "d6+3 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Reloading",
+        "text": "After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+      }
+    ]
+  },
+  {
+    "name": "Wand",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Far",
+    "damage": "d6+1 mag",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Arcane Rifle",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Agility",
+    "range": "Very Far",
+    "damage": "d10+3 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Aimed",
+        "text": "Your attack has disadvantage if the target is within Very Close range of you or within Melee range of one of your allies. You can mark a Stress to ignore this penalty."
+      }
+    ]
+  },
+  {
+    "name": "Greatstaff",
+    "tier": "1",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Very Far",
+    "damage": "d6 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Powerful",
+        "text": "On a successful attack, roll an additional damage die and discard the lowest result."
+      }
+    ]
+  },
+  {
+    "name": "Improved Broadsword",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d8+3 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Reliable",
+        "text": "+1 to attack rolls"
+      }
+    ]
+  },
+  {
+    "name": "Improved Katana",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d10+6 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Quick",
+        "text": "When you make an attack, you can mark a Stress to target another creature within range."
+      }
+    ]
+  },
+  {
+    "name": "Improved Longsword",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d10+6 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Improved Battleaxe",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+6 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Improved Brass Knuckles",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8+4 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Improved Greatsword",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+6 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Massive",
+        "text": "-1 to Evasion; on a successful attack, roll an additional damage die and discard the lowest result."
+      }
+    ]
+  },
+  {
+    "name": "Improved Mace",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8+4 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Improved Warhammer",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d12+6 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Heavy",
+        "text": "-1 to Evasion"
+      }
+    ]
+  },
+  {
+    "name": "Improved Dagger",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8+4 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Improved Quarterstaff",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Instinct",
+    "range": "Melee",
+    "damage": "d10+6 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Improved Cutlass",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d8+4 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Improved Rapier",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d8+3 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Quick",
+        "text": "When you make an attack, you can mark a Stress to target another creature within range."
+      }
+    ]
+  },
+  {
+    "name": "Improved Scimitar",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d8+4 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Improved Twisted Dagger",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Knowledge",
+    "range": "Melee",
+    "damage": "d8+3 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Piercing",
+        "text": "Damage dealt with this weapon treats the target's Major threshold as having a -2 penalty."
+      }
+    ]
+  },
+  {
+    "name": "Improved Halberd",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Very Close",
+    "damage": "d10+5 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Cumbersome",
+        "text": "-1 to Finesse"
+      }
+    ]
+  },
+  {
+    "name": "Improved Spear",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Very Close",
+    "damage": "d8+6 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Improved Whipsword",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Very Close",
+    "damage": "d8+3 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Versatile",
+        "text": "This weapon can also be used with these statistics—Finesse, Melee, d10+3."
+      }
+    ]
+  },
+  {
+    "name": "Improved Rope Dart",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Instinct",
+    "range": "Close",
+    "damage": "d6+4 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Improved Shortbow",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Far",
+    "damage": "d6+6 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Improved Crossbow",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Far",
+    "damage": "d6+4 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Improved Longbow",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Very Far",
+    "damage": "d8+6 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Cumbersome",
+        "text": "-1 to Finesse"
+      }
+    ]
+  },
+  {
+    "name": "Gilded Falchion",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Powerful",
+        "text": "On a successful attack, roll an additional damage die and discard the lowest result."
+      }
+    ]
+  },
+  {
+    "name": "Knuckle Blades",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+6 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Brutal",
+        "text": "When you roll the maximum value on a damage die, roll an additional damage die."
+      }
+    ]
+  },
+  {
+    "name": "War Pick",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8+3 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Deadly",
+        "text": "When you deal Severe damage, the target must mark an additional HP."
+      }
+    ]
+  },
+  {
+    "name": "Cane Sword",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8+4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Retractable",
+        "text": "The blade can be hidden in the cane to avoid detection."
+      }
+    ]
+  },
+  {
+    "name": "Urok Broadsword",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8+3 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Deadly",
+        "text": "When you deal Severe damage, the target must mark an additional HP."
+      }
+    ]
+  },
+  {
+    "name": "Bladed Fan",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d8+3 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Parry",
+        "text": "When you are attacked, roll this weapon's damage dice. If any of the attacker's damage dice rolled the same value as your dice, the matching results are discarded from the attacker's damage dice before the damage you take is totaled."
+      }
+    ]
+  },
+  {
+    "name": "Cyrurgien's Scalpel",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Knowledge",
+    "range": "Melee",
+    "damage": "d8+3 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Scary",
+        "text": "On a successful attack, the target must mark a Stress."
+      }
+    ]
+  },
+  {
+    "name": "Bladed Whip",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Very Close",
+    "damage": "d8+3 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Quick",
+        "text": "When you make an attack, you can mark a Stress to target another creature within range."
+      }
+    ]
+  },
+  {
+    "name": "Javelins",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Very Close",
+    "damage": "d6+6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Stockpiled",
+        "text": "You can throw this weapon at a target within Far range by making an attack roll using Agility without having to retrieve it, as you always have another one on hand."
+      }
+    ]
+  },
+  {
+    "name": "Steelforged Halberd",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Very Close",
+    "damage": "d8+4 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Scary",
+        "text": "On a successful attack, the target must mark a Stress."
+      }
+    ]
+  },
+  {
+    "name": "War Scythe",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Very Close",
+    "damage": "d8+5 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Reliable",
+        "text": "+1 to attack rolls"
+      }
+    ]
+  },
+  {
+    "name": "Lance",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Instinct",
+    "range": "Very Close",
+    "damage": "d10+5 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Cumbersome",
+        "text": "-1 to Finesse"
+      }
+    ]
+  },
+  {
+    "name": "Blunderbuss",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Close",
+    "damage": "d8+6 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Reloading",
+        "text": "After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+      }
+    ]
+  },
+  {
+    "name": "Greatbow",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Far",
+    "damage": "d6+6 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Powerful",
+        "text": "On a successful attack, roll an additional damage die and discard the lowest result."
+      }
+    ]
+  },
+  {
+    "name": "Finehair Bow",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Very Far",
+    "damage": "d6+5 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Reliable",
+        "text": "+1 to attack rolls"
+      }
+    ]
+  },
+  {
+    "name": "Improved Arcane Gauntlets",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+6 mag",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Improved Brightsword",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+6 mag",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Improved Hallowed Axe",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8+4 mag",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Improved Shadowblade",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d8+3 phy/mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Otherworldly",
+        "text": "On a successful attack, you can deal physical or magic damage."
+      }
+    ]
+  },
+  {
+    "name": "Improved Glowing Rings",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Agility",
+    "range": "Very Close",
+    "damage": "d10+5 mag",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Improved Hand Runes",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Very Close",
+    "damage": "d10+3 mag",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Improved Enchanted Chakram",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Finesse",
+    "range": "Close",
+    "damage": "d6+4 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Ricochet",
+        "text": "When you throw this weapon, it returns to your hand. When you make an attack, you can mark a Stress to target another creature within Very Close range of the first target with that attack."
+      }
+    ]
+  },
+  {
+    "name": "Improved Returning Blade",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Finesse",
+    "range": "Close",
+    "damage": "d8+3 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Returning",
+        "text": "When this weapon is thrown within its range, it appears in your hand immediately after the attack."
+      }
+    ]
+  },
+  {
+    "name": "Improved Casting Dagger",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Close",
+    "damage": "d6+3 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Versatile",
+        "text": "This weapon can also be used with these statistics—Instinct, Melee, d8+3."
+      }
+    ]
+  },
+  {
+    "name": "Improved Shortstaff",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Close",
+    "damage": "d8+4 mag",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Improved Dualstaff",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Far",
+    "damage": "d6+6 mag",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Improved Scepter",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Presence",
+    "range": "Far",
+    "damage": "d6+3 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Versatile",
+        "text": "This weapon can also be used with these statistics—Presence, Melee, d8+3."
+      }
+    ]
+  },
+  {
+    "name": "Improved Runelock Pistol",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Far",
+    "damage": "d6+6 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Reloading",
+        "text": "After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+      }
+    ]
+  },
+  {
+    "name": "Improved Wand",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Far",
+    "damage": "d6+4 mag",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Improved Arcane Rifle",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Agility",
+    "range": "Very Far",
+    "damage": "d10+6 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Aimed",
+        "text": "Your attack has disadvantage if the target is within Very Close range of you or within Melee range of one of your allies. You can mark a Stress to ignore this penalty."
+      }
+    ]
+  },
+  {
+    "name": "Improved Greatstaff",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Very Far",
+    "damage": "d6+3 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Powerful",
+        "text": "On a successful attack, roll an additional damage die and discard the lowest result."
+      }
+    ]
+  },
+  {
+    "name": "Ego Blade",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d12+4 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Pompous",
+        "text": "You must have a Presence of 0 or lower to use this weapon."
+      }
+    ]
+  },
+  {
+    "name": "Casting Sword",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+4 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Versatile",
+        "text": "This weapon can also be used with these statistics—Knowledge, Far, d6+3."
+      }
+    ]
+  },
+  {
+    "name": "Enchanted Shillelagh",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8+3 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Protective",
+        "text": "+1 to your Armor Score"
+      }
+    ]
+  },
+  {
+    "name": "Devouring Dagger",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8+4 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Scary",
+        "text": "On a successful attack, the target must mark a Stress."
+      }
+    ]
+  },
+  {
+    "name": "Displacement Razor",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8+3 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Omnipresent",
+        "text": "You can make attacks against targets within Very Far range, but must do so with disadvantage."
+      }
+    ]
+  },
+  {
+    "name": "Hammer of Exota",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Melee",
+    "damage": "d8+6 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Eruptive",
+        "text": "On a successful attack against a target within Melee range, all other adversaries within Very Close range must succeed on a reaction roll (14) or take half damage."
+      }
+    ]
+  },
+  {
+    "name": "Spellbound Bangles",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Melee",
+    "damage": "d10+6 mag",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Fury Gem",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Close",
+    "damage": "d8+3 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Burning",
+        "text": "When you roll the maximum result on a damage die, the target must mark a Stress."
+      }
+    ]
+  },
+  {
+    "name": "Enchanted Lute",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Presence",
+    "range": "Close",
+    "damage": "d8+3 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Invigorating",
+        "text": "On a successful attack, roll a d4. On a result of 4, clear a Stress."
+      }
+    ]
+  },
+  {
+    "name": "Splintershaft Bow",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Agility",
+    "range": "Far",
+    "damage": "d6+6 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Volleyed",
+        "text": "Spend a Hope to target a group of creatures within range. Targets you succeed against take half damage."
+      }
+    ]
+  },
+  {
+    "name": "Yutari Bloodbow",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Finesse",
+    "range": "Far",
+    "damage": "d6+4 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Brutal",
+        "text": "When you roll the maximum value on a damage die, roll an additional damage die."
+      }
+    ]
+  },
+  {
+    "name": "Elder Bow",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Far",
+    "damage": "d6+4 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Powerful",
+        "text": "On a successful attack, roll an additional damage die and discard the lowest result."
+      }
+    ]
+  },
+  {
+    "name": "Scepter of Elias",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Presence",
+    "range": "Far",
+    "damage": "d6+3 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Invigorating",
+        "text": "On a successful attack, roll a d4. On a result of 4, clear a Stress."
+      }
+    ]
+  },
+  {
+    "name": "Wand of Enthrallment",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Presence",
+    "range": "Far",
+    "damage": "d6+4 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Persuasive",
+        "text": "Before you make a Presence Roll, you can mark a Stress to gain a +2 bonus to the result."
+      }
+    ]
+  },
+  {
+    "name": "Keeper's Staff",
+    "tier": "2",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Far",
+    "damage": "d6+4 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Reliable",
+        "text": "+1 to attack rolls"
+      }
+    ]
+  },
+  {
+    "name": "Advanced Broadsword",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d8+6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Reliable",
+        "text": "+1 to attack rolls"
+      }
+    ]
+  },
+  {
+    "name": "Advanced Katana",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d10+9 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Quick",
+        "text": "When you make an attack, you can mark a Stress to target another creature within range."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Longsword",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d10+9 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Advanced Battleaxe",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+9 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Advanced Brass Knuckles",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8+7 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Advanced Greatsword",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+9 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Massive",
+        "text": "-1 to Evasion; on a successful attack, roll an additional damage die and discard the lowest result."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Mace",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8+7 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Advanced Warhammer",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d12+9 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Heavy",
+        "text": "-1 to Evasion"
+      }
+    ]
+  },
+  {
+    "name": "Advanced Dagger",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8+7 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Advanced Quarterstaff",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Instinct",
+    "range": "Melee",
+    "damage": "d10+9 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Advanced Cutlass",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d8+7 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Advanced Rapier",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d8+6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Quick",
+        "text": "When you make an attack, you can mark a Stress to target another creature within range."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Scimitar",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d8+7 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Advanced Twisted Dagger",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Knowledge",
+    "range": "Melee",
+    "damage": "d8+6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Piercing",
+        "text": "Damage dealt with this weapon treats the target's Major threshold as having a -2 penalty."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Halberd",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Very Close",
+    "damage": "d10+8 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Cumbersome",
+        "text": "-1 to Finesse"
+      }
+    ]
+  },
+  {
+    "name": "Advanced Spear",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Very Close",
+    "damage": "d8+9 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Advanced Whipsword",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Very Close",
+    "damage": "d8+6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Versatile",
+        "text": "This weapon can also be used with these statistics—Finesse, Melee, d10+6."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Rope Dart",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Instinct",
+    "range": "Close",
+    "damage": "d6+7 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Advanced Shortbow",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Far",
+    "damage": "d6+9 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Advanced Crossbow",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Far",
+    "damage": "d6+7 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Advanced Longbow",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Very Far",
+    "damage": "d8+9 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Cumbersome",
+        "text": "-1 to Finesse"
+      }
+    ]
+  },
+  {
+    "name": "Flickerfly Blade",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d8+5 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Sharpwing",
+        "text": "Gain a bonus to your damage rolls equal to your Agility."
+      }
+    ]
+  },
+  {
+    "name": "Blitz Hammer",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+7 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Accelerator",
+        "text": "Once per scene, mark a Stress to move to Far range then make an attack. Gain a +1 bonus to your Proficiency on this attack."
+      }
+    ]
+  },
+  {
+    "name": "Bravesword",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d12+7 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Brave",
+        "text": "-1 to Evasion; +3 to Severe damage threshold"
+      }
+    ]
+  },
+  {
+    "name": "Hammer of Wrath",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+7 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Devastating",
+        "text": "Before you make an attack roll, you can mark a Stress to use a d20 as your damage die."
+      }
+    ]
+  },
+  {
+    "name": "Labrys Axe",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+7 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Protective",
+        "text": "+1 to Armor Score"
+      }
+    ]
+  },
+  {
+    "name": "Platinum Estoc",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8+7 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Piercing",
+        "text": "Damage dealt with this weapon treats the target's Major threshold as having a -2 penalty."
+      }
+    ]
+  },
+  {
+    "name": "Meridian Cutlass",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d10+5 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Dueling",
+        "text": "When there are no other creatures within Close range of the target, gain advantage on your attack roll against them."
+      }
+    ]
+  },
+  {
+    "name": "Retractable Saber",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d10+7 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Retractable",
+        "text": "The blade can be hidden in the hilt to avoid detection."
+      }
+    ]
+  },
+  {
+    "name": "Double Flail",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Very Close",
+    "damage": "d10+8 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Powerful",
+        "text": "On a successful attack, roll an additional damage die and discard the lowest result."
+      }
+    ]
+  },
+  {
+    "name": "Soldier's Pike",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Very Close",
+    "damage": "d10+5 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Braced",
+        "text": "When an adversary within this weapon's range deals damage to you, you can mark 2 Stress to force them to mark a Hit Point."
+      }
+    ]
+  },
+  {
+    "name": "Chained Scythe",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Instinct",
+    "range": "Very Close",
+    "damage": "d10+5 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Quick",
+        "text": "When you make an attack, you can mark a Stress to target another creature within range."
+      }
+    ]
+  },
+  {
+    "name": "Singing Sword",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Presence",
+    "range": "Very Close",
+    "damage": "d8+5 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Bolstering",
+        "text": "When you critically succeed on an attack, all PCs within Close range gain a Hope."
+      }
+    ]
+  },
+  {
+    "name": "Talon Blades",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Close",
+    "damage": "d10+7 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Brutal",
+        "text": "When you roll the maximum value on a damage die, roll an additional damage die."
+      }
+    ]
+  },
+  {
+    "name": "Bladed Star",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Knowledge",
+    "range": "Close",
+    "damage": "d8+7 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Rebounding",
+        "text": "When you throw this weapon, it returns to your hand. On a failed attack, you can reroll your attack with disadvantage."
+      }
+    ]
+  },
+  {
+    "name": "Black Powder Revolver",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Far",
+    "damage": "d6+8 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Reloading",
+        "text": "After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+      }
+    ]
+  },
+  {
+    "name": "Spiked Bow",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Very Far",
+    "damage": "d6+7 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Versatile",
+        "text": "This weapon can also be used with these statistics—Agility, Melee, d10+5."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Arcane Gauntlets",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+9 mag",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Advanced Brightsword",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+9 mag",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Advanced Hallowed Axe",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8+7 mag",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Advanced Shadowblade",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d8+6 phy/mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Otherworldly",
+        "text": "On a successful attack, you can deal physical or magic damage."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Glowing Rings",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Agility",
+    "range": "Very Close",
+    "damage": "d10+8 mag",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Advanced Hand Runes",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Very Close",
+    "damage": "d10+6 mag",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Advanced Enchanted Chakram",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Finesse",
+    "range": "Close",
+    "damage": "d6+7 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Ricochet",
+        "text": "When you throw this weapon, it returns to your hand. When you make an attack, you can mark a Stress to target another creature within Very Close range of the first target with that attack."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Returning Blade",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Finesse",
+    "range": "Close",
+    "damage": "d8+6 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Returning",
+        "text": "When this weapon is thrown within its range, it appears in your hand immediately after the attack."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Casting Dagger",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Close",
+    "damage": "d6+6 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Versatile",
+        "text": "This weapon can also be used with these statistics—Instinct, Melee, d8+6."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Shortstaff",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Close",
+    "damage": "d8+7 mag",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Advanced Dualstaff",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Far",
+    "damage": "d6+9 mag",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Advanced Scepter",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Presence",
+    "range": "Far",
+    "damage": "d6+6 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Versatile",
+        "text": "This weapon can also be used with these statistics—Presence, Melee, d8+4."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Runelock Pistol",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Far",
+    "damage": "d6+9 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Reloading",
+        "text": "After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Wand",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Far",
+    "damage": "d6+7 mag",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Advanced Arcane Rifle",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Agility",
+    "range": "Very Far",
+    "damage": "d10+9 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Aimed",
+        "text": "Your attack has disadvantage if the target is within Very Close range of you or within Melee range of one of your allies. You can mark a Stress to ignore this penalty."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Greatstaff",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Very Far",
+    "damage": "d6+6 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Powerful",
+        "text": "On a successful attack, roll an additional damage die and discard the lowest result."
+      }
+    ]
+  },
+  {
+    "name": "Rocket Maul",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+7 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Concussive",
+        "text": "On a successful attack, you can spend a Hope to knock the target back to Far range."
+      }
+    ]
+  },
+  {
+    "name": "Crystal Spear",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Finesse",
+    "range": "Very Close",
+    "damage": "d10+6 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Piercing",
+        "text": "Damage dealt with this weapon treats the target's Major threshold as having a -2 penalty."
+      }
+    ]
+  },
+  {
+    "name": "Arc Wand",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Presence",
+    "range": "Close",
+    "damage": "d8+6 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Bouncing",
+        "text": "Mark any number of Stress to target that many additional creatures in range of the attack."
+      }
+    ]
+  },
+  {
+    "name": "Rime Scepter",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Close",
+    "damage": "d8+6 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Freezing",
+        "text": "When an attack from this weapon causes a target to mark 2 or more HP, they become temporarily _Restrained._"
+      }
+    ]
+  },
+  {
+    "name": "Gunblade",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Agility",
+    "range": "Far",
+    "damage": "d6+6 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Versatile",
+        "text": "This weapon can also be used with these statistics—Agility, Melee, d8+6 phy."
+      }
+    ]
+  },
+  {
+    "name": "Staff of Augma",
+    "tier": "3",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Far",
+    "damage": "d6+7 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Catalytic",
+        "text": "On a successful attack, you can mark a Stress to give an ally within Close range a +3 bonus to their next attack roll."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Broadsword",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d8+9 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Reliable",
+        "text": "+1 to attack rolls"
+      }
+    ]
+  },
+  {
+    "name": "Legendary Katana",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d10+12 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Quick",
+        "text": "When you make an attack, you can mark a Stress to target another creature within range."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Longsword",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d10+12 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Legendary Battleaxe",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+12 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Legendary Brass Knuckles",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8+10 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Legendary Greatsword",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+12 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Massive",
+        "text": "-1 to Evasion; on a successful attack, roll an additional damage die and discard the lowest result."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Mace",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8+10 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Legendary Warhammer",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d12+12 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Heavy",
+        "text": "-1 to Evasion"
+      }
+    ]
+  },
+  {
+    "name": "Legendary Dagger",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8+10 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Legendary Quarterstaff",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Instinct",
+    "range": "Melee",
+    "damage": "d10+12 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Legendary Cutlass",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d8+10 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Legendary Rapier",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d8+9 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Quick",
+        "text": "When you make an attack, you can mark a Stress to target another creature within range."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Scimitar",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d8+10 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Legendary Twisted Dagger",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Knowledge",
+    "range": "Melee",
+    "damage": "d8+9 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Piercing",
+        "text": "Damage dealt with this weapon treats the target's Major threshold as having a -2 penalty."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Halberd",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Very Close",
+    "damage": "d10+11 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Cumbersome",
+        "text": "-1 to Finesse"
+      }
+    ]
+  },
+  {
+    "name": "Legendary Spear",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Very Close",
+    "damage": "d8+12 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Legendary Whipsword",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Very Close",
+    "damage": "d8+9 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Versatile",
+        "text": "This weapon can also be used with these statistics—Finesse, Melee, d10+9."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Rope Dart",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Instinct",
+    "range": "Close",
+    "damage": "d6+10 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Legendary Shortbow",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Far",
+    "damage": "d6+12 phy",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Legendary Crossbow",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Far",
+    "damage": "d6+10 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Legendary Longbow",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Very Far",
+    "damage": "d8+12 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Cumbersome",
+        "text": "-1 to Finesse"
+      }
+    ]
+  },
+  {
+    "name": "Dual-Ended Sword",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d10+9 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Quick",
+        "text": "When you make an attack, you can mark a Stress to target another creature within range."
+      }
+    ]
+  },
+  {
+    "name": "Impact Gauntlet",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+11 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Concussive",
+        "text": "On a successful attack, you can spend a Hope to knock the target back to Far range."
+      }
+    ]
+  },
+  {
+    "name": "Sledge Axe",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d12+13 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Destructive",
+        "text": "-1 to Agility; on a successful attack, all adversaries within Very Close range must mark a Stress."
+      }
+    ]
+  },
+  {
+    "name": "Curved Dagger",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8+9 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Serrated",
+        "text": "When you roll a 1 on a damage die, it deals 8 damage instead."
+      }
+    ]
+  },
+  {
+    "name": "Severed Dragon Claw",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Instinct",
+    "range": "Melee",
+    "damage": "d10+11 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Destructive",
+        "text": "-1 to Agility; on a successful attack, all adversaries within Very Close range must mark a Stress."
+      }
+    ]
+  },
+  {
+    "name": "Infinite Staff",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d10+9 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Extending",
+        "text": "You can increase the range of this weapon up to Very Far. You gain a -1 penalty to attack rolls for each step you increase the range by (such as Melee to Very Close, Very Close to Close, or Close to Far)."
+      }
+    ]
+  },
+  {
+    "name": "Bec de Corbin",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Very Close",
+    "damage": "d10+9 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Devastating",
+        "text": "Before you make an attack roll, you can mark a Stress to use a d20 as your damage die."
+      }
+    ]
+  },
+  {
+    "name": "Extended Polearm",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Very Close",
+    "damage": "d8+10 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Long",
+        "text": "This weapon's attack targets all adversaries in a line within range."
+      }
+    ]
+  },
+  {
+    "name": "Swinging Ropeblade",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Presence",
+    "range": "Close",
+    "damage": "d8+9 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Grappling",
+        "text": "On a successful attack, you can spend a Hope to _Restrain_ the target or pull them into Melee range with you."
+      }
+    ]
+  },
+  {
+    "name": "Black Powder Serpentine",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Strength",
+    "range": "Far",
+    "damage": "d8+12 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Incendiary",
+        "text": "-1 to Agility; on a successful attack, all creatures within Very Close range of the target must mark a Hit Point."
+      }
+    ]
+  },
+  {
+    "name": "Ricochet Axes",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Agility",
+    "range": "Far",
+    "damage": "d6+11 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Bouncing",
+        "text": "Mark 1 or more Stress to hit that many targets in range of the attack."
+      }
+    ]
+  },
+  {
+    "name": "Aantari Bow",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Far",
+    "damage": "d6+11 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Reliable",
+        "text": "+1 to attack rolls"
+      }
+    ]
+  },
+  {
+    "name": "Clockwork Crossbow",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Far",
+    "damage": "d6+11 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Quick",
+        "text": "When you make an attack, you can mark a Stress to target another creature within range."
+      }
+    ]
+  },
+  {
+    "name": "Arquebus",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Knowledge",
+    "range": "Far",
+    "damage": "d8+10 phy",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Reloading",
+        "text": "After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+      }
+    ]
+  },
+  {
+    "name": "Hand Cannon",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Physical",
+    "trait": "Finesse",
+    "range": "Very Far",
+    "damage": "d6+12 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Reloading",
+        "text": "After you make an attack, roll a d6. On a 1, you must mark a Stress to reload this weapon before you can fire it again."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Arcane Gauntlets",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+12 mag",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Legendary Brightsword",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+12 mag",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Legendary Hallowed Axe",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8+10 mag",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Legendary Shadowblade",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d8+9 phy/mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Otherworldly",
+        "text": "On a successful attack, you can deal physical or magic damage."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Glowing Rings",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Agility",
+    "range": "Very Close",
+    "damage": "d10+11 mag",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Legendary Hand Runes",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Very Close",
+    "damage": "d10+9 mag",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Legendary Enchanted Chakram",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Finesse",
+    "range": "Close",
+    "damage": "d6+10 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Ricochet",
+        "text": "When you throw this weapon, it returns to your hand. When you make an attack, you can mark a Stress to target another creature within Very Close range of the first target with that attack."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Returning Blade",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Finesse",
+    "range": "Close",
+    "damage": "d8+9 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Returning",
+        "text": "When this weapon is thrown within its range, it appears in your hand immediately after the attack."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Casting Dagger",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Close",
+    "damage": "d6+9 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Versatile",
+        "text": "This weapon can also be used with these statistics—Instinct, Melee, d8+9."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Shortstaff",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Close",
+    "damage": "d8+10 mag",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Legendary Dualstaff",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Far",
+    "damage": "d8+12 mag",
+    "burden": "Two-Handed"
+  },
+  {
+    "name": "Legendary Scepter",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Presence",
+    "range": "Far",
+    "damage": "d6+9 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Versatile",
+        "text": "This weapon can also be used with these statistics—Presence, Melee, d8+6."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Runelock Pistol",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Far",
+    "damage": "d6+12 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Reloading",
+        "text": "After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Wand",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Far",
+    "damage": "d6+10 mag",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Legendary Arcane Rifle",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Agility",
+    "range": "Very Far",
+    "damage": "d10+12 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Aimed",
+        "text": "Your attack has disadvantage if the target is within Very Close range of you or within Melee range of one of your allies. You can mark a Stress to ignore this penalty."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Greatstaff",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Very Far",
+    "damage": "d6+9 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Powerful",
+        "text": "On a successful attack, roll an additional damage die and discard the lowest result."
+      }
+    ]
+  },
+  {
+    "name": "Starmetal Blade",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d8+10 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Serrated",
+        "text": "When you roll a 1 on a damage die, it deals 8 damage instead."
+      }
+    ]
+  },
+  {
+    "name": "Sword of Light & Flame",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d10+11 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Hot",
+        "text": "This weapon cuts through solid material."
+      }
+    ]
+  },
+  {
+    "name": "Adder's Fang",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8+9 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Venomous",
+        "text": "When you deal Major or greater damage with this weapon, the target becomes temporarily _Vulnerable_."
+      }
+    ]
+  },
+  {
+    "name": "Demon's Edge",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d8+10 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Disturbing",
+        "text": "When you defeat a creature with this weapon, all adversaries within Close range must mark a Stress."
+      }
+    ]
+  },
+  {
+    "name": "Siphoning Gauntlets",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d10+9 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Lifestealing",
+        "text": "On a successful attack, roll a d6. On a result of 6, clear a Hit Point or clear a Stress."
+      }
+    ]
+  },
+  {
+    "name": "Midas Scythe",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Melee",
+    "damage": "d10+9 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Greedy",
+        "text": "Spend a handful of gold to gain a +1 bonus to your Proficiency on a damage roll."
+      }
+    ]
+  },
+  {
+    "name": "Storm God's Greataxe",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Strength",
+    "range": "Very Close",
+    "damage": "d10+9 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Bouncing",
+        "text": "Mark any number of Stress to target that many additional creatures in range of the attack."
+      }
+    ]
+  },
+  {
+    "name": "Ethereal Zweihänder",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Very Close",
+    "damage": "d10+9 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Ethereal",
+        "text": "You must mark a Stress to conjure this weapon. It lasts until the end of the scene."
+      }
+    ]
+  },
+  {
+    "name": "Floating Bladeshards",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Close",
+    "damage": "d8+9 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Powerful",
+        "text": "On a successful attack, roll an additional damage die and discard the lowest result."
+      }
+    ]
+  },
+  {
+    "name": "Bloodstaff",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Far",
+    "damage": "d20+7 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Painful",
+        "text": "Each time you make a successful attack, you must mark a Stress."
+      }
+    ]
+  },
+  {
+    "name": "Thistlebow",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Instinct",
+    "range": "Far",
+    "damage": "d6+13 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Reliable",
+        "text": "+1 to attack rolls"
+      }
+    ]
+  },
+  {
+    "name": "Gravity Arbalest",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Far",
+    "damage": "d8+6 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Magnetic",
+        "text": "When you make an attack with this weapon, you can spend a Hope to force all adversaries within Very Close range of the target to make a Reaction Roll (16). Creatures who fail must mark a Stress and are pulled into Melee range of the target."
+      }
+    ]
+  },
+  {
+    "name": "Wand of Essek",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Far",
+    "damage": "d8+13 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Timebending",
+        "text": "You can choose the target of your attack after making your attack roll."
+      }
+    ]
+  },
+  {
+    "name": "Magus Revolver",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Finesse",
+    "range": "Very Far",
+    "damage": "d6+13 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Reloading",
+        "text": "After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+      }
+    ]
+  },
+  {
+    "name": "Fusion Gloves",
+    "tier": "4",
+    "primary_or_secondary": "Primary",
+    "physical_or_magical": "Magic",
+    "trait": "Knowledge",
+    "range": "Very Far",
+    "damage": "d6+9 mag",
+    "burden": "Two-Handed",
+    "feature": [
+      {
+        "name": "Bonded",
+        "text": "Gain a bonus to your damage rolls equal to your level."
+      }
+    ]
+  },
+  {
+    "name": "Hatchet",
+    "tier": "1",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d8 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Follow-Up",
+        "text": "On a successful attack with your primary weapon within Melee range, you can mark a Stress to gain a +1 bonus to your Proficiency for this attack."
+      }
+    ]
+  },
+  {
+    "name": "Shortsword",
+    "tier": "1",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d8 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Paired",
+        "text": "+2 to primary weapon damage to targets within Melee range"
+      }
+    ]
+  },
+  {
+    "name": "Offhand Brass Knuckles",
+    "tier": "1",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Paired",
+        "text": "+2 to primary weapon damage to targets within Melee range"
+      }
+    ]
+  },
+  {
+    "name": "Round Shield",
+    "tier": "1",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Protective",
+        "text": "+1 to Armor Score"
+      }
+    ]
+  },
+  {
+    "name": "Tower Shield",
+    "tier": "1",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Barrier",
+        "text": "+2 to Armor Score; -1 to Evasion"
+      }
+    ]
+  },
+  {
+    "name": "Small Dagger",
+    "tier": "1",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Paired",
+        "text": "+2 to primary weapon damage to targets within Melee range"
+      }
+    ]
+  },
+  {
+    "name": "Throwing Knives",
+    "tier": "1",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Stockpiled",
+        "text": "You can throw this weapon within Close range by making an attack roll using Finesse. You don't have to retrieve it, as you always have another on hand."
+      }
+    ]
+  },
+  {
+    "name": "Fighting Cloak",
+    "tier": "1",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Padded",
+        "text": "+2 to damage thresholds"
+      }
+    ]
+  },
+  {
+    "name": "Rune Shield",
+    "tier": "1",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Knowledge",
+    "range": "Melee",
+    "damage": "d4 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Protective",
+        "text": "+1 to Armor Score"
+      }
+    ]
+  },
+  {
+    "name": "Focus Runes",
+    "tier": "1",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Instinct",
+    "range": "Very Close",
+    "damage": "d6 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Focused",
+        "text": "+1 to primary weapon damage to targets within Very Close range"
+      }
+    ]
+  },
+  {
+    "name": "Whip",
+    "tier": "1",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Presence",
+    "range": "Very Close",
+    "damage": "d6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Startling",
+        "text": "Mark a Stress to crack the whip and force all adversaries within Melee range back to Close range."
+      }
+    ]
+  },
+  {
+    "name": "Grappler",
+    "tier": "1",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Close",
+    "damage": "d6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Hooked",
+        "text": "On a successful attack, you can pull the target into Melee range."
+      }
+    ]
+  },
+  {
+    "name": "Hand Crossbow",
+    "tier": "1",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Far",
+    "damage": "d6+1 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Improved Hatchet",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d8+2 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Follow-Up",
+        "text": "On a successful attack with your primary weapon within Melee range, you can mark a Stress to gain a +1 bonus to your Proficiency for this attack."
+      }
+    ]
+  },
+  {
+    "name": "Improved Shortsword",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d8+2 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Paired",
+        "text": "+3 to primary weapon damage to targets within Melee range"
+      }
+    ]
+  },
+  {
+    "name": "Improved Offhand Brass Knuckles",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8+2 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Paired",
+        "text": "+3 to primary weapon damage to targets within Melee range"
+      }
+    ]
+  },
+  {
+    "name": "Improved Round Shield",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d4+2 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Protective",
+        "text": "+2 to Armor Score"
+      }
+    ]
+  },
+  {
+    "name": "Improved Tower Shield",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d6+2 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Barrier",
+        "text": "+3 to Armor Score; -1 to Evasion"
+      }
+    ]
+  },
+  {
+    "name": "Improved Small Dagger",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8+2 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Paired",
+        "text": "+3 to primary weapon damage to targets within Melee range"
+      }
+    ]
+  },
+  {
+    "name": "Improved Throwing Knives",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8+2 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Stockpiled",
+        "text": "You can throw this weapon within Close range by making an attack roll using Finesse. You don't have to retrieve it, as you always have another on hand."
+      }
+    ]
+  },
+  {
+    "name": "Improved Fighting Cloak",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d4+2 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Padded",
+        "text": "+3 to damage thresholds"
+      }
+    ]
+  },
+  {
+    "name": "Improved Rune Shield",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Knowledge",
+    "range": "Melee",
+    "damage": "d4+2 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Protective",
+        "text": "+2 to Armor Score"
+      }
+    ]
+  },
+  {
+    "name": "Improved Focus Runes",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Instinct",
+    "range": "Very Close",
+    "damage": "d6+2 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Focused",
+        "text": "+1 to primary weapon damage to targets within Very Close range"
+      }
+    ]
+  },
+  {
+    "name": "Improved Whip",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Presence",
+    "range": "Very Close",
+    "damage": "d6+2 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Startling",
+        "text": "Mark a Stress to crack the whip and force all adversaries within Melee range back to Close range."
+      }
+    ]
+  },
+  {
+    "name": "Improved Grappler",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Close",
+    "damage": "d6+2 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Hooked",
+        "text": "On a successful attack, you can pull the target into Melee range."
+      }
+    ]
+  },
+  {
+    "name": "Improved Hand Crossbow",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Far",
+    "damage": "d6+3 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Collapsible Baton",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Nonlethal",
+        "text": "When a target would mark any number of Hit Points from an attack with this weapon, they mark an equal number of Stress instead."
+      }
+    ]
+  },
+  {
+    "name": "Spiked Shield",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d6+2 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Double Duty",
+        "text": "+1 to Armor Score; +1 to primary weapon damage within Melee range"
+      }
+    ]
+  },
+  {
+    "name": "Parrying Dagger",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d6+2 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Parry",
+        "text": "When you are attacked, roll this weapon's damage dice. If any of the attacker's damage dice rolled the same value as your dice, the matching results are discarded from the attacker's damage dice before the damage you take is totaled."
+      }
+    ]
+  },
+  {
+    "name": "Eldritch Vambrace",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Instinct",
+    "range": "Melee",
+    "damage": "d8 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Deflecting",
+        "text": "When you are attacked, you can mark an Armor Slot to gain a bonus to your Evasion equal to your Armor Score against the attack."
+      }
+    ]
+  },
+  {
+    "name": "Segmented Staff",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Agility",
+    "range": "Very Close",
+    "damage": "d6+4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Double Duty",
+        "text": "+1 to Armor Score; +1 to primary weapon damage within Melee range"
+      }
+    ]
+  },
+  {
+    "name": "Razor Wire",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Very Close",
+    "damage": "d6+3 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Entangling",
+        "text": "On a successful attack with your primary weapon against a target within Very Close range, you can spend a Hope to make the target temporarily _Vulnerable_."
+      }
+    ]
+  },
+  {
+    "name": "Returning Axe",
+    "tier": "2",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Agility",
+    "range": "Close",
+    "damage": "d6+4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Returning",
+        "text": "When this weapon is thrown within its range, it appears in your hand immediately after the attack."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Hatchet",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d8+4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Follow-Up",
+        "text": "On a successful attack with your primary weapon within Melee range, you can mark a Stress to gain a +1 bonus to your Proficiency for this attack."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Shortsword",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d8+4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Paired",
+        "text": "+4 to primary weapon damage to targets within Melee range"
+      }
+    ]
+  },
+  {
+    "name": "Advanced Offhand Brass Knuckles",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8+4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Paired",
+        "text": "+4 to primary weapon damage to targets within Melee range"
+      }
+    ]
+  },
+  {
+    "name": "Advanced Round Shield",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d4+4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Protective",
+        "text": "+3 to Armor Score"
+      }
+    ]
+  },
+  {
+    "name": "Advanced Tower Shield",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d6+4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Barrier",
+        "text": "+4 to Armor Score; -1 to Evasion"
+      }
+    ]
+  },
+  {
+    "name": "Advanced Small Dagger",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8+4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Paired",
+        "text": "+4 to primary weapon damage to targets within Melee range"
+      }
+    ]
+  },
+  {
+    "name": "Advanced Throwing Knives",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8+4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Stockpiled",
+        "text": "You can throw this weapon within Close range by making an attack roll using Finesse. You don't have to retrieve it, as you always have another on hand."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Fighting Cloak",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d4+4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Padded",
+        "text": "+4 to damage thresholds"
+      }
+    ]
+  },
+  {
+    "name": "Advanced Rune Shield",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Knowledge",
+    "range": "Melee",
+    "damage": "d4+4 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Protective",
+        "text": "+3 to Armor Score"
+      }
+    ]
+  },
+  {
+    "name": "Advanced Focus Runes",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Instinct",
+    "range": "Very Close",
+    "damage": "d6+4 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Focused",
+        "text": "+1 to primary weapon damage to targets within Very Close range"
+      }
+    ]
+  },
+  {
+    "name": "Advanced Whip",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Presence",
+    "range": "Very Close",
+    "damage": "d6+4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Startling",
+        "text": "Mark a Stress to crack the whip and force all adversaries within Melee range back to Close range."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Grappler",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Close",
+    "damage": "d6+4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Hooked",
+        "text": "On a successful attack, you can pull the target into Melee range."
+      }
+    ]
+  },
+  {
+    "name": "Advanced Hand Crossbow",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Far",
+    "damage": "d6+5 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Buckler",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d4+4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Deflecting",
+        "text": "When you are attacked, you can mark an Armor Slot to gain a bonus to your Evasion equal to your available Armor Score against the attack."
+      }
+    ]
+  },
+  {
+    "name": "Tinker's Hammer",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8+4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Trusty",
+        "text": "+1 to attack rolls made with your primary weapon"
+      }
+    ]
+  },
+  {
+    "name": "Vorpal Shard",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Knowledge",
+    "range": "Melee",
+    "damage": "d4 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Targeted",
+        "text": "When you fail a weapon attack, you can spend a Hope to succeed on your next weapon attack."
+      }
+    ]
+  },
+  {
+    "name": "Soul Chain",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Presence",
+    "range": "Very Close",
+    "damage": "d6+5 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Draining",
+        "text": "On a successful attack, you can spend a Hope to force the target to mark a Stress. If they do, you clear a Stress."
+      }
+    ]
+  },
+  {
+    "name": "Powered Gauntlet",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Knowledge",
+    "range": "Close",
+    "damage": "d6+4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Charged",
+        "text": "Mark a Stress to gain a +1 bonus to your Proficiency on a primary weapon attack."
+      }
+    ]
+  },
+  {
+    "name": "War Dart",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Agility",
+    "range": "Far",
+    "damage": "d6+5 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Versatile",
+        "text": "This weapon can also be used with these statistics—Agility, Melee, d8+5."
+      }
+    ]
+  },
+  {
+    "name": "Hand Sling",
+    "tier": "3",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Very Far",
+    "damage": "d6+4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Versatile",
+        "text": "This weapon can also be used with these statistics—Finesse, Close, d8+4."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Hatchet",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d8+6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Follow-Up",
+        "text": "On a successful attack with your primary weapon within Melee range, you can mark a Stress to gain a +1 bonus to your Proficiency for this attack."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Shortsword",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d8+6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Paired",
+        "text": "+5 to primary weapon damage to targets within Melee range"
+      }
+    ]
+  },
+  {
+    "name": "Legendary Offhand Brass Knuckles",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d8+6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Paired",
+        "text": "+5 to primary weapon damage to targets within Melee range"
+      }
+    ]
+  },
+  {
+    "name": "Legendary Round Shield",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d4+6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Protective",
+        "text": "+4 to Armor Score"
+      }
+    ]
+  },
+  {
+    "name": "Legendary Tower Shield",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d6+6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Barrier",
+        "text": "+5 to Armor Score; -1 to Evasion."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Small Dagger",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8+6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Paired",
+        "text": "+5 to primary weapon damage to targets within Melee range"
+      }
+    ]
+  },
+  {
+    "name": "Legendary Throwing Knives",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d8+6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Stockpiled",
+        "text": "You can throw this weapon within Close range by making an attack roll using Finesse. You don't have to retrieve it, as you always have another on hand."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Fighting Cloak",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d4+6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Padded",
+        "text": "+5 to damage thresholds"
+      }
+    ]
+  },
+  {
+    "name": "Legendary Rune Shield",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Knowledge",
+    "range": "Melee",
+    "damage": "d4+6 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Protective",
+        "text": "+4 to Armor Score"
+      }
+    ]
+  },
+  {
+    "name": "Legendary Focus Runes",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Instinct",
+    "range": "Very Close",
+    "damage": "d6+6 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Focused",
+        "text": "+1 to primary weapon damage to targets within Very Close range"
+      }
+    ]
+  },
+  {
+    "name": "Legendary Whip",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Presence",
+    "range": "Very Close",
+    "damage": "d6+6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Startling",
+        "text": "Mark a Stress to crack the whip and force all adversaries within Melee range back to Close range."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Grappler",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Close",
+    "damage": "d6+6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Hooked",
+        "text": "On a successful attack, you can pull the target into Melee range."
+      }
+    ]
+  },
+  {
+    "name": "Legendary Hand Crossbow",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Far",
+    "damage": "d6+7 phy",
+    "burden": "One-Handed"
+  },
+  {
+    "name": "Braveshield",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Agility",
+    "range": "Melee",
+    "damage": "d4+6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Sheltering",
+        "text": "When you mark an Armor Slot, it reduces damage for you and all allies within Melee range of you who took the same damage."
+      }
+    ]
+  },
+  {
+    "name": "Knuckle Claws",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Strength",
+    "range": "Melee",
+    "damage": "d6+8 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Doubled Up",
+        "text": "When you make an attack with your primary weapon, you can deal damage to another target within Melee range."
+      }
+    ]
+  },
+  {
+    "name": "Void Needle",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Finesse",
+    "range": "Melee",
+    "damage": "d4+6 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Inverted",
+        "text": "When you roll a weapon attack with Fear, you gain a Hope."
+      }
+    ]
+  },
+  {
+    "name": "Echo Blade",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Presence",
+    "range": "Melee",
+    "damage": "d4+6 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Doubled Up",
+        "text": "When you succeed on an attack with your primary weapon, you can deal damage to another target within Melee range."
+      }
+    ]
+  },
+  {
+    "name": "Möbius Orb",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Knowledge",
+    "range": "Melee",
+    "damage": "d8+6 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Recursive",
+        "text": "When you roll the maximum value on a damage die, roll an additional damage die and add the result to the total damage. This feature can trigger repeatedly."
+      }
+    ]
+  },
+  {
+    "name": "Primer Shard",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Instinct",
+    "range": "Very Close",
+    "damage": "d4 phy",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Locked On",
+        "text": "On a successful attack, your next attack against the same target with your primary weapon automatically succeeds."
+      }
+    ]
+  },
+  {
+    "name": "Blackblood Tendril",
+    "tier": "4",
+    "primary_or_secondary": "Secondary",
+    "physical_or_magical": "",
+    "trait": "Instinct",
+    "range": "Close",
+    "damage": "d6+8 mag",
+    "burden": "One-Handed",
+    "feature": [
+      {
+        "name": "Poisonous",
+        "text": "When a target marks any number of Hit Points from an attack you rolled with Fear, they mark an equal number of Stress."
+      }
+    ]
+  }
+]

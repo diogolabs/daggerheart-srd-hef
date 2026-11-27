@@ -1,0 +1,8 @@
+# Varinha avançada
+
+**_3º Patamar_** _Arma Principal_ _Mágica_
+
+- **Atributo:** Conhecimento
+- **Alcance:** Distante
+- **Dano:** d6+7 mág
+- **Empunhadura:** Uma mão

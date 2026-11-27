@@ -1,0 +1,304 @@
+Name,Tier,Primary or Secondary,Physical or Magical,Trait,Range,Damage,Burden,Feature 1 Name,Feature 1 Text
+Broadsword,1,Primary,Physical,Agility,Melee,d8 phy,One-Handed,Reliable,+1 to attack rolls
+Katana,1,Primary,Physical,Agility,Melee,d10+3 phy,Two-Handed,Quick,"When you make an attack, you can mark a Stress to target another creature within range."
+Longsword,1,Primary,Physical,Agility,Melee,d10+3 phy,Two-Handed,,
+Battleaxe,1,Primary,Physical,Strength,Melee,d10+3 phy,Two-Handed,,
+Brass Knuckles,1,Primary,Physical,Strength,Melee,d8+1 phy,One-Handed,,
+Greatsword,1,Primary,Physical,Strength,Melee,d10+3 phy,Two-Handed,Massive,"-1 to Evasion; on a successful attack, roll an additional damage die and discard the lowest result."
+Mace,1,Primary,Physical,Strength,Melee,d8+1 phy,One-Handed,,
+Warhammer,1,Primary,Physical,Strength,Melee,d12+3 phy,Two-Handed,Heavy,-1 to Evasion
+Dagger,1,Primary,Physical,Finesse,Melee,d8+1 phy,One-Handed,,
+Quarterstaff,1,Primary,Physical,Instinct,Melee,d10+3 phy,Two-Handed,,
+Cutlass,1,Primary,Physical,Presence,Melee,d8+1 phy,One-Handed,,
+Rapier,1,Primary,Physical,Presence,Melee,d8 phy,One-Handed,Quick,"When you make an attack, you can mark a Stress to target another creature within range."
+Scimitar,1,Primary,Physical,Presence,Melee,d8+1 phy,One-Handed,,
+Twisted Dagger,1,Primary,Physical,Knowledge,Melee,d8 phy,One-Handed,Piercing,Damage dealt with this weapon treats the target's Major threshold as having a -2 penalty.
+Halberd,1,Primary,Physical,Strength,Very Close,d10+2 phy,Two-Handed,Cumbersome,-1 to Finesse
+Spear,1,Primary,Physical,Finesse,Very Close,d8+3 phy,Two-Handed,,
+Whipsword,1,Primary,Physical,Finesse,Very Close,d8 phy,One-Handed,Versatile,"This weapon can also be used with these statistics—Finesse, Melee, d10."
+Rope Dart,1,Primary,Physical,Instinct,Close,d6+1 phy,Two-Handed,,
+Shortbow,1,Primary,Physical,Agility,Far,d6+3 phy,Two-Handed,,
+Crossbow,1,Primary,Physical,Finesse,Far,d6+1 phy,One-Handed,,
+Longbow,1,Primary,Physical,Agility,Very Far,d8+3 phy,Two-Handed,Cumbersome,-1 to Finesse
+Arcane Gauntlets,1,Primary,Magic,Strength,Melee,d10+3 mag,Two-Handed,,
+Brightsword,1,Primary,Magic,Strength,Melee,d10+3 mag,Two-Handed,,
+Hallowed Axe,1,Primary,Magic,Strength,Melee,d8+1 mag,One-Handed,,
+Shadowblade,1,Primary,Magic,Presence,Melee,d8 phy/mag,One-Handed,Otherworldly,"On a successful attack, you can deal physical or magic damage."
+Glowing Rings,1,Primary,Magic,Agility,Very Close,d10+2 mag,Two-Handed,,
+Hand Runes,1,Primary,Magic,Instinct,Very Close,d10 mag,One-Handed,,
+Enchanted Chakram,1,Primary,Magic,Finesse,Close,d6+1 mag,One-Handed,Ricochet,"When you throw this weapon, it returns to your hand. When you make an attack, you can mark a Stress to target another creature within Very Close range of the first target with that attack."
+Returning Blade,1,Primary,Magic,Finesse,Close,d8 mag,One-Handed,Returning,"When this weapon is thrown within its range, it appears in your hand immediately after the attack."
+Casting Dagger,1,Primary,Magic,Instinct,Close,d6 mag,One-Handed,Versatile,"This weapon can also be used with these statistics—Instinct, Melee, d8."
+Shortstaff,1,Primary,Magic,Instinct,Close,d8+1 mag,One-Handed,,
+Dualstaff,1,Primary,Magic,Instinct,Far,d6+3 mag,Two-Handed,,
+Scepter,1,Primary,Magic,Presence,Far,d6 mag,Two-Handed,Versatile,"This weapon can also be used with these statistics—Presence, Melee, d8."
+Runelock Pistol,1,Primary,Magic,Knowledge,Far,d6+3 mag,One-Handed,Reloading,"After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+Wand,1,Primary,Magic,Knowledge,Far,d6+1 mag,One-Handed,,
+Arcane Rifle,1,Primary,Magic,Agility,Very Far,d10+3 mag,Two-Handed,Aimed,Your attack has disadvantage if the target is within Very Close range of you or within Melee range of one of your allies. You can mark a Stress to ignore this penalty.
+Greatstaff,1,Primary,Magic,Knowledge,Very Far,d6 mag,Two-Handed,Powerful,"On a successful attack, roll an additional damage die and discard the lowest result."
+Improved Broadsword,2,Primary,Physical,Agility,Melee,d8+3 phy,One-Handed,Reliable,+1 to attack rolls
+Improved Katana,2,Primary,Physical,Agility,Melee,d10+6 phy,Two-Handed,Quick,"When you make an attack, you can mark a Stress to target another creature within range."
+Improved Longsword,2,Primary,Physical,Agility,Melee,d10+6 phy,Two-Handed,,
+Improved Battleaxe,2,Primary,Physical,Strength,Melee,d10+6 phy,Two-Handed,,
+Improved Brass Knuckles,2,Primary,Physical,Strength,Melee,d8+4 phy,One-Handed,,
+Improved Greatsword,2,Primary,Physical,Strength,Melee,d10+6 phy,Two-Handed,Massive,"-1 to Evasion; on a successful attack, roll an additional damage die and discard the lowest result."
+Improved Mace,2,Primary,Physical,Strength,Melee,d8+4 phy,One-Handed,,
+Improved Warhammer,2,Primary,Physical,Strength,Melee,d12+6 phy,Two-Handed,Heavy,-1 to Evasion
+Improved Dagger,2,Primary,Physical,Finesse,Melee,d8+4 phy,One-Handed,,
+Improved Quarterstaff,2,Primary,Physical,Instinct,Melee,d10+6 phy,Two-Handed,,
+Improved Cutlass,2,Primary,Physical,Presence,Melee,d8+4 phy,One-Handed,,
+Improved Rapier,2,Primary,Physical,Presence,Melee,d8+3 phy,One-Handed,Quick,"When you make an attack, you can mark a Stress to target another creature within range."
+Improved Scimitar,2,Primary,Physical,Presence,Melee,d8+4 phy,One-Handed,,
+Improved Twisted Dagger,2,Primary,Physical,Knowledge,Melee,d8+3 phy,One-Handed,Piercing,Damage dealt with this weapon treats the target's Major threshold as having a -2 penalty.
+Improved Halberd,2,Primary,Physical,Strength,Very Close,d10+5 phy,Two-Handed,Cumbersome,-1 to Finesse
+Improved Spear,2,Primary,Physical,Finesse,Very Close,d8+6 phy,Two-Handed,,
+Improved Whipsword,2,Primary,Physical,Finesse,Very Close,d8+3 phy,One-Handed,Versatile,"This weapon can also be used with these statistics—Finesse, Melee, d10+3."
+Improved Rope Dart,2,Primary,Physical,Instinct,Close,d6+4 phy,Two-Handed,,
+Improved Shortbow,2,Primary,Physical,Agility,Far,d6+6 phy,Two-Handed,,
+Improved Crossbow,2,Primary,Physical,Finesse,Far,d6+4 phy,One-Handed,,
+Improved Longbow,2,Primary,Physical,Agility,Very Far,d8+6 phy,Two-Handed,Cumbersome,-1 to Finesse
+Gilded Falchion,2,Primary,Physical,Strength,Melee,d10+4 phy,One-Handed,Powerful,"On a successful attack, roll an additional damage die and discard the lowest result."
+Knuckle Blades,2,Primary,Physical,Strength,Melee,d10+6 phy,Two-Handed,Brutal,"When you roll the maximum value on a damage die, roll an additional damage die."
+War Pick,2,Primary,Physical,Strength,Melee,d8+3 phy,One-Handed,Deadly,"When you deal Severe damage, the target must mark an additional HP."
+Cane Sword,2,Primary,Physical,Finesse,Melee,d8+4 phy,One-Handed,Retractable,The blade can be hidden in the cane to avoid detection.
+Urok Broadsword,2,Primary,Physical,Finesse,Melee,d8+3 phy,One-Handed,Deadly,"When you deal Severe damage, the target must mark an additional HP."
+Bladed Fan,2,Primary,Physical,Presence,Melee,d8+3 phy,One-Handed,Parry,"When you are attacked, roll this weapon's damage dice. If any of the attacker's damage dice rolled the same value as your dice, the matching results are discarded from the attacker's damage dice before the damage you take is totaled."
+Cyrurgien's Scalpel,2,Primary,Physical,Knowledge,Melee,d8+3 phy,One-Handed,Scary,"On a successful attack, the target must mark a Stress."
+Bladed Whip,2,Primary,Physical,Agility,Very Close,d8+3 phy,One-Handed,Quick,"When you make an attack, you can mark a Stress to target another creature within range."
+Javelins,2,Primary,Physical,Agility,Very Close,d6+6 phy,One-Handed,Stockpiled,"You can throw this weapon at a target within Far range by making an attack roll using Agility without having to retrieve it, as you always have another one on hand."
+Steelforged Halberd,2,Primary,Physical,Strength,Very Close,d8+4 phy,Two-Handed,Scary,"On a successful attack, the target must mark a Stress."
+War Scythe,2,Primary,Physical,Finesse,Very Close,d8+5 phy,Two-Handed,Reliable,+1 to attack rolls
+Lance,2,Primary,Physical,Instinct,Very Close,d10+5 phy,Two-Handed,Cumbersome,-1 to Finesse
+Blunderbuss,2,Primary,Physical,Finesse,Close,d8+6 phy,Two-Handed,Reloading,"After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+Greatbow,2,Primary,Physical,Strength,Far,d6+6 phy,Two-Handed,Powerful,"On a successful attack, roll an additional damage die and discard the lowest result."
+Finehair Bow,2,Primary,Physical,Agility,Very Far,d6+5 phy,Two-Handed,Reliable,+1 to attack rolls
+Improved Arcane Gauntlets,2,Primary,Magic,Strength,Melee,d10+6 mag,Two-Handed,,
+Improved Brightsword,2,Primary,Magic,Strength,Melee,d10+6 mag,Two-Handed,,
+Improved Hallowed Axe,2,Primary,Magic,Strength,Melee,d8+4 mag,One-Handed,,
+Improved Shadowblade,2,Primary,Magic,Presence,Melee,d8+3 phy/mag,One-Handed,Otherworldly,"On a successful attack, you can deal physical or magic damage."
+Improved Glowing Rings,2,Primary,Magic,Agility,Very Close,d10+5 mag,Two-Handed,,
+Improved Hand Runes,2,Primary,Magic,Instinct,Very Close,d10+3 mag,One-Handed,,
+Improved Enchanted Chakram,2,Primary,Magic,Finesse,Close,d6+4 mag,One-Handed,Ricochet,"When you throw this weapon, it returns to your hand. When you make an attack, you can mark a Stress to target another creature within Very Close range of the first target with that attack."
+Improved Returning Blade,2,Primary,Magic,Finesse,Close,d8+3 mag,One-Handed,Returning,"When this weapon is thrown within its range, it appears in your hand immediately after the attack."
+Improved Casting Dagger,2,Primary,Magic,Instinct,Close,d6+3 mag,One-Handed,Versatile,"This weapon can also be used with these statistics—Instinct, Melee, d8+3."
+Improved Shortstaff,2,Primary,Magic,Instinct,Close,d8+4 mag,One-Handed,,
+Improved Dualstaff,2,Primary,Magic,Instinct,Far,d6+6 mag,Two-Handed,,
+Improved Scepter,2,Primary,Magic,Presence,Far,d6+3 mag,Two-Handed,Versatile,"This weapon can also be used with these statistics—Presence, Melee, d8+3."
+Improved Runelock Pistol,2,Primary,Magic,Knowledge,Far,d6+6 mag,One-Handed,Reloading,"After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+Improved Wand,2,Primary,Magic,Knowledge,Far,d6+4 mag,One-Handed,,
+Improved Arcane Rifle,2,Primary,Magic,Agility,Very Far,d10+6 mag,Two-Handed,Aimed,Your attack has disadvantage if the target is within Very Close range of you or within Melee range of one of your allies. You can mark a Stress to ignore this penalty.
+Improved Greatstaff,2,Primary,Magic,Knowledge,Very Far,d6+3 mag,Two-Handed,Powerful,"On a successful attack, roll an additional damage die and discard the lowest result."
+Ego Blade,2,Primary,Magic,Agility,Melee,d12+4 mag,One-Handed,Pompous,You must have a Presence of 0 or lower to use this weapon.
+Casting Sword,2,Primary,Magic,Strength,Melee,d10+4 mag,Two-Handed,Versatile,"This weapon can also be used with these statistics—Knowledge, Far, d6+3."
+Enchanted Shillelagh,2,Primary,Magic,Strength,Melee,d8+3 mag,One-Handed,Protective,+1 to your Armor Score
+Devouring Dagger,2,Primary,Magic,Finesse,Melee,d8+4 mag,One-Handed,Scary,"On a successful attack, the target must mark a Stress."
+Displacement Razor,2,Primary,Magic,Finesse,Melee,d8+3 mag,Two-Handed,Omnipresent,"You can make attacks against targets within Very Far range, but must do so with disadvantage."
+Hammer of Exota,2,Primary,Magic,Instinct,Melee,d8+6 mag,Two-Handed,Eruptive,"On a successful attack against a target within Melee range, all other adversaries within Very Close range must succeed on a reaction roll (14) or take half damage."
+Spellbound Bangles,2,Primary,Magic,Knowledge,Melee,d10+6 mag,Two-Handed,,
+Fury Gem,2,Primary,Magic,Instinct,Close,d8+3 mag,One-Handed,Burning,"When you roll the maximum result on a damage die, the target must mark a Stress."
+Enchanted Lute,2,Primary,Magic,Presence,Close,d8+3 mag,Two-Handed,Invigorating,"On a successful attack, roll a d4. On a result of 4, clear a Stress."
+Splintershaft Bow,2,Primary,Magic,Agility,Far,d6+6 mag,Two-Handed,Volleyed,Spend a Hope to target a group of creatures within range. Targets you succeed against take half damage.
+Yutari Bloodbow,2,Primary,Magic,Finesse,Far,d6+4 mag,Two-Handed,Brutal,"When you roll the maximum value on a damage die, roll an additional damage die."
+Elder Bow,2,Primary,Magic,Instinct,Far,d6+4 mag,Two-Handed,Powerful,"On a successful attack, roll an additional damage die and discard the lowest result."
+Scepter of Elias,2,Primary,Magic,Presence,Far,d6+3 mag,One-Handed,Invigorating,"On a successful attack, roll a d4. On a result of 4, clear a Stress."
+Wand of Enthrallment,2,Primary,Magic,Presence,Far,d6+4 mag,One-Handed,Persuasive,"Before you make a Presence Roll, you can mark a Stress to gain a +2 bonus to the result."
+Keeper's Staff,2,Primary,Magic,Knowledge,Far,d6+4 mag,Two-Handed,Reliable,+1 to attack rolls
+Advanced Broadsword,3,Primary,Physical,Agility,Melee,d8+6 phy,One-Handed,Reliable,+1 to attack rolls
+Advanced Katana,3,Primary,Physical,Agility,Melee,d10+9 phy,Two-Handed,Quick,"When you make an attack, you can mark a Stress to target another creature within range."
+Advanced Longsword,3,Primary,Physical,Agility,Melee,d10+9 phy,Two-Handed,,
+Advanced Battleaxe,3,Primary,Physical,Strength,Melee,d10+9 phy,Two-Handed,,
+Advanced Brass Knuckles,3,Primary,Physical,Strength,Melee,d8+7 phy,One-Handed,,
+Advanced Greatsword,3,Primary,Physical,Strength,Melee,d10+9 phy,Two-Handed,Massive,"-1 to Evasion; on a successful attack, roll an additional damage die and discard the lowest result."
+Advanced Mace,3,Primary,Physical,Strength,Melee,d8+7 phy,One-Handed,,
+Advanced Warhammer,3,Primary,Physical,Strength,Melee,d12+9 phy,Two-Handed,Heavy,-1 to Evasion
+Advanced Dagger,3,Primary,Physical,Finesse,Melee,d8+7 phy,One-Handed,,
+Advanced Quarterstaff,3,Primary,Physical,Instinct,Melee,d10+9 phy,Two-Handed,,
+Advanced Cutlass,3,Primary,Physical,Presence,Melee,d8+7 phy,One-Handed,,
+Advanced Rapier,3,Primary,Physical,Presence,Melee,d8+6 phy,One-Handed,Quick,"When you make an attack, you can mark a Stress to target another creature within range."
+Advanced Scimitar,3,Primary,Physical,Presence,Melee,d8+7 phy,One-Handed,,
+Advanced Twisted Dagger,3,Primary,Physical,Knowledge,Melee,d8+6 phy,One-Handed,Piercing,Damage dealt with this weapon treats the target's Major threshold as having a -2 penalty.
+Advanced Halberd,3,Primary,Physical,Strength,Very Close,d10+8 phy,Two-Handed,Cumbersome,-1 to Finesse
+Advanced Spear,3,Primary,Physical,Finesse,Very Close,d8+9 phy,Two-Handed,,
+Advanced Whipsword,3,Primary,Physical,Finesse,Very Close,d8+6 phy,One-Handed,Versatile,"This weapon can also be used with these statistics—Finesse, Melee, d10+6."
+Advanced Rope Dart,3,Primary,Physical,Instinct,Close,d6+7 phy,Two-Handed,,
+Advanced Shortbow,3,Primary,Physical,Agility,Far,d6+9 phy,Two-Handed,,
+Advanced Crossbow,3,Primary,Physical,Finesse,Far,d6+7 phy,One-Handed,,
+Advanced Longbow,3,Primary,Physical,Agility,Very Far,d8+9 phy,Two-Handed,Cumbersome,-1 to Finesse
+Flickerfly Blade,3,Primary,Physical,Agility,Melee,d8+5 phy,One-Handed,Sharpwing,Gain a bonus to your damage rolls equal to your Agility.
+Blitz Hammer,3,Primary,Physical,Strength,Melee,d10+7 phy,Two-Handed,Accelerator,"Once per scene, mark a Stress to move to Far range then make an attack. Gain a +1 bonus to your Proficiency on this attack."
+Bravesword,3,Primary,Physical,Strength,Melee,d12+7 phy,Two-Handed,Brave,-1 to Evasion; +3 to Severe damage threshold
+Hammer of Wrath,3,Primary,Physical,Strength,Melee,d10+7 phy,Two-Handed,Devastating,"Before you make an attack roll, you can mark a Stress to use a d20 as your damage die."
+Labrys Axe,3,Primary,Physical,Strength,Melee,d10+7 phy,Two-Handed,Protective,+1 to Armor Score
+Platinum Estoc,3,Primary,Physical,Finesse,Melee,d8+7 phy,One-Handed,Piercing,Damage dealt with this weapon treats the target's Major threshold as having a -2 penalty.
+Meridian Cutlass,3,Primary,Physical,Presence,Melee,d10+5 phy,One-Handed,Dueling,"When there are no other creatures within Close range of the target, gain advantage on your attack roll against them."
+Retractable Saber,3,Primary,Physical,Presence,Melee,d10+7 phy,One-Handed,Retractable,The blade can be hidden in the hilt to avoid detection.
+Double Flail,3,Primary,Physical,Agility,Very Close,d10+8 phy,Two-Handed,Powerful,"On a successful attack, roll an additional damage die and discard the lowest result."
+Soldier's Pike,3,Primary,Physical,Agility,Very Close,d10+5 phy,Two-Handed,Braced,"When an adversary within this weapon's range deals damage to you, you can mark 2 Stress to force them to mark a Hit Point."
+Chained Scythe,3,Primary,Physical,Instinct,Very Close,d10+5 phy,Two-Handed,Quick,"When you make an attack, you can mark a Stress to target another creature within range."
+Singing Sword,3,Primary,Physical,Presence,Very Close,d8+5 phy,One-Handed,Bolstering,"When you critically succeed on an attack, all PCs within Close range gain a Hope."
+Talon Blades,3,Primary,Physical,Finesse,Close,d10+7 phy,Two-Handed,Brutal,"When you roll the maximum value on a damage die, roll an additional damage die."
+Bladed Star,3,Primary,Physical,Knowledge,Close,d8+7 phy,One-Handed,Rebounding,"When you throw this weapon, it returns to your hand. On a failed attack, you can reroll your attack with disadvantage."
+Black Powder Revolver,3,Primary,Physical,Finesse,Far,d6+8 phy,One-Handed,Reloading,"After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+Spiked Bow,3,Primary,Physical,Agility,Very Far,d6+7 phy,Two-Handed,Versatile,"This weapon can also be used with these statistics—Agility, Melee, d10+5."
+Advanced Arcane Gauntlets,3,Primary,Magic,Strength,Melee,d10+9 mag,Two-Handed,,
+Advanced Brightsword,3,Primary,Magic,Strength,Melee,d10+9 mag,Two-Handed,,
+Advanced Hallowed Axe,3,Primary,Magic,Strength,Melee,d8+7 mag,One-Handed,,
+Advanced Shadowblade,3,Primary,Magic,Presence,Melee,d8+6 phy/mag,One-Handed,Otherworldly,"On a successful attack, you can deal physical or magic damage."
+Advanced Glowing Rings,3,Primary,Magic,Agility,Very Close,d10+8 mag,Two-Handed,,
+Advanced Hand Runes,3,Primary,Magic,Instinct,Very Close,d10+6 mag,One-Handed,,
+Advanced Enchanted Chakram,3,Primary,Magic,Finesse,Close,d6+7 mag,One-Handed,Ricochet,"When you throw this weapon, it returns to your hand. When you make an attack, you can mark a Stress to target another creature within Very Close range of the first target with that attack."
+Advanced Returning Blade,3,Primary,Magic,Finesse,Close,d8+6 mag,One-Handed,Returning,"When this weapon is thrown within its range, it appears in your hand immediately after the attack."
+Advanced Casting Dagger,3,Primary,Magic,Instinct,Close,d6+6 mag,One-Handed,Versatile,"This weapon can also be used with these statistics—Instinct, Melee, d8+6."
+Advanced Shortstaff,3,Primary,Magic,Instinct,Close,d8+7 mag,One-Handed,,
+Advanced Dualstaff,3,Primary,Magic,Instinct,Far,d6+9 mag,Two-Handed,,
+Advanced Scepter,3,Primary,Magic,Presence,Far,d6+6 mag,Two-Handed,Versatile,"This weapon can also be used with these statistics—Presence, Melee, d8+4."
+Advanced Runelock Pistol,3,Primary,Magic,Knowledge,Far,d6+9 mag,One-Handed,Reloading,"After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+Advanced Wand,3,Primary,Magic,Knowledge,Far,d6+7 mag,One-Handed,,
+Advanced Arcane Rifle,3,Primary,Magic,Agility,Very Far,d10+9 mag,Two-Handed,Aimed,Your attack has disadvantage if the target is within Very Close range of you or within Melee range of one of your allies. You can mark a Stress to ignore this penalty.
+Advanced Greatstaff,3,Primary,Magic,Knowledge,Very Far,d6+6 mag,Two-Handed,Powerful,"On a successful attack, roll an additional damage die and discard the lowest result."
+Rocket Maul,3,Primary,Magic,Strength,Melee,d10+7 mag,Two-Handed,Concussive,"On a successful attack, you can spend a Hope to knock the target back to Far range."
+Crystal Spear,3,Primary,Magic,Finesse,Very Close,d10+6 mag,One-Handed,Piercing,Damage dealt with this weapon treats the target's Major threshold as having a -2 penalty.
+Arc Wand,3,Primary,Magic,Presence,Close,d8+6 mag,One-Handed,Bouncing,Mark any number of Stress to target that many additional creatures in range of the attack.
+Rime Scepter,3,Primary,Magic,Knowledge,Close,d8+6 mag,One-Handed,Freezing,"When an attack from this weapon causes a target to mark 2 or more HP, they become temporarily _Restrained._"
+Gunblade,3,Primary,Magic,Agility,Far,d6+6 mag,One-Handed,Versatile,"This weapon can also be used with these statistics—Agility, Melee, d8+6 phy."
+Staff of Augma,3,Primary,Magic,Instinct,Far,d6+7 mag,One-Handed,Catalytic,"On a successful attack, you can mark a Stress to give an ally within Close range a +3 bonus to their next attack roll."
+Legendary Broadsword,4,Primary,Physical,Agility,Melee,d8+9 phy,One-Handed,Reliable,+1 to attack rolls
+Legendary Katana,4,Primary,Physical,Agility,Melee,d10+12 phy,Two-Handed,Quick,"When you make an attack, you can mark a Stress to target another creature within range."
+Legendary Longsword,4,Primary,Physical,Agility,Melee,d10+12 phy,Two-Handed,,
+Legendary Battleaxe,4,Primary,Physical,Strength,Melee,d10+12 phy,Two-Handed,,
+Legendary Brass Knuckles,4,Primary,Physical,Strength,Melee,d8+10 phy,One-Handed,,
+Legendary Greatsword,4,Primary,Physical,Strength,Melee,d10+12 phy,Two-Handed,Massive,"-1 to Evasion; on a successful attack, roll an additional damage die and discard the lowest result."
+Legendary Mace,4,Primary,Physical,Strength,Melee,d8+10 phy,One-Handed,,
+Legendary Warhammer,4,Primary,Physical,Strength,Melee,d12+12 phy,Two-Handed,Heavy,-1 to Evasion
+Legendary Dagger,4,Primary,Physical,Finesse,Melee,d8+10 phy,One-Handed,,
+Legendary Quarterstaff,4,Primary,Physical,Instinct,Melee,d10+12 phy,Two-Handed,,
+Legendary Cutlass,4,Primary,Physical,Presence,Melee,d8+10 phy,One-Handed,,
+Legendary Rapier,4,Primary,Physical,Presence,Melee,d8+9 phy,One-Handed,Quick,"When you make an attack, you can mark a Stress to target another creature within range."
+Legendary Scimitar,4,Primary,Physical,Presence,Melee,d8+10 phy,One-Handed,,
+Legendary Twisted Dagger,4,Primary,Physical,Knowledge,Melee,d8+9 phy,One-Handed,Piercing,Damage dealt with this weapon treats the target's Major threshold as having a -2 penalty.
+Legendary Halberd,4,Primary,Physical,Strength,Very Close,d10+11 phy,Two-Handed,Cumbersome,-1 to Finesse
+Legendary Spear,4,Primary,Physical,Finesse,Very Close,d8+12 phy,Two-Handed,,
+Legendary Whipsword,4,Primary,Physical,Finesse,Very Close,d8+9 phy,One-Handed,Versatile,"This weapon can also be used with these statistics—Finesse, Melee, d10+9."
+Legendary Rope Dart,4,Primary,Physical,Instinct,Close,d6+10 phy,Two-Handed,,
+Legendary Shortbow,4,Primary,Physical,Agility,Far,d6+12 phy,Two-Handed,,
+Legendary Crossbow,4,Primary,Physical,Finesse,Far,d6+10 phy,One-Handed,,
+Legendary Longbow,4,Primary,Physical,Agility,Very Far,d8+12 phy,Two-Handed,Cumbersome,-1 to Finesse
+Dual-Ended Sword,4,Primary,Physical,Agility,Melee,d10+9 phy,Two-Handed,Quick,"When you make an attack, you can mark a Stress to target another creature within range."
+Impact Gauntlet,4,Primary,Physical,Strength,Melee,d10+11 phy,One-Handed,Concussive,"On a successful attack, you can spend a Hope to knock the target back to Far range."
+Sledge Axe,4,Primary,Physical,Strength,Melee,d12+13 phy,Two-Handed,Destructive,"-1 to Agility; on a successful attack, all adversaries within Very Close range must mark a Stress."
+Curved Dagger,4,Primary,Physical,Finesse,Melee,d8+9 phy,One-Handed,Serrated,"When you roll a 1 on a damage die, it deals 8 damage instead."
+Severed Dragon Claw,4,Primary,Physical,Instinct,Melee,d10+11 phy,One-Handed,Destructive,"-1 to Agility; on a successful attack, all adversaries within Very Close range must mark a Stress."
+Infinite Staff,4,Primary,Physical,Presence,Melee,d10+9 phy,Two-Handed,Extending,"You can increase the range of this weapon up to Very Far. You gain a -1 penalty to attack rolls for each step you increase the range by (such as Melee to Very Close, Very Close to Close, or Close to Far)."
+Bec de Corbin,4,Primary,Physical,Agility,Very Close,d10+9 phy,Two-Handed,Devastating,"Before you make an attack roll, you can mark a Stress to use a d20 as your damage die."
+Extended Polearm,4,Primary,Physical,Finesse,Very Close,d8+10 phy,Two-Handed,Long,This weapon's attack targets all adversaries in a line within range.
+Swinging Ropeblade,4,Primary,Physical,Presence,Close,d8+9 phy,Two-Handed,Grappling,"On a successful attack, you can spend a Hope to _Restrain_ the target or pull them into Melee range with you."
+Black Powder Serpentine,4,Primary,Physical,Strength,Far,d8+12 phy,Two-Handed,Incendiary,"-1 to Agility; on a successful attack, all creatures within Very Close range of the target must mark a Hit Point."
+Ricochet Axes,4,Primary,Physical,Agility,Far,d6+11 phy,Two-Handed,Bouncing,Mark 1 or more Stress to hit that many targets in range of the attack.
+Aantari Bow,4,Primary,Physical,Finesse,Far,d6+11 phy,Two-Handed,Reliable,+1 to attack rolls
+Clockwork Crossbow,4,Primary,Physical,Finesse,Far,d6+11 phy,One-Handed,Quick,"When you make an attack, you can mark a Stress to target another creature within range."
+Arquebus,4,Primary,Physical,Knowledge,Far,d8+10 phy,Two-Handed,Reloading,"After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+Hand Cannon,4,Primary,Physical,Finesse,Very Far,d6+12 phy,One-Handed,Reloading,"After you make an attack, roll a d6. On a 1, you must mark a Stress to reload this weapon before you can fire it again."
+Legendary Arcane Gauntlets,4,Primary,Magic,Strength,Melee,d10+12 mag,Two-Handed,,
+Legendary Brightsword,4,Primary,Magic,Strength,Melee,d10+12 mag,Two-Handed,,
+Legendary Hallowed Axe,4,Primary,Magic,Strength,Melee,d8+10 mag,One-Handed,,
+Legendary Shadowblade,4,Primary,Magic,Presence,Melee,d8+9 phy/mag,One-Handed,Otherworldly,"On a successful attack, you can deal physical or magic damage."
+Legendary Glowing Rings,4,Primary,Magic,Agility,Very Close,d10+11 mag,Two-Handed,,
+Legendary Hand Runes,4,Primary,Magic,Instinct,Very Close,d10+9 mag,One-Handed,,
+Legendary Enchanted Chakram,4,Primary,Magic,Finesse,Close,d6+10 mag,One-Handed,Ricochet,"When you throw this weapon, it returns to your hand. When you make an attack, you can mark a Stress to target another creature within Very Close range of the first target with that attack."
+Legendary Returning Blade,4,Primary,Magic,Finesse,Close,d8+9 mag,One-Handed,Returning,"When this weapon is thrown within its range, it appears in your hand immediately after the attack."
+Legendary Casting Dagger,4,Primary,Magic,Instinct,Close,d6+9 mag,One-Handed,Versatile,"This weapon can also be used with these statistics—Instinct, Melee, d8+9."
+Legendary Shortstaff,4,Primary,Magic,Instinct,Close,d8+10 mag,One-Handed,,
+Legendary Dualstaff,4,Primary,Magic,Instinct,Far,d8+12 mag,Two-Handed,,
+Legendary Scepter,4,Primary,Magic,Presence,Far,d6+9 mag,Two-Handed,Versatile,"This weapon can also be used with these statistics—Presence, Melee, d8+6."
+Legendary Runelock Pistol,4,Primary,Magic,Knowledge,Far,d6+12 mag,One-Handed,Reloading,"After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+Legendary Wand,4,Primary,Magic,Knowledge,Far,d6+10 mag,One-Handed,,
+Legendary Arcane Rifle,4,Primary,Magic,Agility,Very Far,d10+12 mag,Two-Handed,Aimed,Your attack has disadvantage if the target is within Very Close range of you or within Melee range of one of your allies. You can mark a Stress to ignore this penalty.
+Legendary Greatstaff,4,Primary,Magic,Knowledge,Very Far,d6+9 mag,Two-Handed,Powerful,"On a successful attack, roll an additional damage die and discard the lowest result."
+Starmetal Blade,4,Primary,Magic,Agility,Melee,d8+10 mag,One-Handed,Serrated,"When you roll a 1 on a damage die, it deals 8 damage instead."
+Sword of Light & Flame,4,Primary,Magic,Strength,Melee,d10+11 mag,Two-Handed,Hot,This weapon cuts through solid material.
+Adder's Fang,4,Primary,Magic,Finesse,Melee,d8+9 mag,One-Handed,Venomous,"When you deal Major or greater damage with this weapon, the target becomes temporarily _Vulnerable_."
+Demon's Edge,4,Primary,Magic,Presence,Melee,d8+10 mag,One-Handed,Disturbing,"When you defeat a creature with this weapon, all adversaries within Close range must mark a Stress."
+Siphoning Gauntlets,4,Primary,Magic,Presence,Melee,d10+9 mag,Two-Handed,Lifestealing,"On a successful attack, roll a d6. On a result of 6, clear a Hit Point or clear a Stress."
+Midas Scythe,4,Primary,Magic,Knowledge,Melee,d10+9 mag,Two-Handed,Greedy,Spend a handful of gold to gain a +1 bonus to your Proficiency on a damage roll.
+Storm God's Greataxe,4,Primary,Magic,Strength,Very Close,d10+9 mag,Two-Handed,Bouncing,Mark any number of Stress to target that many additional creatures in range of the attack.
+Ethereal Zweihänder,4,Primary,Magic,Instinct,Very Close,d10+9 mag,Two-Handed,Ethereal,You must mark a Stress to conjure this weapon. It lasts until the end of the scene.
+Floating Bladeshards,4,Primary,Magic,Instinct,Close,d8+9 mag,One-Handed,Powerful,"On a successful attack, roll an additional damage die and discard the lowest result."
+Bloodstaff,4,Primary,Magic,Instinct,Far,d20+7 mag,Two-Handed,Painful,"Each time you make a successful attack, you must mark a Stress."
+Thistlebow,4,Primary,Magic,Instinct,Far,d6+13 mag,Two-Handed,Reliable,+1 to attack rolls
+Gravity Arbalest,4,Primary,Magic,Knowledge,Far,d8+6 mag,Two-Handed,Magnetic,"When you make an attack with this weapon, you can spend a Hope to force all adversaries within Very Close range of the target to make a Reaction Roll (16). Creatures who fail must mark a Stress and are pulled into Melee range of the target."
+Wand of Essek,4,Primary,Magic,Knowledge,Far,d8+13 mag,One-Handed,Timebending,You can choose the target of your attack after making your attack roll.
+Magus Revolver,4,Primary,Magic,Finesse,Very Far,d6+13 mag,One-Handed,Reloading,"After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+Fusion Gloves,4,Primary,Magic,Knowledge,Very Far,d6+9 mag,Two-Handed,Bonded,Gain a bonus to your damage rolls equal to your level.
+Hatchet,1,Secondary,,Agility,Melee,d8 phy,One-Handed,Follow-Up,"On a successful attack with your primary weapon within Melee range, you can mark a Stress to gain a +1 bonus to your Proficiency for this attack."
+Shortsword,1,Secondary,,Agility,Melee,d8 phy,One-Handed,Paired,+2 to primary weapon damage to targets within Melee range
+Offhand Brass Knuckles,1,Secondary,,Strength,Melee,d8 phy,One-Handed,Paired,+2 to primary weapon damage to targets within Melee range
+Round Shield,1,Secondary,,Strength,Melee,d4 phy,One-Handed,Protective,+1 to Armor Score
+Tower Shield,1,Secondary,,Strength,Melee,d6 phy,One-Handed,Barrier,+2 to Armor Score; -1 to Evasion
+Small Dagger,1,Secondary,,Finesse,Melee,d8 phy,One-Handed,Paired,+2 to primary weapon damage to targets within Melee range
+Throwing Knives,1,Secondary,,Finesse,Melee,d8 phy,One-Handed,Stockpiled,"You can throw this weapon within Close range by making an attack roll using Finesse. You don't have to retrieve it, as you always have another on hand."
+Fighting Cloak,1,Secondary,,Presence,Melee,d4 phy,One-Handed,Padded,+2 to damage thresholds
+Rune Shield,1,Secondary,,Knowledge,Melee,d4 mag,One-Handed,Protective,+1 to Armor Score
+Focus Runes,1,Secondary,,Instinct,Very Close,d6 mag,One-Handed,Focused,+1 to primary weapon damage to targets within Very Close range
+Whip,1,Secondary,,Presence,Very Close,d6 phy,One-Handed,Startling,Mark a Stress to crack the whip and force all adversaries within Melee range back to Close range.
+Grappler,1,Secondary,,Finesse,Close,d6 phy,One-Handed,Hooked,"On a successful attack, you can pull the target into Melee range."
+Hand Crossbow,1,Secondary,,Finesse,Far,d6+1 phy,One-Handed,,
+Improved Hatchet,2,Secondary,,Agility,Melee,d8+2 phy,One-Handed,Follow-Up,"On a successful attack with your primary weapon within Melee range, you can mark a Stress to gain a +1 bonus to your Proficiency for this attack."
+Improved Shortsword,2,Secondary,,Agility,Melee,d8+2 phy,One-Handed,Paired,+3 to primary weapon damage to targets within Melee range
+Improved Offhand Brass Knuckles,2,Secondary,,Strength,Melee,d8+2 phy,One-Handed,Paired,+3 to primary weapon damage to targets within Melee range
+Improved Round Shield,2,Secondary,,Strength,Melee,d4+2 phy,One-Handed,Protective,+2 to Armor Score
+Improved Tower Shield,2,Secondary,,Strength,Melee,d6+2 phy,One-Handed,Barrier,+3 to Armor Score; -1 to Evasion
+Improved Small Dagger,2,Secondary,,Finesse,Melee,d8+2 phy,One-Handed,Paired,+3 to primary weapon damage to targets within Melee range
+Improved Throwing Knives,2,Secondary,,Finesse,Melee,d8+2 phy,One-Handed,Stockpiled,"You can throw this weapon within Close range by making an attack roll using Finesse. You don't have to retrieve it, as you always have another on hand."
+Improved Fighting Cloak,2,Secondary,,Presence,Melee,d4+2 phy,One-Handed,Padded,+3 to damage thresholds
+Improved Rune Shield,2,Secondary,,Knowledge,Melee,d4+2 mag,One-Handed,Protective,+2 to Armor Score
+Improved Focus Runes,2,Secondary,,Instinct,Very Close,d6+2 mag,One-Handed,Focused,+1 to primary weapon damage to targets within Very Close range
+Improved Whip,2,Secondary,,Presence,Very Close,d6+2 phy,One-Handed,Startling,Mark a Stress to crack the whip and force all adversaries within Melee range back to Close range.
+Improved Grappler,2,Secondary,,Finesse,Close,d6+2 phy,One-Handed,Hooked,"On a successful attack, you can pull the target into Melee range."
+Improved Hand Crossbow,2,Secondary,,Finesse,Far,d6+3 phy,One-Handed,,
+Collapsible Baton,2,Secondary,,Strength,Melee,d8 phy,One-Handed,Nonlethal,"When a target would mark any number of Hit Points from an attack with this weapon, they mark an equal number of Stress instead."
+Spiked Shield,2,Secondary,,Strength,Melee,d6+2 phy,One-Handed,Double Duty,+1 to Armor Score; +1 to primary weapon damage within Melee range
+Parrying Dagger,2,Secondary,,Finesse,Melee,d6+2 phy,One-Handed,Parry,"When you are attacked, roll this weapon's damage dice. If any of the attacker's damage dice rolled the same value as your dice, the matching results are discarded from the attacker's damage dice before the damage you take is totaled."
+Eldritch Vambrace,2,Secondary,,Instinct,Melee,d8 mag,One-Handed,Deflecting,"When you are attacked, you can mark an Armor Slot to gain a bonus to your Evasion equal to your Armor Score against the attack."
+Segmented Staff,2,Secondary,,Agility,Very Close,d6+4 phy,One-Handed,Double Duty,+1 to Armor Score; +1 to primary weapon damage within Melee range
+Razor Wire,2,Secondary,,Finesse,Very Close,d6+3 phy,One-Handed,Entangling,"On a successful attack with your primary weapon against a target within Very Close range, you can spend a Hope to make the target temporarily _Vulnerable_."
+Returning Axe,2,Secondary,,Agility,Close,d6+4 phy,One-Handed,Returning,"When this weapon is thrown within its range, it appears in your hand immediately after the attack."
+Advanced Hatchet,3,Secondary,,Agility,Melee,d8+4 phy,One-Handed,Follow-Up,"On a successful attack with your primary weapon within Melee range, you can mark a Stress to gain a +1 bonus to your Proficiency for this attack."
+Advanced Shortsword,3,Secondary,,Agility,Melee,d8+4 phy,One-Handed,Paired,+4 to primary weapon damage to targets within Melee range
+Advanced Offhand Brass Knuckles,3,Secondary,,Strength,Melee,d8+4 phy,One-Handed,Paired,+4 to primary weapon damage to targets within Melee range
+Advanced Round Shield,3,Secondary,,Strength,Melee,d4+4 phy,One-Handed,Protective,+3 to Armor Score
+Advanced Tower Shield,3,Secondary,,Strength,Melee,d6+4 phy,One-Handed,Barrier,+4 to Armor Score; -1 to Evasion
+Advanced Small Dagger,3,Secondary,,Finesse,Melee,d8+4 phy,One-Handed,Paired,+4 to primary weapon damage to targets within Melee range
+Advanced Throwing Knives,3,Secondary,,Finesse,Melee,d8+4 phy,One-Handed,Stockpiled,"You can throw this weapon within Close range by making an attack roll using Finesse. You don't have to retrieve it, as you always have another on hand."
+Advanced Fighting Cloak,3,Secondary,,Presence,Melee,d4+4 phy,One-Handed,Padded,+4 to damage thresholds
+Advanced Rune Shield,3,Secondary,,Knowledge,Melee,d4+4 mag,One-Handed,Protective,+3 to Armor Score
+Advanced Focus Runes,3,Secondary,,Instinct,Very Close,d6+4 mag,One-Handed,Focused,+1 to primary weapon damage to targets within Very Close range
+Advanced Whip,3,Secondary,,Presence,Very Close,d6+4 phy,One-Handed,Startling,Mark a Stress to crack the whip and force all adversaries within Melee range back to Close range.
+Advanced Grappler,3,Secondary,,Finesse,Close,d6+4 phy,One-Handed,Hooked,"On a successful attack, you can pull the target into Melee range."
+Advanced Hand Crossbow,3,Secondary,,Finesse,Far,d6+5 phy,One-Handed,,
+Buckler,3,Secondary,,Agility,Melee,d4+4 phy,One-Handed,Deflecting,"When you are attacked, you can mark an Armor Slot to gain a bonus to your Evasion equal to your available Armor Score against the attack."
+Tinker's Hammer,3,Secondary,,Strength,Melee,d8+4 phy,One-Handed,Trusty,+1 to attack rolls made with your primary weapon
+Vorpal Shard,3,Secondary,,Knowledge,Melee,d4 mag,One-Handed,Targeted,"When you fail a weapon attack, you can spend a Hope to succeed on your next weapon attack."
+Soul Chain,3,Secondary,,Presence,Very Close,d6+5 mag,One-Handed,Draining,"On a successful attack, you can spend a Hope to force the target to mark a Stress. If they do, you clear a Stress."
+Powered Gauntlet,3,Secondary,,Knowledge,Close,d6+4 phy,One-Handed,Charged,Mark a Stress to gain a +1 bonus to your Proficiency on a primary weapon attack.
+War Dart,3,Secondary,,Agility,Far,d6+5 phy,One-Handed,Versatile,"This weapon can also be used with these statistics—Agility, Melee, d8+5."
+Hand Sling,3,Secondary,,Finesse,Very Far,d6+4 phy,One-Handed,Versatile,"This weapon can also be used with these statistics—Finesse, Close, d8+4."
+Legendary Hatchet,4,Secondary,,Agility,Melee,d8+6 phy,One-Handed,Follow-Up,"On a successful attack with your primary weapon within Melee range, you can mark a Stress to gain a +1 bonus to your Proficiency for this attack."
+Legendary Shortsword,4,Secondary,,Agility,Melee,d8+6 phy,One-Handed,Paired,+5 to primary weapon damage to targets within Melee range
+Legendary Offhand Brass Knuckles,4,Secondary,,Strength,Melee,d8+6 phy,One-Handed,Paired,+5 to primary weapon damage to targets within Melee range
+Legendary Round Shield,4,Secondary,,Strength,Melee,d4+6 phy,One-Handed,Protective,+4 to Armor Score
+Legendary Tower Shield,4,Secondary,,Strength,Melee,d6+6 phy,One-Handed,Barrier,+5 to Armor Score; -1 to Evasion.
+Legendary Small Dagger,4,Secondary,,Finesse,Melee,d8+6 phy,One-Handed,Paired,+5 to primary weapon damage to targets within Melee range
+Legendary Throwing Knives,4,Secondary,,Finesse,Melee,d8+6 phy,One-Handed,Stockpiled,"You can throw this weapon within Close range by making an attack roll using Finesse. You don't have to retrieve it, as you always have another on hand."
+Legendary Fighting Cloak,4,Secondary,,Presence,Melee,d4+6 phy,One-Handed,Padded,+5 to damage thresholds
+Legendary Rune Shield,4,Secondary,,Knowledge,Melee,d4+6 mag,One-Handed,Protective,+4 to Armor Score
+Legendary Focus Runes,4,Secondary,,Instinct,Very Close,d6+6 mag,One-Handed,Focused,+1 to primary weapon damage to targets within Very Close range
+Legendary Whip,4,Secondary,,Presence,Very Close,d6+6 phy,One-Handed,Startling,Mark a Stress to crack the whip and force all adversaries within Melee range back to Close range.
+Legendary Grappler,4,Secondary,,Finesse,Close,d6+6 phy,One-Handed,Hooked,"On a successful attack, you can pull the target into Melee range."
+Legendary Hand Crossbow,4,Secondary,,Finesse,Far,d6+7 phy,One-Handed,,
+Braveshield,4,Secondary,,Agility,Melee,d4+6 phy,One-Handed,Sheltering,"When you mark an Armor Slot, it reduces damage for you and all allies within Melee range of you who took the same damage."
+Knuckle Claws,4,Secondary,,Strength,Melee,d6+8 phy,One-Handed,Doubled Up,"When you make an attack with your primary weapon, you can deal damage to another target within Melee range."
+Void Needle,4,Secondary,,Finesse,Melee,d4+6 phy,One-Handed,Inverted,"When you roll a weapon attack with Fear, you gain a Hope."
+Echo Blade,4,Secondary,,Presence,Melee,d4+6 mag,One-Handed,Doubled Up,"When you succeed on an attack with your primary weapon, you can deal damage to another target within Melee range."
+Möbius Orb,4,Secondary,,Knowledge,Melee,d8+6 mag,One-Handed,Recursive,"When you roll the maximum value on a damage die, roll an additional damage die and add the result to the total damage. This feature can trigger repeatedly."
+Primer Shard,4,Secondary,,Instinct,Very Close,d4 phy,One-Handed,Locked On,"On a successful attack, your next attack against the same target with your primary weapon automatically succeeds."
+Blackblood Tendril,4,Secondary,,Instinct,Close,d6+8 mag,One-Handed,Poisonous,"When a target marks any number of Hit Points from an attack you rolled with Fear, they mark an equal number of Stress."

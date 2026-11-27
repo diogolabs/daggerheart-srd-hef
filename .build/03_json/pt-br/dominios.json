@@ -1,0 +1,472 @@
+[
+  {
+    "name": "Arcano",
+    "description": "Arcano é o domínio da **magia inata e instintiva**. Aqueles que escolhem este caminho canalizam a força bruta e enigmática dos planos, manipulando sua energia e elementos. O domínio do Arcano concede poderes voláteis, mas incrivelmente potentes quando canalizados do jeito certo. O domínio do Arcano pode ser acessado pelas classes **Druida** e **Feiticeiro**.",
+    "card": [
+      [
+        "Caminhar na Parede",
+        "Caos Liberto",
+        "Proteção Rúnica"
+      ],
+      [
+        "Incendiar",
+        "Olho Flutuante"
+      ],
+      [
+        "Contramágica",
+        "Voo"
+      ],
+      [
+        "Impacto Defensivo",
+        "Translocação"
+      ],
+      [
+        "Corrente de Relâmpagos",
+        "Premonição"
+      ],
+      [
+        "Fenda Espacial",
+        "Telecinese"
+      ],
+      [
+        "Dom Arcano",
+        "Ocultação"
+      ],
+      [
+        "Aura de Confusão",
+        "Reflexo Arcano"
+      ],
+      [
+        "Projeção Sensorial",
+        "Terremoto"
+      ],
+      [
+        "Ajustar Realidade",
+        "Chuva Arcana"
+      ]
+    ]
+  },
+  {
+    "name": "Lâmina",
+    "description": "Lâmina é o domínio da **maestria com armas**. Seja pelo aço, arco ou alguma arma mais especializada, aqueles que seguem este caminho têm a capacidade de tirar a vida alheia. Usuários da Lâmina se dedicam a atingir um poder implacável sobre a morte. O domínio da Lâmina pode ser acessado pelas classes **Assassino**, **Guardião** e **Guerreiro**.",
+    "card": [
+      [
+        "Levante-Se",
+        "Não o Suficiente",
+        "Turbilhão"
+      ],
+      [
+        "Ataque Imprudente",
+        "Fraternidade Marcial"
+      ],
+      [
+        "Mexa-Se",
+        "Versatilidade"
+      ],
+      [
+        "Armadura Fortificada",
+        "Concentração Mortal"
+      ],
+      [
+        "Vantagem do Campeão",
+        "Vitalidade"
+      ],
+      [
+        "Calejado Pela Batalha",
+        "Fúria"
+      ],
+      [
+        "Dom da Lâmina",
+        "Golpe de Raspão"
+      ],
+      [
+        "Frenesi",
+        "Grito de Guerra"
+      ],
+      [
+        "Golpe da Morte",
+        "Guerra e Glória"
+      ],
+      [
+        "Massacrar",
+        "Monstro de Batalha"
+      ]
+    ]
+  },
+  {
+    "name": "Falange",
+    "description": "Falange é o domínio do **corpo e da estratégia**. Adeptos da Falange têm uma compreensão sem igual dos corpos e seus movimentos. Seus praticantes têm grande controle de suas capacidades físicas e podem prever o comportamento dos outros em combate. O domínio da Falange pode ser acessado pelas classes **Lutador**, **Patrulheiro** e **Guerreiro**.",
+    "card": [
+      [
+        "Intocável",
+        "Movimento Ligeiro",
+        "Um Passo à Frente"
+      ],
+      [
+        "Aproximação Estratégica",
+        "Ferocidade"
+      ],
+      [
+        "Resistir",
+        "Táticas"
+      ],
+      [
+        "Impulso",
+        "Redirecionar"
+      ],
+      [
+        "Conhece Teu Inimigo",
+        "Golpe Pessoal"
+      ],
+      [
+        "Contra-Ataque Rápido",
+        "Recuperação"
+      ],
+      [
+        "Acuidade Cruel",
+        "Dom da Falange"
+      ],
+      [
+        "Amontoar",
+        "Golpe Debilitante"
+      ],
+      [
+        "Ataque Fragmentado",
+        "Quase Lá"
+      ],
+      [
+        "Passo Célere",
+        "Trajeto Mortal"
+      ]
+    ]
+  },
+  {
+    "name": "Códice",
+    "description": "Códice é o domínio do **estudo intensivo da magia**. Aqueles que buscam conhecimento mágico se voltam ao poder escrito em livros, rabiscado nas paredes ou tatuado nos corpos. O domínio do Códice fornece uma compreensão absoluta e versátil da magia àqueles que procuram conhecimentos além das fronteiras mundanas. O domínio do Códice pode ser acessado pelas classes **Bardo** e **Mago**.",
+    "card": [
+      [
+        "Livro de Ava",
+        "Livro de Illiat",
+        "Livro de Tyfar"
+      ],
+      [
+        "Livro de Sitil",
+        "Livro de Vagras"
+      ],
+      [
+        "Livro de Korvax",
+        "Livro de Norai"
+      ],
+      [
+        "Livro de Ecsota",
+        "Livro de Grynn"
+      ],
+      [
+        "Muralha",
+        "Teleporte"
+      ],
+      [
+        "Banir",
+        "Sigilo da Retaliação"
+      ],
+      [
+        "Dom do Códice",
+        "Livro de Homet"
+      ],
+      [
+        "Livro de Vyola",
+        "Refúgio Seguro"
+      ],
+      [
+        "Livro de Ronin",
+        "Onda Desintegradora"
+      ],
+      [
+        "Livro de Yarrow",
+        "União Transcendental"
+      ]
+    ]
+  },
+  {
+    "name": "Pavor",
+    "description": "Pavor é o domínio dos **pesadelos e do medo**. Aqueles que escolhem este caminho são capazes de invocar monstruosidades, enfraquecer seus adversários e canalizar magias aterrorizantes para destruir seus inimigos. O domínio do Pavor concede aos seus usuários o poder sobre forças que poucos ousam empregar. O domínio do Pavor pode ser acessado pelas classes **Ocultista** e **Bruxo**.",
+    "card": [
+      [
+        "Golpe Debilitante",
+        "Voz do Pavor",
+        "Véu Umbral"
+      ],
+      [
+        "Retribuição Sinistra",
+        "Sorver Essência"
+      ],
+      [
+        "Aterrorizar",
+        "Trauma Compartilhado"
+      ],
+      [
+        "Conjurar o Horror",
+        "Correntes de Aflição"
+      ],
+      [
+        "Golpe Atroz",
+        "Névoa Espectral"
+      ],
+      [
+        "Fogo Negro",
+        "Susto Repentino"
+      ],
+      [
+        "Dom do Pavor",
+        "Muralha Faminta"
+      ],
+      [
+        "Carne Macabra",
+        "Exército Sombrio"
+      ],
+      [
+        "Danação",
+        "Saborear a Angústia"
+      ],
+      [
+        "Avatar do Terror",
+        "Invocar o Tormento"
+      ]
+    ]
+  },
+  {
+    "name": "Graça",
+    "description": "Graça é o domínio do **carisma**. Por meio de narrativas envolventes, feitiços encantadores ou véus de mentiras, aqueles que canalizam este poder manipulam a percepção dos outros. O domínio da Graça concede magnetismo natural e grande talento para linguagem. O domínio da Graça pode ser acessado pelas classes **Bardo**, **Ladino** e **Ocultista**.",
+    "card": [
+      [
+        "Dissimulação",
+        "Enfeitiçar",
+        "Palavras Inspiradoras"
+      ],
+      [
+        "Insolência",
+        "Não Minta para Mim"
+      ],
+      [
+        "Invisibilidade",
+        "Lampejo Hipnótico"
+      ],
+      [
+        "Espionar",
+        "Palavras Tranquilizantes"
+      ],
+      [
+        "Palavras de Discórdia",
+        "Sondar Pensamentos"
+      ],
+      [
+        "Jamais Esquecido",
+        "Partilhar o Fardo"
+      ],
+      [
+        "Carisma Infinito",
+        "Dom da Graça"
+      ],
+      [
+        "Enfeitiçar em Massa",
+        "Projeção Astral"
+      ],
+      [
+        "Imitador",
+        "Mestre do Ofício"
+      ],
+      [
+        "Em Dobro",
+        "Notoriedade"
+      ]
+    ]
+  },
+  {
+    "name": "Meia-noite",
+    "description": "Meia-noite é o domínio das **sombras e segredos**. Seja por truques, magia ou o manto da noite, quem canaliza estas forças pratica a arte da escuridão e pode descobrir tesouros ocultos. O domínio da Meia-noite fornece aos praticantes o poder de criar e controlar enigmas. O domínio da Meia-noite pode ser acessado pelas classes **Assassino**, **Ladino** e **Feiticeiro**.",
+    "card": [
+      [
+        "Chuva de Lâminas",
+        "Delinquente",
+        "Disfarce Inquietante"
+      ],
+      [
+        "Espírito da Meia-Noite",
+        "Sombra Traiçoeira"
+      ],
+      [
+        "Estrangulamento",
+        "Véu da Noite"
+      ],
+      [
+        "Glifo do Ocaso",
+        "Mestre da Furtividade"
+      ],
+      [
+        "Recuo Espectral",
+        "Silêncio"
+      ],
+      [
+        "Disfarce em Massa",
+        "Sussurros Sombrios"
+      ],
+      [
+        "Dom da Meia-Noite",
+        "Esvanecer"
+      ],
+      [
+        "Carga Mágica",
+        "Caçador Sombrio"
+      ],
+      [
+        "Terror Noturno",
+        "Tributo do Anoitecer"
+      ],
+      [
+        "Eclipse",
+        "Espectro das Trevas"
+      ]
+    ]
+  },
+  {
+    "name": "Sabedoria",
+    "description": "Sabedoria é o domínio do **mundo natural**. Aqueles que seguem este caminho canalizam o poder da terra e de suas criaturas para liberar magia em estado bruto. O domínio da Sabedoria fornece aos seus usuários a vitalidade de uma flor e a ferocidade de um predador. O domínio da Sabedoria pode ser acessado pelas classes **Druida**, **Patrulheiro** e **Bruxo**.",
+    "card": [
+      [
+        "Rastreador Talentoso",
+        "Vinha Voraz",
+        "Voz da Natureza"
+      ],
+      [
+        "Conjurar Enxame",
+        "Familiar da Natureza"
+      ],
+      [
+        "Projétil Corrosivo",
+        "Tronco Descomunal"
+      ],
+      [
+        "Campo Curativo",
+        "Constrição Mortal"
+      ],
+      [
+        "Fortaleza Selvagem",
+        "Pele de Espinhos"
+      ],
+      [
+        "Coletor",
+        "Conjurar Montarias"
+      ],
+      [
+        "Aspecto Selvagem",
+        "Dom da Sabedoria"
+      ],
+      [
+        "Barreira Revigorante",
+        "Espíritos da Floresta"
+      ],
+      [
+        "Santuário Selvagem",
+        "Soberania Vegetal"
+      ],
+      [
+        "Força da Natureza",
+        "Tempestade"
+      ]
+    ]
+  },
+  {
+    "name": "Esplendor",
+    "description": "Esplendor é o domínio da **vida**. Através destas magias, seguidores do Esplendor recebem a habilidade de curar os feridos e, até certo ponto, controlar a morte. O domínio do Esplendor fornece aos seus discípulos a magnífica habilidade de dar e tirar a vida. O domínio do Esplendor pode ser acessado pelas classes **Serafim** e **Mago**.",
+    "card": [
+      [
+        "Raio Luminoso",
+        "Toque Reparador",
+        "Validação"
+      ],
+      [
+        "Mãos Curativas",
+        "Últimas Palavras"
+      ],
+      [
+        "Novo Fôlego",
+        "Voz da Razão"
+      ],
+      [
+        "Adivinhação",
+        "Sigilo da Vida"
+      ],
+      [
+        "Moldar Material",
+        "Punição"
+      ],
+      [
+        "Restauração",
+        "Zona de Proteção"
+      ],
+      [
+        "Dom do Esplendor",
+        "Golpe Curativo"
+      ],
+      [
+        "Aura Defensora",
+        "Fulgor Atordoante"
+      ],
+      [
+        "Aura Esmagadora",
+        "Feixe de Remissão"
+      ],
+      [
+        "Ressurreição",
+        "Revigorar"
+      ]
+    ]
+  },
+  {
+    "name": "Valor",
+    "description": "Valor é o domínio da **proteção**. Seja por meio do ataque ou da defesa, aqueles que escolhem esta disciplina canalizam um poder formidável para proteger os aliados em batalha. O domínio do Valor fornece grandes poderes aos que erguem seus escudos para proteger os outros. O domínio do Valor pode ser acessado pelas classes **Lutador**, **Guardião** e **Serafim**.",
+    "card": [
+      [
+        "Armadura Corporal",
+        "Imposição",
+        "Sou Seu Escudo"
+      ],
+      [
+        "Força Esmagadora",
+        "Presença Corajosa"
+      ],
+      [
+        "Inspiração Crítica",
+        "Palavras de Conforto"
+      ],
+      [
+        "Bastião",
+        "Incitar"
+      ],
+      [
+        "Armeiro",
+        "Golpe Inspirador"
+      ],
+      [
+        "Altivez",
+        "Inevitável"
+      ],
+      [
+        "Desprezar Fraqueza",
+        "Dom do Valor"
+      ],
+      [
+        "Abalo Sísmico",
+        "Testar os Limites"
+      ],
+      [
+        "Líder Exemplar",
+        "Manter Posição"
+      ],
+      [
+        "Defesa Irredutível",
+        "Invencível"
+      ]
+    ]
+  }
+]

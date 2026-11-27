@@ -1,0 +1,466 @@
+[
+  {
+    "name_pt": "Assassino",
+    "description_pt": "Assassinos são mestres em infligir ferimentos mortais com ataques precisos. Ao contrário de quem usa violência como um meio para alcançar seus objetivos, assassinos fazem da morte a sua profissão. Muitos membros desta classe veem sua ocupação como um trabalho digno, se não sagrado, e alguns se unem a guildas para aprimorar seu ofício, consolidar suas crenças e ganhar dinheiro. Assassinos podem ser contratados por gente de todo tipo: governantes poderosos que buscam evitar uma guerra sangrenta, líderes comerciais que tentam eliminar a concorrência e até mesmo pessoas comuns atrás de um acerto de contas. Assassinos costumam ser um último recurso usado para eliminar alvos outrora intocáveis. Enquanto alguns destroem qualquer um em seu caminho pelo motivo ou valor monetário adequado, outros seguem rígidos códigos morais ou regras de conduta pessoal para escolher seus alvos. Quem descobre estar na mira de um assassino já deveria se considerar uma pessoa morta.",
+    "domain_1_pt": "Lâmina",
+    "domain_2_pt": "Meia-noite",
+    "evasion": "12",
+    "hp": "5",
+    "items_pt": "Uma lista de nomes, vários deles marcados, ou uma lâmina enferrujada com uma insígnia",
+    "hope_feature_name_pt": "Determinação Mortal",
+    "hope_feature_text_pt": "**Gaste 3 Pontos de Esperança** para recuperar 2 Pontos de Fadiga.",
+    "feature": [
+      {
+        "name": "Marca da Morte",
+        "text": "Ao acertar um ataque armado, você pode **marcar 1 PF** para deixar o alvo _Marcado de Morte_. Ao causar dano a um alvo _Marcado de Morte_, a rolagem de dano aumenta em um número de **d4** igual ao seu patamar.\n\nVocê só pode manter um adversário _Marcado de Morte_ por vez. Esta condição dura até o seu próximo descanso, até que o adversário _Marcado de Morte_ tenha sido derrotado, ou até que o mestre gaste um número de Pontos de Medo igual ao seu patamar para eliminar a marca."
+      },
+      {
+        "name": "Entrar e Sair",
+        "text": "**Gaste 1 Ponto de Esperança** para pedir que o mestre ofereça um jeito rápido ou discreto de entrar ou sair de um lugar que você possa ver. Seu próximo teste baseado nas informações recebidas é feito com vantagem."
+      }
+    ],
+    "background": [
+      {
+        "question": "Você matou alguém com quem tinha proximidade. O que aconteceu e como isso afetou você?"
+      },
+      {
+        "question": "Qual organização treinou você na arte de matar e como você se tornou um membro?"
+      },
+      {
+        "question": "Ao longo de sua carreira, um alvo conseguiu escapar. Quem é essa pessoa, e como ela conseguiu escapar de suas garras?"
+      }
+    ],
+    "connection": [],
+    "subclass_1_pt": "Membro dos Executores",
+    "subclass_2_pt": "Membro dos Veneficistas",
+    "filename": "Assassino.md"
+  },
+  {
+    "name_pt": "Bardo",
+    "description_pt": "As pessoas mais carismáticas dos reinos, membros desta classe se especializam em diversos tipos de performance, sendo músicos, contadores de histórias ou mesmo piadistas. Bardos são ótimos em situações sociais, seja interagindo com um público ou com um indivíduo. Ainda que haja membros desta classe com egos inflados, há escolas e guildas onde bardos compartilham laços e conhecimento. Embora possam ser a classe mais propensa a unir pessoas, um bardo mal-humorado pode desintegrar um grupo com a mesma facilidade.",
+    "domain_1_pt": "Graça",
+    "domain_2_pt": "Códice",
+    "evasion": "10",
+    "hp": "5",
+    "items_pt": "Um livro de romance ou uma carta que nunca foi aberta",
+    "hope_feature_name_pt": "Fazer uma Cena",
+    "hope_feature_text_pt": "**Gaste 3 Pontos de Esperança** para distrair temporariamente um alvo próximo, aplicando uma penalidade de –2 à Dificuldade dele.",
+    "feature": [
+      {
+        "name": "Inspiração",
+        "text": "Uma vez por sessão, descreva como você inspira o grupo e forneça a você e a cada um de seus aliados um Dado de Inspiração. No 1º nível, seu Dado de Inspiração é **d6**. Um personagem pode gastar seu Dado de Inspiração para rolá-lo e somar o resultado a um teste, teste de reação ou rolagem de dano, ou para recuperar um número de PF igual ao resultado. No fim de cada sessão, Dados de Inspiração não utilizados são perdidos. No 5º nível, seu Dado de Inspiração aumenta para **d8**."
+      }
+    ],
+    "background": [
+      {
+        "question": "Quem em sua comunidade lhe ensinou a ter tanta confiança em si mesmo?"
+      },
+      {
+        "question": "Você já se apaixonou. Quem você amava e como essa pessoa partiu seu coração?"
+      },
+      {
+        "question": "Você sempre teve admiração por outro bardo. Quem é essa pessoa e por que você a idolatra?"
+      }
+    ],
+    "connection": [],
+    "subclass_1_pt": "Trovador",
+    "subclass_2_pt": "Beletrista",
+    "filename": "Bardo.md"
+  },
+  {
+    "name_pt": "Bruxo",
+    "description_pt": "Bruxos são praticantes de magia que comungam com forças da natureza e entidades de planos exteriores. Tais conjuradores extraem poder por meio de técnica e sabedoria, combinando o tangível e o efêmero através de seus feitiços, murmurando encantamentos, criando talismãs, tecendo ilusões e desenvolvendo práticas pessoais. São capazes de proteger aliados e enfraquecer inimigos, invocando forças mais poderosas que si mesmos — seres sobrenaturais, como divindades, ancestrais ou aspectos da natureza. Muitas vezes, seu conhecimento mágico é transmitido por essas entidades, ou por meio de incontáveis gerações de praticantes, reunidos em pequenos grupos, os covens. Bruxos costumam ser temidos e incompreendidos, uma vez que seus métodos podem parecer misteriosos, estranhos ou macabros para os não iniciados. Qualquer que seja sua jornada, o bruxo caminha destemido na fronteira entre luz e escuridão.",
+    "domain_1_pt": "Sabedoria",
+    "domain_2_pt": "Pavor",
+    "evasion": "10",
+    "hp": "6",
+    "items_pt": "Um animal de estimação pequeno e inofensivo ou uma pedra de vidência",
+    "hope_feature_name_pt": "Amuleto de Bruxaria",
+    "hope_feature_text_pt": "Quando você ou um aliado distante falhar em um teste, você pode **gastar 3 Pontos de Esperança** para transformar a falha em um sucesso com Medo.",
+    "feature": [
+      {
+        "name": "Praga",
+        "text": "**Marque 1 PF** para _Esconjurar_ temporariamente um alvo distante. Enquanto estiver _Esconjurado_, você aplica uma penalidade equivalente ao seu patamar na Dificuldade e rolagens de dano do alvo. O número máximo de criaturas que você pode _Esconjurar_ simultaneamente é igual ao seu atributo de conjuração."
+      },
+      {
+        "name": "Comunhão",
+        "text": "Uma vez por descanso longo, em um momento tranquilo, você pode comungar com um ancestral, uma divindade, um espírito ou uma criatura sobrenatural. Faça-lhes uma pergunta e, em seguida, role um número de **d6** igual ao seu atributo de conjuração. Escolha um dos resultados e compare com a tabela abaixo para saber o efeito gerado.\n\n| Rolagem | Efeito |\n| :-----: | ------ |\n| **1–3** | Você sente um sabor, um aroma ou uma sensação relevante como resposta. |\n| **4–5** | Você escuta sons ou tem uma visão relevante como resposta. |\n| **6** | Você tem um vislumbre psíquico de uma cena relevante à resposta, como se participasse dela. |"
+      }
+    ],
+    "background": [
+      {
+        "question": "Qual membro de sua comunidade tinha medo de seu ofício? Que boato espalharam a seu respeito e qual parte dele era verdade?"
+      },
+      {
+        "question": "Uma vez você usou seu poder para ajudar alguém que estava em uma situação terrível. Quem era essa pessoa e por que ela buscou sua ajuda?"
+      },
+      {
+        "question": "Sua magia, certa vez, abriu uma porta que deveria ser mantida fechada. Quem (ou o que) estava do outro lado?"
+      }
+    ],
+    "connection": [],
+    "subclass_1_pt": "Sábio Rústico",
+    "subclass_2_pt": "Sábio da Lua",
+    "filename": "Bruxo.md"
+  },
+  {
+    "name_pt": "Druida",
+    "description_pt": "Ser um druida é mais que uma ocupação; é uma vocação para aqueles que almejam proteger a natureza e aprender com sua magia. Embora alguém possa subestimar um druida gentil que pratica o trabalho silencioso de cultivar vegetais, druidas que canalizam as forças indomáveis da natureza são uma visão aterrorizante. Alguns druidas trabalham sozinhos, enquanto outros atuam em grupos pequenos, frequentemente conectados por um local ou tradição. Com anos de estudo e dedicação, druidas podem aprender a se transformar em feras e a moldar a própria natureza.",
+    "domain_1_pt": "Sabedoria",
+    "domain_2_pt": "Arcano",
+    "evasion": "10",
+    "hp": "6",
+    "items_pt": "Uma pequena bolsa com ossos e pedras ou um estranho pingente encontrado na terra",
+    "hope_feature_name_pt": "Evolução",
+    "hope_feature_text_pt": "**Gaste 3 Pontos de Esperança** para usar Forma de Fera sem marcar Pontos de Fadiga. Ao fazer isso, aumente um atributo em +1 até sair da Forma de Fera.",
+    "feature": [
+      {
+        "name": "Forma de Fera",
+        "text": "Marque 1 Ponto de Fadiga para se transformar magicamente em uma criatura de patamar igual ou menor que o seu na lista de Formas de Fera. Você pode sair dessa forma a qualquer momento. Enquanto estiver transformado, você não pode usar armas ou conjurar feitiços das cartas de domínio, mas feitiços conjurados antes da transformação permanecem ativos, com sua duração normal, e você ainda pode falar, comunicar-se e usar outras habilidades ou talentos aos quais tenha acesso normalmente. Você recebe as habilidades da Forma de Fera escolhida, soma o bônus de Evasão dela à sua Evasão e usa o atributo especificado nas estatísticas dela para atacar. Enquanto estiver na Forma de Fera, sua armadura se torna parte de seu corpo e você marca Pontos de Armadura normalmente; quando sai da Forma de Fera, esses Pontos de Armadura permanecem marcados. Marcar seu último Ponto de Vida faz com que você saia automaticamente da Forma de Fera."
+      },
+      {
+        "name": "Dádiva da Natureza",
+        "text": "Você pode criar à vontade efeitos sutis e inofensivos envolvendo a natureza, como fazer uma flor crescer rapidamente, invocar uma brisa ou acender uma fogueira."
+      }
+    ],
+    "background": [
+      {
+        "question": "Por que a comunidade na qual você cresceu confiava tanto na natureza e em suas criaturas?"
+      },
+      {
+        "question": "Qual foi o primeiro animal com o qual você teve uma conexão emocional? Por que essa conexão acabou?"
+      },
+      {
+        "question": "Quem está caçando você? O que essa pessoa quer de você?"
+      }
+    ],
+    "connection": [],
+    "subclass_1_pt": "Protetor dos Elementos",
+    "subclass_2_pt": "Protetor da Renovação",
+    "filename": "Druida.md"
+  },
+  {
+    "name_pt": "Feiticeiro",
+    "description_pt": "Nem todos os usuários inatos de magia decidem aprimorar suas artes, mas aqueles que o fazem podem se tornar poderosos feiticeiros. Esse dom é passado de geração em geração, mesmo que a família o desconheça ou hesite em colocá-lo em prática. As habilidades de um feiticeiro variam de manipulação elemental a ilusão, podendo ir ainda além. Muitos praticantes juntam-se em grupos organizados de acordo com seus talentos. Tornar-se um feiticeiro extraordinário não é simplesmente se tornar mais poderoso, mas aprender a cultivar e controlar o poder que já está em seu âmago. Feitiçaria sem orientação ou disciplina adequada é uma força extremamente perigosa.",
+    "domain_1_pt": "Arcano",
+    "domain_2_pt": "Meia-noite",
+    "evasion": "10",
+    "hp": "6",
+    "items_pt": "Um orbe sussurrante ou uma herança de família",
+    "hope_feature_name_pt": "Magia Volátil",
+    "hope_feature_text_pt": "**Gaste 3 Pontos de Esperança** para rolar novamente uma quantidade qualquer de dados de dano em um ataque que causa dano mágico.",
+    "feature": [
+      {
+        "name": "Sentido Arcano",
+        "text": "Você pode sentir a presença de objetos e pessoas com magia quando estão próximos."
+      },
+      {
+        "name": "Ilusão Menor",
+        "text": "Faça um **teste de conjuração (10)**. Em um sucesso, você cria uma ilusão visual em alcance próximo. Ela não pode ultrapassar seu tamanho. Essa ilusão parece convincente a qualquer um que esteja próximo ou mais distante."
+      },
+      {
+        "name": "Canalizar Poder Bruto",
+        "text": "Uma vez por descanso longo, você pode colocar uma carta de domínio de sua mão na reserva e escolher entre:\n\n- Receber Pontos de Esperança iguais ao nível da carta.\n- Aprimorar um feitiço que cause dano, recebendo um bônus na rolagem de dano igual ao dobro do nível da carta."
+      }
+    ],
+    "background": [
+      {
+        "question": "O que você fez que tornou as pessoas de sua comunidade desconfiadas de você?"
+      },
+      {
+        "question": "Quem lhe ensinou a domar sua magia descontrolada e por que essa pessoa não pode mais orientar você?"
+      },
+      {
+        "question": "Você teme algo profundamente e esconde isso de todos. O que é, e por que isso o aterroriza?"
+      }
+    ],
+    "connection": [],
+    "subclass_1_pt": "Elementalista",
+    "subclass_2_pt": "Primordialista",
+    "filename": "Feiticeiro.md"
+  },
+  {
+    "name_pt": "Guardião",
+    "description_pt": "Esta classe representa diversas profissões marciais mais unidas por sua bússola moral e resiliência inabalável do que por seus métodos de combate. Ainda que muitos guardiões se juntem a grupos em prol de um reino ou de uma causa, é mais provável que eles sigam alguns poucos com quem realmente se importam, ignorando os demais. Guardiões são conhecidos por lutar e, principalmente, defender os seus com notável ferocidade, mesmo quando as probabilidades estão contra eles. Pobres daqueles que causarem mal aos aliados de um guardião, pois ele irá responder à altura.",
+    "domain_1_pt": "Valor",
+    "domain_2_pt": "Lâmina",
+    "evasion": "9",
+    "hp": "7",
+    "items_pt": "Um totem de seu mentor ou uma chave secreta",
+    "hope_feature_name_pt": "Linha de Frente",
+    "hope_feature_text_pt": "**Gaste 3 Pontos de Esperança** para recuperar 2 Pontos de Armadura.",
+    "feature": [
+      {
+        "name": "Determinação",
+        "text": "Uma vez por descanso longo, você pode ficar _Determinado_, recebendo um Dado de Determinação. No 1º nível, ele é **d4**. Coloque-o sobre o espaço apropriado na ficha de personagem, começando com o número 1 voltado para cima. Após fazer uma rolagem de dano que tira 1 ou mais Pontos de Vida de um alvo, aumente o valor do Dado de Determinação em +1. No momento em que o dado for ultrapassar seu valor máximo, ou quando a cena acabar, remova-o e encerre sua _Determinação_. No 5º nível, seu Dado de Determinação aumenta para **d6**.\n\nEnquanto estiver _Determinado_, você recebe os seguintes benefícios:\n\n- Você reduz a gravidade do dano físico em uma categoria (de grave para maior, de maior para menor ou de menor para nenhum).\n- Você soma o valor atual do Dado de Determinação às suas rolagens de dano.\n- Você não pode ser _Imobilizado_ ou ficar _Vulnerável_."
+      },
+      {
+        "name": "Dica",
+        "text": "_Se o seu Dado de Determinação é d4 e o 4 estiver voltado para cima, remova o dado na próxima vez que for aumentá-lo. No entanto, se o seu Dado de Determinação aumentou para d6 e atualmente o 4 está voltado para cima, mude o número para 5 na próxima vez que for aumentá-lo. Nesse caso, você deverá removê-lo apenas quando for aumentá-lo para um número maior que 6._"
+      }
+    ],
+    "background": [
+      {
+        "question": "Quem da sua comunidade você não conseguiu proteger e por que você ainda pensa nessa pessoa?"
+      },
+      {
+        "question": "Você recebeu a missão de proteger e levar algo importante a um lugar perigoso. O que é e aonde você precisa ir?"
+      },
+      {
+        "question": "Você acredita ter uma fraqueza. O que é, e como isso afeta você?"
+      }
+    ],
+    "connection": [],
+    "subclass_1_pt": "Baluarte",
+    "subclass_2_pt": "Vingador",
+    "filename": "Guardião.md"
+  },
+  {
+    "name_pt": "Guerreiro",
+    "description_pt": "Tornar-se um guerreiro requer anos, ou mesmo uma vida, de treinamento e dedicação ao domínio das armas e da violência. Enquanto muitos que procuram lutar cultivam apenas a força, guerreiros entendem a importância de um corpo e uma mente ágeis, o que os coloca entre os combatentes mais cobiçados dos reinos. Muitos guerreiros encontram emprego em um exército, bando de mercenários ou mesmo uma guarda real, mas seu potencial é desperdiçado em qualquer posição na qual não possam aprimorar e expandir suas habilidades. Guerreiros são conhecidos por terem uma arma favorita, portanto ficar entre um guerreiro e sua lâmina é um erro gravíssimo.",
+    "domain_1_pt": "Lâmina",
+    "domain_2_pt": "Falange",
+    "evasion": "11",
+    "hp": "6",
+    "items_pt": "O desenho de alguém que ama ou uma pedra de amolar",
+    "hope_feature_name_pt": "Sem Piedade",
+    "hope_feature_text_pt": "**Gaste 3 Pontos de Esperança** para receber um bônus de +1 em testes de ataque até seu próximo descanso.",
+    "feature": [
+      {
+        "name": "Ataque de Oportunidade",
+        "text": "Se um adversário corpo a corpo tentar sair desse alcance, faça um teste de reação usando um atributo à sua escolha contra a Dificuldade dele. Em um sucesso, escolha um efeito; em um sucesso crítico, escolha dois:\n\n- Ele não pode sair de onde está.\n- Você causa dano a ele igual ao dano de sua arma principal.\n- Você se movimenta com ele."
+      },
+      {
+        "name": "Treinamento de Combate",
+        "text": "Você ignora o tipo de empunhadura de armas equipadas. Ao causar dano físico, você recebe um bônus igual ao seu nível na rolagem de dano."
+      }
+    ],
+    "background": [
+      {
+        "question": "Quem ensinou você a lutar e por que essa pessoa ficou para trás quando você saiu de sua comunidade?"
+      },
+      {
+        "question": "Anos atrás, uma pessoa o derrotou e o deixou à beira da morte. Quem é essa pessoa e como ela o traiu?"
+      },
+      {
+        "question": "Que lugar lendário você sempre quis visitar e por que ele é tão especial?"
+      }
+    ],
+    "connection": [],
+    "subclass_1_pt": "Escolhido da Bravura",
+    "subclass_2_pt": "Escolhido da Matança",
+    "filename": "Guerreiro.md"
+  },
+  {
+    "name_pt": "Ladino",
+    "description_pt": "Ladinos são malandros, tanto na atitude quanto nas ações. Conhecidos como ladrões e mentirosos, os melhores membros desta classe são anônimos para o resto do mundo. Com astúcia tão afiada quanto suas lâminas, ladinos influenciam socialmente os oponentes com a mesma facilidade com que arrombam fechaduras, escalam janelas ou atacam furtivamente. Mestres no ofício mágico, eles manipulam as sombras e o movimento, tendo uma ampla gama de ferramentas úteis e mortais em seu repertório. Ladinos costumam estabelecer guildas para encontrar cúmplices, contratar serviços e cultivar suas técnicas secretas, comprovando que existe honra entre ladrões… para aqueles que sabem onde procurar.",
+    "domain_1_pt": "Meia-noite",
+    "domain_2_pt": "Graça",
+    "evasion": "12",
+    "hp": "6",
+    "items_pt": "Ferramentas de falsificação ou um arpéu",
+    "hope_feature_name_pt": "Esquiva de Ladino",
+    "hope_feature_text_pt": "**Gaste 3 Pontos de Esperança** para receber um bônus de +2 na Evasão até o próximo ataque que acertar você. Caso contrário, esse bônus dura até seu próximo descanso.",
+    "feature": [
+      {
+        "name": "Oculto",
+        "text": "Sempre que estiver _Escondido_, em vez disso você fica _Oculto_. Além dos benefícios da condição _Escondido_, enquanto estiver _Oculto_ você permanece sem ser visto mesmo que um adversário se mova para onde normalmente o veria, desde que você fique parado. Ao concluir um movimento dentro da linha de visão de um adversário, ou ao atacar, você deixa de estar _Oculto_."
+      },
+      {
+        "name": "Ataque Furtivo",
+        "text": "Quando acertar um ataque enquanto estiver _Oculto_, ou enquanto um aliado estiver em alcance corpo a corpo do seu alvo, some um número de **d6** igual ao seu patamar à rolagem de dano.\n\n- 1º nível → 1º patamar\n- 2º ao 4º nível → 2º patamar\n- 5º ao 7º nível → 3º patamar\n- 8º ao 10º nível → 4º patamar"
+      }
+    ],
+    "background": [
+      {
+        "question": "O que sua comunidade descobriu você fazendo que fez com que fosse expulso?"
+      },
+      {
+        "question": "Você tinha uma vida diferente, mas tentou abandoná-la. Que figura do passado ainda o persegue?"
+      },
+      {
+        "question": "Você ficou mais triste ao se despedir de quem?"
+      }
+    ],
+    "connection": [],
+    "subclass_1_pt": "Gatuno",
+    "subclass_2_pt": "Mafioso",
+    "filename": "Ladino.md"
+  },
+  {
+    "name_pt": "Lutador",
+    "description_pt": "Especialistas em combate desarmado, lutadores transformam seus corpos em armas letais. Seja por meio de estudo formal, treinamento por um mentor ou desenvolvendo suas habilidades uma luta por vez, o processo é sempre rigoroso, pois lutadores desenvolvem seus corpos e mentes para trabalhar em união. Valorizados por sua força e versatilidade, lutadores em geral se unem a algum grupo ou causa conforme sua necessidade ou vontade. Uma vez que o corpo de um lutador é sua arma mais poderosa, eles costumam buscar novos desafios ou parceiros de treino consistentes, a fim de manter suas habilidades em dia e adicionar novas técnicas ao seu repertório. Embora não pareçam tão impressionantes às pessoas acostumadas com inimigos armados até os dentes, um lutador costuma obter mais resultado com as mãos nuas do que um soldado mediano com uma espada.",
+    "domain_1_pt": "Valor",
+    "domain_2_pt": "Falange",
+    "evasion": "10",
+    "hp": "6",
+    "items_pt": "Faixas de mão de um mentor ou um livro sobre seu passatempo secreto",
+    "hope_feature_name_pt": "Encarar",
+    "hope_feature_text_pt": "**Gaste 3 Pontos de Esperança** para intimidar um alvo próximo, deixando-o temporariamente _Vulnerável_.",
+    "feature": [
+      {
+        "name": "Eu Sou a Arma",
+        "text": "Seus ataques desarmados são tão poderosos quanto qualquer lâmina. Você possui uma arma principal chamada Golpe de Lutador, equipada automaticamente quando você não tiver outras armas ativas. Essa arma usa um atributo à sua escolha, tem alcance corpo a corpo e causa **d8+d6** de dano físico com sua Proficiência (tanto o número de d8 quanto o de d6 escalam com base em sua Proficiência). Enquanto essa arma estiver ativa, sua Evasão aumenta em +1."
+      },
+      {
+        "name": "Sequência de Golpes",
+        "text": "Após acertar um ataque com uma arma corpo a corpo e rolar o dano, você pode **marcar 1 PF** para iniciar uma sequência de golpes. Quando fizer isso, role seu Dado de Sequência e anote o resultado. Em seguida, continue rolando o Dado de Sequência até que o resultado da rolagem mais recente seja menor do que o da rolagem anterior. Você causa dano adicional igual à soma do resultado de todas as rolagens do seu Dado de Sequência feitas para este ataque. Esses resultados não podem ser alterados de nenhuma forma.\n\nSeu Dado de Sequência começa como **d4**. Uma vez por patamar, você pode aumentar seu Dado de Sequência em um passo como uma opção de avanço de nível."
+      }
+    ],
+    "background": [
+      {
+        "question": "Onde você passou seus anos de formação, durante os quais lhe ensinaram, de forma direta ou indireta, seu estilo de luta?"
+      },
+      {
+        "question": "Qual organização jurou você de morte e o que você fez para evocar tamanha ira?"
+      },
+      {
+        "question": "Qual adversário derrotou você recentemente e lhe deixou desesperado por uma revanche?"
+      }
+    ],
+    "connection": [],
+    "subclass_1_pt": "Esmagador",
+    "subclass_2_pt": "Artista Marcial",
+    "filename": "Lutador.md"
+  },
+  {
+    "name_pt": "Mago",
+    "description_pt": "Seja através de uma instituição ou como autodidatas, magos adquirem imenso poder mágico através de anos de aprendizado com ferramentas como livros, poções, pedras e ervas. Alguns dedicam a vida a dominar uma escola de magia específica; outros estudam diversas disciplinas. Muitos magos são figuras sábias e poderosas nas comunidades onde vivem, aconselhando governantes, fornecendo cura e até mesmo liderando conselhos de guerra. Embora todos trabalhem em prol de angariar conhecimento mágico, magos encontram os maiores conflitos entre seus iguais, visto que a aquisição, proteção e disseminação de segredos poderosos geram debates intensos — ou mesmo incontáveis mortes.",
+    "domain_1_pt": "Códice",
+    "domain_2_pt": "Esplendor",
+    "evasion": "11",
+    "hp": "5",
+    "items_pt": "Um livro que você está tentando traduzir ou um pequeno e inofensivo elemental de estimação",
+    "hope_feature_name_pt": "Não Dessa Vez",
+    "hope_feature_text_pt": "**Gaste 3 Pontos de Esperança** para forçar um adversário distante ou mais próximo a refazer um teste de ataque ou uma rolagem de dano.",
+    "feature": [
+      {
+        "name": "Prestidigitação",
+        "text": "Você pode executar efeitos mágicos sutis e inofensivos à vontade. Por exemplo, você pode mudar a cor de um objeto, criar um cheiro, acender uma vela, fazer um pequeno objeto flutuar, iluminar uma sala ou consertar um objeto pequeno."
+      },
+      {
+        "name": "Padrões Estranhos",
+        "text": "Escolha um número de 1 a 12. Ao rolar esse número em um Dado de Dualidade, receba 1 Ponto de Esperança ou recupere 1 Ponto de Fadiga.\n\nVocê pode mudar o número escolhido durante um descanso longo."
+      }
+    ],
+    "background": [
+      {
+        "question": "Para quais responsabilidades sua comunidade já contou com você? Como você a decepcionou?"
+      },
+      {
+        "question": "Você passou a vida em busca de um livro ou objeto importante. O que é, e por que é tão importante?"
+      },
+      {
+        "question": "Você tem um rival poderoso. Quem é essa pessoa e por que você quer tanto derrotá-la?"
+      }
+    ],
+    "connection": [],
+    "subclass_1_pt": "Discípulo do Conhecimento",
+    "subclass_2_pt": "Discípulo da Guerra",
+    "filename": "Mago.md"
+  },
+  {
+    "name_pt": "Ocultista",
+    "description_pt": "Aqueles que, em troca de imenso poder, venderam suas vidas — ou talvez suas almas — para um patrono de outro mundo são conhecidos como ocultistas. No geral, esses mortais estavam em um pico de desespero quando fizeram tal sacrifício, torcendo que tal ato pudesse proteger a si mesmos ou a um ente querido, ajudar sua comunidade, garantir uma vingança, elevar seu status ou viabilizar outras ambições pessoais. As poderosas entidades com as quais lidam são tão variadas quanto os próprios ocultistas: deuses, espíritos, demônios ou outros seres desconhecidos até mesmo para o mortal que firma o pacto. Cada entidade tem sua própria esfera de influência, que define seu poder sobrenatural, e aquelas que coletam almas raramente são conhecidas por sua benevolência. Portanto, o poder de um ocultista é definido pelo relacionamento mantido entre ele e seu patrono. Mesmo com sua magia aterrorizante, ocultistas podem acabar descobrindo que há algo, ou alguém, por trás de suas ações.",
+    "domain_1_pt": "Pavor",
+    "domain_2_pt": "Graça",
+    "evasion": "11",
+    "hp": "5",
+    "items_pt": "Uma estatueta que simboliza seu patrono ou um anel que você não pode remover",
+    "hope_feature_name_pt": "Dádiva do Patrono",
+    "hope_feature_text_pt": "Ao falhar em um teste, você pode **gastar 3 Pontos de Esperança** para rolar novamente com vantagem.",
+    "feature": [
+      {
+        "name": "Pacto do Patrono",
+        "text": "Você firmou um acordo com uma entidade sobrenatural — tal qual um deus, uma fada ou um demônio — em troca de poder. Escreva o nome da entidade em sua ficha de personagem e converse com o mestre para determinar qual é a sua esfera de influência (como natureza, caos, sabedoria, travessura, amor, guerra, justiça, morte etc.). Antes de fazer qualquer teste relacionado à esfera de influência de seu patrono, você pode **gastar 1 Ponto de Benesse** para requisitar sua ajuda, rolando seu Dado de Patrono e somando o resultado ao total do teste. Seu Dado de Patrono começa como **d6**, e aumenta para **d8** no 5º nível."
+      },
+      {
+        "name": "Pontos de Benesse",
+        "text": "Você começa com 3 Pontos de Benesse (PB). Você pode usar um movimento de repouso para prestar tributo ao seu patrono. Descreva como faz isso, e receba uma quantidade de PB igual ao seu atributo de conjuração. Além disso, ao ser bem-sucedido em uma rolagem com Esperança, você pode optar por receber 1 PB em vez de 1 Ponto de Esperança."
+      },
+      {
+        "name": "Nota",
+        "text": "_O máximo de Pontos de Benesse que você pode acumular por vez é 6._\n\n**EXEMPLOS DE ESFERAS DE INFLUÊNCIA**\n\nNa criação de um personagem ocultista, escolha a esfera de influência de seu patrono de acordo com a lista abaixo, ou converse com o mestre para criar alguma outra.\n\n| | | |\n| :--- | :--- | :--- |\n| _Ambição_ | _Líderes_ | _Segredos_ |\n| _Artistas_ | _Amor_ | _Soldados_ |\n| _Caos_ | _Misericórdia_ | _Força_ |\n| _Escuridão_ | _Travessura_ | _Viajantes_ |\n| _Morte_ | _Natureza_ | _Trapaceiros_ |\n| _Apostadores_ | _Protetores_ | _Verdade_ |\n| _Honra_ | _Vingança_ | _Guerra_ |\n| _Justiça_ | _Estudiosos_ | _Sabedoria_ |"
+      }
+    ],
+    "background": [
+      {
+        "question": "Qual membro de sua comunidade decidiu lhe excluir após você ter firmado um pacto com seu patrono?"
+      },
+      {
+        "question": "Qual evento desesperador levou você a entregar sua vida ao seu patrono?"
+      },
+      {
+        "question": "Seu patrono lhe incumbiu de uma tarefa para ser priorizada acima de qualquer coisa. Que tarefa é essa e por que ela preocupa você?"
+      }
+    ],
+    "connection": [],
+    "subclass_1_pt": "Servo do Eterno",
+    "subclass_2_pt": "Servo do Colérico",
+    "filename": "Ocultista.md"
+  },
+  {
+    "name_pt": "Patrulheiro",
+    "description_pt": "Estrategistas perspicazes e com grandes habilidades marciais, patrulheiros perseguem suas presas com astúcia e paciência. Dominando seus próprios corpos e com grande compreensão dos ermos, muitos patrulheiros caçam e lutam ao lado de um companheiro animal com o qual forjaram um poderoso vínculo. Ao cultivar suas habilidades na natureza, patrulheiros se tornam peritos na perseguição, tão aptos a capturar oponentes com armadilhas quanto a enfrentá-los diretamente.",
+    "domain_1_pt": "Falange",
+    "domain_2_pt": "Sabedoria",
+    "evasion": "12",
+    "hp": "6",
+    "items_pt": "Um troféu do seu primeiro abate ou uma bússola quebrada",
+    "hope_feature_name_pt": "Segurem Eles",
+    "hope_feature_text_pt": "Quando acerta um ataque com uma arma, você pode **gastar 3 Pontos de Esperança** para usar o mesmo teste contra dois adversários adicionais no alcance.",
+    "feature": [
+      {
+        "name": "Marca da Presa",
+        "text": "**Gaste 1 Ponto de Esperança** e ataque um alvo. Se acertar, cause o dano normal e _Marque_ temporariamente o alvo. Até o efeito desta habilidade acabar ou até você _Marcar_ outra criatura, receba os seguintes benefícios contra o alvo _Marcado_:\n\n- Você sabe precisamente em que direção ele está.\n- Quando causar dano a esse alvo, ele deve marcar 1 Ponto de Fadiga.\n- Quando erra um ataque contra ele, você pode encerrar sua Marca da Presa para rolar seus Dados de Dualidade novamente."
+      }
+    ],
+    "background": [
+      {
+        "question": "Uma criatura terrível prejudicou sua comunidade e você jurou abatê-la. Que criatura é essa e qual é a trilha ou sinal que ela deixa para trás?"
+      },
+      {
+        "question": "A primeira presa que você abateu quase o matou. Que criatura foi essa, e, desde então, que parte de você nunca mais foi a mesma?"
+      },
+      {
+        "question": "Você já visitou muitos lugares perigosos, mas qual é o lugar aonde você jamais iria?"
+      }
+    ],
+    "connection": [],
+    "subclass_1_pt": "Treinador",
+    "subclass_2_pt": "Rastreador",
+    "filename": "Patrulheiro.md"
+  },
+  {
+    "name_pt": "Serafim",
+    "description_pt": "Serafins são guerreiros e curandeiros divinos imbuídos de um propósito sagrado. Há um grande número de deuses nos planos, e eles escolhem diversos tipos de serafim como seus campeões. O caráter de um serafim tradicionalmente está alinhado ao domínio ou aos objetivos de seu deus, como defender os fracos, exercer vingança, proteger um território ou artefato, ou professar uma fé específica. Alguns serafins se aliam a um exército ou localidade, para satisfação dos governantes, mas outros cruzados lutam contra as vaidades do Plano Mortal. Ser aliado de um serafim é melhor que ser seu inimigo, pois esses campeões são implacáveis contra aqueles que ousam desafiar seu propósito.",
+    "domain_1_pt": "Esplendor",
+    "domain_2_pt": "Valor",
+    "evasion": "9",
+    "hp": "7",
+    "items_pt": "Algumas oferendas ou um símbolo de seu deus",
+    "hope_feature_name_pt": "Alicerce da Vida",
+    "hope_feature_text_pt": "**Gaste 3 Pontos de Esperança** para recuperar 1 Ponto de Vida de um aliado próximo.",
+    "feature": [
+      {
+        "name": "Dados de Oração",
+        "text": "No início de cada sessão, role um número de **d4** igual ao atributo de conjuração de sua subclasse e coloque-os sobre o espaço apropriado na ficha de personagem. Eles são seus Dados de Oração. Você pode gastar qualquer número de Dados de Oração para auxiliar a si mesmo ou um aliado até o alcance distante. Você pode usar o valor de um dado gasto para reduzir o dano sofrido, somá-lo ao resultado de uma rolagem após ela ser feita ou receber um número de Pontos de Esperança igual ao resultado. No fim de cada sessão, Dados de Oração não utilizados são perdidos."
+      }
+    ],
+    "background": [
+      {
+        "question": "Que deus(a) você segue? Que façanha incrível essa divindade realizou em seu momento de desespero?"
+      },
+      {
+        "question": "O que mudou em sua aparência após seu juramento?"
+      },
+      {
+        "question": "De que forma estranha ou exclusiva você se comunica com a divindade que segue?"
+      }
+    ],
+    "connection": [],
+    "subclass_1_pt": "Portador Divino",
+    "subclass_2_pt": "Sentinela Alada",
+    "filename": "Serafim.md"
+  }
+]

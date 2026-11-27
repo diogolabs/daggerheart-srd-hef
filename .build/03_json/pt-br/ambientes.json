@@ -1,0 +1,1558 @@
+[
+  {
+    "name_pt": "Ascensão Íngreme",
+    "tier": "1",
+    "type_pt": "Travessia",
+    "description_pt": "Um penhasco rochoso e íngreme, alto o suficiente para oferecer perigo.",
+    "impulses_pt": "atirar despreparados às rochas, atrair pessoas com promessas do que pode haver no topo",
+    "difficulty_pt": "12",
+    "potential_adversaries_pt": "cobra-de-vidro, construto, defensor enraizado, escorpião gigante",
+    "feature": [
+      {
+        "name": "Bastões Abandonados - Passiva",
+        "text": "aventureiros que estiveram aqui antes deixaram para trás grandes bastões de metal usados por alpinistas para escalar. Se um personagem usando esses bastões falhar em um teste para escalar, ele pode marcar 1 Ponto de Fadiga para evitar aumentar a Contagem.",
+        "question": "O que o formato e material desses bastões dizem sobre os alpinistas anteriores? Quão distantes eles estão uns dos outros?"
+      },
+      {
+        "name": "Escalada - Passiva",
+        "text": "escalar o penhasco é uma Contagem de Progresso (12), que diminui de acordo com critérios abaixo sempre que os personagens fizerem testes para escalar:\n\n- Sucesso crítico: diminua em 3\n- Sucesso com Esperança: diminua em 2\n- Sucesso com Medo: diminua em 1\n- Falha com Esperança: não diminua\n- Falha com Medo: acrescente 1 No fim da a Contagem, o grupo estará no topo do penhasco.",
+        "question": "Que tipo de formações rochosas estranhas existem aqui? Quais avisos de perigo foram deixados por aventureiros pregressos?"
+      },
+      {
+        "name": "Queda - Ação",
+        "text": "gaste 1 Ponto de Medo para fazer com que um personagem perca a firmeza das mãos e despenque do penhasco. Se ele não for salvo na próxima ação, cairá ao chão e acrescentará 2 à Contagem. O personagem que caiu sofre 1d12 pontos de dano físico se o contador estiver entre 8 e 12, 2d12 pontos se o contador estiver entre 4 e 7, ou 3d12 pontos se o contador estiver em 3 ou menos.",
+        "question": "De que maneira é possível ver que muitos outros já caíram daqui antes? Quais formas de vida nessas paredes tentariam assustar os aventureiros para que caiam e se tornem presas fáceis?"
+      }
+    ],
+    "source": "LB p.245",
+    "filename": "Ascensão Íngreme.md"
+  },
+  {
+    "name_pt": "Emboscada",
+    "tier": "1",
+    "type_pt": "Evento",
+    "description_pt": "Uma emboscada feita pelo grupo a fim de surpreender um adversário.",
+    "impulses_pt": "agrupar-se, escapar, proteger os mais vulneráveis",
+    "difficulty_pt": "especial (veja Força Relativa)",
+    "potential_adversaries_pt": "quaisquer",
+    "feature": [
+      {
+        "name": "Força Relativa - Passiva",
+        "text": "a Dificuldade deste ambiente é igual à do adversário com a Dificuldade mais alta.",
+        "question": "Qual adversário estaria menos preparado? E qual estaria mais preparado?"
+      },
+      {
+        "name": "De Onde Eles Vieram? - Reação",
+        "text": "quando um personagem iniciar a emboscada aos adversários desprevenidos, você perde 2 Pontos de Medo e o primeiro teste de ataque feito por um personagem recebe vantagem.",
+        "question": "O que os adversários estavam fazendo quando a emboscada começou? Que impacto isso tem na forma como eles lutam?"
+      }
+    ],
+    "source": "LB p.245",
+    "filename": "Emboscada.md"
+  },
+  {
+    "name_pt": "Bosque Esquecido",
+    "tier": "1",
+    "type_pt": "Exploração",
+    "description_pt": "Um antigo bosque druídico abandonado e retomado pela natureza.",
+    "impulses_pt": "atrair os curiosos, ecoar o passado",
+    "difficulty_pt": "11",
+    "potential_adversaries_pt": "feras (urso, lobo atroz, cobra-de-vidro), guardiões do bosque (ente menor, soldado silvestre, dríade jovem)",
+    "feature": [
+      {
+        "name": "Campo de Batalha Ermo - Passiva",
+        "text": "houve uma batalha aqui. Um personagem pode fazer um teste de Instinto para identificar evidências da luta. Sucesso com Esperança revela todas as três informações abaixo. Sucesso com Medo revela duas. Se falhar, o personagem pode marcar 1 PF para descobrir uma das informações ou receber vantagem no seu próximo teste para investigar o ambiente. Um personagem com Experiências ou origem adequados pode identificar um detalhe extra e uma resposta correta (nem sempre completa) de uma pergunta sobre a cena.\n\n- Há evidências de uma batalha (armas quebradas e sulcos no chão) por toda parte.\n- Na verdade, o tronco coberto de musgo de uma árvore é o cadáver de um ente.\n- Árvores ainda de pé parecem retorcidas de maneiras estranhas, como se por mágica.",
+        "question": "De onde vieram esses grupos rivais? Por que o bosque foi abandonado?"
+      },
+      {
+        "name": "Profanador - Ação",
+        "text": "gaste 1 Ponto de Medo para invocar um elemental menor do caos, atraído pelos ecos de discórdia e violência. Ele surge distante de um personagem à sua escolha e é posto em foco imediatamente.",
+        "question": "De que cor a grama fica quando o elemental surge? Como o caos distorce os insetos e outros pequenos animais do bosque?"
+      },
+      {
+        "name": "Sem Boas-vindas - Ação",
+        "text": "uma dríade jovem, dois soldados silvestres e um número de entes menores igual ao número de personagens surgem para enfrentar o grupo de intrusos.",
+        "question": "O que estes guardiões estão escondendo? Será que o grupo poderia enfrentar alguma outra ameaça à ﬂoresta para acalmar a dríade?"
+      },
+      {
+        "name": "Vinhas com Espinhos - Ação",
+        "text": "escolha um ponto no bosque. Todos os alvos muito próximos deste ponto devem passar em um teste de reação de Agilidade, ou sofrem 1d8+3 pontos de dano físico e ficam Imobilizados pelas vinhas com espinhos. Criaturas Imobilizadas podem ser libertadas com sucesso em um teste de Acuidade ou Força ou causando 6 pontos de dano às vinhas.",
+        "question": "Quantas dessas vinhas existem aqui? Por que elas agarrariam alguém? Elas puxam a vítima para o chão ou a suspendem no ar?"
+      }
+    ],
+    "source": "LB p.245",
+    "filename": "Bosque Esquecido.md"
+  },
+  {
+    "name_pt": "Emboscados",
+    "tier": "1",
+    "type_pt": "Evento",
+    "description_pt": "Uma emboscada feita para pegar o grupo desprevenido.",
+    "impulses_pt": "dividir, cercar, subjugar",
+    "difficulty_pt": "especial (veja Força Relativa)",
+    "potential_adversaries_pt": "quaisquer",
+    "feature": [
+      {
+        "name": "Força Relativa - Passiva",
+        "text": "a Dificuldade deste ambiente é igual à do adversário com a Dificuldade mais alta.",
+        "question": "Quem dá o sinal para a emboscada? O que torna essa liderança evidente?"
+      },
+      {
+        "name": "Surpresa! - Ação",
+        "text": "os responsáveis pela emboscada se revelam ao grupo. Receba 2 Pontos de Medo e ponha um dos adversários da emboscada em foco imediatamente.",
+        "question": "O que esses adversários desejam do grupo? Como suas táticas de emboscada reﬂetem esse desejo?"
+      }
+    ],
+    "source": "LB p.245",
+    "filename": "Emboscados.md"
+  },
+  {
+    "name_pt": "Localidade Estratégica",
+    "tier": "1",
+    "type_pt": "Social",
+    "description_pt": "Uma pequena cidade na fronteira de uma nação ou região, próxima a uma masmorra, tumba ou outro destino típico de aventureiros.",
+    "impulses_pt": "levar os desesperados à ruína, lucrar com esperanças vãs",
+    "difficulty_pt": "12",
+    "potential_adversaries_pt": "bando do Punhal Escarpado (arqueiro, brigão, bruxo, chefe, covarde, ladrão), comerciante, patife mascarado",
+    "feature": [
+      {
+        "name": "Aventureiros Rivais - Passiva",
+        "text": "outro grupo está por aqui, buscando os mesmos tesouros ou pistas que os personagens.",
+        "question": "Quem tem uma conexão com algum dos aventureiros rivais? Ele se aproxima dos rivais primeiro ou espera que se aproximem antes?"
+      },
+      {
+        "name": "Boatos e Rumores - Passiva",
+        "text": "boatos são a moeda mais ligeira no reino. Um personagem pode fazer perguntas sobre grandes eventos com um teste de Presença. O que ele descobre depende do resultado, seguindo os critérios abaixo.\n\n- Sucesso crítico: descobre dois grandes eventos. O personagem pode fazer uma pergunta sobre um rumor e obter uma resposta verdadeira (mas não necessariamente completa).\n- Sucesso com Esperança: descobre dois eventos, e ao menos um deles é relevante à origem do personagem.\n- Sucesso com Medo: descobre um rumor alarmante relacionado à origem do personagem.\n- Qualquer falha: os habitantes locais não respondem bem às perguntas. É preciso 1 PF para descobrir um boato relevante.",
+        "question": "Quais notícias o grupo tem que poderiam ser compartilhados com os curiosos? O que os habitantes locais pensam sobre esses eventos?"
+      },
+      {
+        "name": "Sociedade da Bússola Quebrada - Passiva",
+        "text": "uma sociedade de aventureiros possui uma sede nesta cidade, onde heróis podem trocar histórias de glória e rumores, além de beber pensando em sucessos imaginados e tramas contra rivais.",
+        "question": "Do que o grupo se gaba nesse lugar? Quais dessas histórias são verdade?"
+      },
+      {
+        "name": "Seria Uma Pena Se Algo Acontecesse à Sua Loja - Ação",
+        "text": "o grupo presencia agentes de um grupo criminoso local tentando intimidar o dono de uma loja.",
+        "question": "Que tipo de problemas seriam causados por uma intervenção dos personagens?"
+      },
+      {
+        "name": "Lugar Errado, Hora Errada - Reação",
+        "text": "durante a noite, quando o grupo estiver sozinho em um beco, você pode gastar 1 Ponto de Medo para introduzir um grupo de ladrões tentando roubá-lo. Os ladrões surgem Próximos de um personagem à sua escolha e são: um brigão do Punhal Escarpado, um número de ladrões do Punhal Escarpado igual ao número de personagens e um chefe do Punhal Escarpado. Para grupos maiores, acrescente um bruxo e um arqueiro do Punhal Escarpado.",
+        "question": "O que revela ao grupo que estes criminosos já foram aventureiros?"
+      }
+    ],
+    "source": "LB p.246",
+    "filename": "Localidade Estratégica.md"
+  },
+  {
+    "name_pt": "Manancial Raivoso",
+    "tier": "1",
+    "type_pt": "Travessia",
+    "description_pt": "Um rio de águas velozes, sem ponte para travessia, e profundo o suficiente para arrastar a maioria das pessoas.",
+    "impulses_pt": "arrastar despreparados, cruzar bancos de areia, dividir a terra",
+    "difficulty_pt": "10",
+    "potential_adversaries_pt": "feras (urso, cobra-de-vidro), bando do Punhal Escarpado (arqueiro, brigão, bruxo, chefe, covarde, ladrão)",
+    "feature": [
+      {
+        "name": "Travessia Arriscada - Passiva",
+        "text": "atravessar o rio requer que o grupo conclua uma Contagem de Progresso (4). Um personagem que falhe com Medo em um teste fica imediatamente sujeito à Corrente do rio sem que o mestre precise gastar Pontos de Medo.",
+        "question": "Algum dos personagens já passou por um rio assim antes? Algum deles tem medo de se afogar?"
+      },
+      {
+        "name": "Corrente - Ação",
+        "text": "gaste 1 Ponto de Medo para fazer um personagem ser pego pela correnteza. O alvo deve fazer um teste de reação de Agilidade. Se falhar, sofre 1d6+1 pontos de dano físico e é tragado rio abaixo até um ponto em alcance Próximo, ficando Vulnerável até que saia do rio. Se passar, deve marcar 1 PF.",
+        "question": "Quais tipos de bugigangas existem no fundo do rio? Será que predadores habitam essas águas?"
+      },
+      {
+        "name": "Predador Paciente - Ação",
+        "text": "gaste 1 Ponto de Medo para invocar uma cobra-de-vidro próxima de um personagem à sua escolha. A cobra surge dentro ou próxima ao rio e é posta em foco imediatamente para fazer a ação Serpente Giratória.",
+        "question": "Quais tesouros a fera esconde em sua toca? Quais viajantes já foram vítimas deste predador?"
+      }
+    ],
+    "source": "LB p.246",
+    "filename": "Manancial Raivoso.md"
+  },
+  {
+    "name_pt": "Mercado Movimentado",
+    "tier": "1",
+    "type_pt": "Social",
+    "description_pt": "O coração econômico de um assentamento, com artesãos locais, mercadores viajantes e gente de toda classe social.",
+    "impulses_pt": "comprar barato e vender caro, instigar e atrair com itens de todos os cantos",
+    "difficulty_pt": "10",
+    "potential_adversaries_pt": "comerciante, guardas (guarda armado, guarda chefe), patife mascarado",
+    "feature": [
+      {
+        "name": "Inclinar a Balança - Passiva",
+        "text": "personagens podem receber vantagem em um teste de Presença se oferecerem um punhado de ouro como parte da interação.",
+        "question": "Qualquer moeda é aceita ou apenas a moeda local? Quão indiscretos são os personagens quando oferecem esse suborno?"
+      },
+      {
+        "name": "Dedos Leves - Ação",
+        "text": "um ladrão tenta roubar algo de um dos personagens, este deve passar em um teste de Instinto para perceber o ladrão ou perde um item à escolha do mestre, enquanto o ladrão foge para um ponto em alcance Próximo. Para recuperar o item perdido, os jogadores precisam completar uma Contagem de Progresso (6) para perseguir o ladrão antes que este complete uma Contagem de Consequência (4) e escape para seu esconderijo.",
+        "question": "O que levou essa pessoa a bater carteiras? Onde é o esconderijo do ladrão e como ele se esconde?"
+      },
+      {
+        "name": "Descoberta Inesperada - Ação",
+        "text": "revele aos personagens que um dos comerciantes tem algo que eles desejam ou necessitam, como comida de sua terra natal, um livro raro, componentes mágicos, um mapa do tesouro duvidoso ou uma chave mágica.",
+        "question": "Que coisa mais valiosa que ouro o mercador pedirá em troca disso?"
+      },
+      {
+        "name": "Levado pela multidão - Reação",
+        "text": "quando um personagem se separar do grupo, a multidão se move, o isolando dos companheiros.",
+        "question": "Para onde os movimentos da multidão irão levar o personagem? Como ele se sente estando sozinho, mas rodeado de gente?"
+      }
+    ],
+    "source": "LB p.247",
+    "filename": "Mercado Movimentado.md"
+  },
+  {
+    "name_pt": "Taverna Local",
+    "tier": "1",
+    "type_pt": "Social",
+    "description_pt": "Uma taverna muito animada que serve de local de encontro na cidade.",
+    "impulses_pt": "dar oportunidades aos aventureiros, juntar a comunidade",
+    "difficulty_pt": "10",
+    "potential_adversaries_pt": "comerciante, guardas (guarda armado, guarda chefe), mercenários (saqueador, mercenário, guerreiro arcano, mestre de armas)",
+    "feature": [
+      {
+        "name": "Cantar pela Refeição - Passiva",
+        "text": "um personagem pode fazer uma performance para os convivas com um teste de Presença. Se passar, o personagem recebe 1d4 punhados de ouro (2d4 em caso de sucesso crítico). Se falhar, marca 1 Ponto de Fadiga.",
+        "question": "Qual performance você vai apresentar? O que ela significa para você? Quando foi a última vez que você fez essa performance em público?"
+      },
+      {
+        "name": "Quais os Boatos da Cidade? - Passiva",
+        "text": "um personagem pode perguntar ao taverneiro, aos funcionários ou aos clientes sobre eventos locais, rumores e possíveis trabalhos fazendo um teste de Presença. Se passar, ele pode descobrir dois detalhes abaixo (à escolha do jogador), ou três se teve um sucesso crítico. Se falhar, pode identificar um detalhe e marcar 1 PF enquanto seu interlocutor se perde em algum assunto irrelevante.\n\n- Um rumor fascinante conectado à origem de um personagem\n- Um trabalho promissor para o grupo, envolvendo alguma ameaça ou situação próximas\n- Lendas locais que envolvem algo que o grupo tenha visto\n- Boatos que apontam para algum problema na comunidade",
+        "question": "Quem possui esse tipo de informação? Quais boatos os habitantes locais começaram a espalhar sobre os personagens?"
+      },
+      {
+        "name": "Briga de Bar! - Ação",
+        "text": "gaste 1 Ponto de Medo para começar uma briga na taverna. Se um personagem tentar se mover durante a briga, deve passar em um teste de Agilidade ou Presença para não sofrer 1d6+2 pontos de dano físico, causados por um soco ou objeto aleatório. Um personagem pode tentar ativar esta habilidade com um teste que provoque os outros clientes.",
+        "question": "Quem começou a briga? O que vai fazer com que ela pare?"
+      },
+      {
+        "name": "Figura Misteriosa - Ação",
+        "text": "revele um estranho que esconde sua identidade, oculto em alguma mesa nas sombras.",
+        "question": "O que a figura deseja? Qual a impressão que ela tem dos personagens? Que maneirismos ou acessórios ela possui?"
+      },
+      {
+        "name": "Gente Nova no Pedaço - Ação",
+        "text": "apresente um NPC importante que deseja contratar os aventureiros para algo relacionado à origem de um dos personagens.",
+        "question": "Ele sabia que o grupo estava aqui? O que ele está fazendo na cidade?"
+      }
+    ],
+    "source": "LB p.247",
+    "filename": "Taverna Local.md"
+  },
+  {
+    "name_pt": "Cidade Assombrada",
+    "tier": "2",
+    "type_pt": "Exploração",
+    "description_pt": "Uma cidade abandonada e assombrada por espíritos de eras passadas.",
+    "impulses_pt": "desorientar e confundir, replicar calamidades públicas e pessoais",
+    "difficulty_pt": "14",
+    "potential_adversaries_pt": "fantasmas (espectro arqueiro, espectro capitão, espectro guardião), versões fantasmagóricas de outros adversários (veja Forma Fantasmagórica)",
+    "feature": [
+      {
+        "name": "Conhecimento Oculto - Passiva",
+        "text": "a cidade esconde incontáveis mistérios a serem desvendados. Um personagem que busque informação sobre a cidade pode fazer um teste de Instinto ou Conhecimento para aprender sobre o local e descobrir tesouros (possivelmente assombrados).\n\n- Sucesso crítico: recebe informações valiosas e um item útil.\n- Sucesso com Esperança: recebe informações valiosas.\n- Sucesso com Medo: recebe informações vagas ou incompletas.\n- Qualquer falha: marque 1 Ponto de Fadiga para encontrar uma pista após uma busca exaustiva.",
+        "question": "Quais segredos estão ocultos na cidade? Por que há tantos fantasmas aqui? Quais aventureiros já encontraram seu fim neste local?"
+      },
+      {
+        "name": "Forma Fantasmagórica - Passiva",
+        "text": "adversários que surgem aqui possuem forma fantasmagórica. Eles têm resistência a dano físico e podem marcar 1 Ponto de Fadiga para se moverem até um ponto em alcance Próximo atravessando objetos sólidos.",
+        "question": "Quais feridas em suas formas físicas foram as causas de suas mortes? Quais propósitos inacabados os mantêm presos ao Plano Mortal?"
+      },
+      {
+        "name": "Antiga Calamidade - Ação",
+        "text": "gaste 1 Ponto de Medo para manifestar o eco de um desastre passado que assolou a cidade. Ative uma Contagem de Progresso (5) enquanto o desastre é repetido ao redor dos personagens. Para completar a contagem e escapar da catástrofe, os personagens devem superar desafios como incêndios, multidões de civis, queda de estruturas e ruas enquanto descobrem a história do que aconteceu e encontram pistas para escapar do inevitável.",
+        "question": "Foi este desastre que fez com que a cidade fosse abandonada? O que se sabe desse evento, e como esse conhecimento pode ajudar na fuga dos personagens?"
+      },
+      {
+        "name": "Sem Saída - Ação",
+        "text": "fantasmas de eras anteriores manifestam cenas de seu tempo, como um festival de rua, uma revolução ou um assalto. Essas assombrações alteram a aparência da cidade ao redor dos personagens, bloqueando o caminho atrás deles, forçando um desvio ou impondo desafios, como confundi-los com ladrões rivais durante o assalto.",
+        "question": "O que os fantasmas querem? O que vocês precisam que eles têm?"
+      }
+    ],
+    "source": "LB p.248",
+    "filename": "Cidade Assombrada.md"
+  },
+  {
+    "name_pt": "Passagem Montanhosa",
+    "tier": "2",
+    "type_pt": "Travessia",
+    "description_pt": "Picos rochosos que atravessam as nuvens com caminhos e passagens tortuosas.",
+    "impulses_pt": "cobrar um preço alto em energia e suprimentos, revelar alterações mágicas, tornar a viagem vagarosa",
+    "difficulty_pt": "15",
+    "potential_adversaries_pt": "crânio do caos, feras (urso, águia gigante, cobra-de-vidro), minotauro arrasador, predador mortal",
+    "feature": [
+      {
+        "name": "Símbolos Místicos - Passiva",
+        "text": "marcações grandes foram feitas na face da montanha. Um personagem com origem ou Experiências relevantes pode identificá-las como magia climática, que aumenta o poder dos ventos gélidos. Este personagem deve passar em um teste de Conhecimento para relembrar informações sobre os símbolos, possíveis informações sobre seus criadores e o conhecimento em como dispersá-los. Em caso de sucesso crítico, também reconhece que os símbolos têm o estilo de encantos montanheses e recebe vantagem para dispersá-los.",
+        "question": "Quem colocou esses encantos aqui? Eles estão por perto? Por que desejam que o clima aqui seja tão rigoroso?"
+      },
+      {
+        "name": "Avalanche - Ação",
+        "text": "gaste 1 Ponto de Medo para castigar a montanha com uma torrente gelada, provocando uma avalanche. Todos os personagens no caminho devem passar em um teste de reação de Agilidade ou Força, ou serão soterrados e arrastados montanha abaixo. Quem falhar é empurrado montanha abaixo até pontos em alcance distante, sofre 2d20 pontos de dano físico e deve marcar 1 Ponto de Fadiga. Quem passar deve marcar 1 PF.",
+        "question": "Como os personagens tentam sobreviver à avalanche? Como tentam encontrar uns aos outros se forem arrastados montanha abaixo?"
+      },
+      {
+        "name": "Ninho de Aves de Rapina - Reação",
+        "text": "se os personagens adentrarem o território de caça das aves de rapina, duas águas-gigantes surgem muito distantes de um personagem à escolha do mestre, que é identificado como uma provável presa.",
+        "question": "Quando foi a última vez que as águias encontraram presas? Elas têm filhotes ou ovos em seu ninho?"
+      },
+      {
+        "name": "Ventos Gélidos - Reação",
+        "text": "Contagem (ciclo 4). Quando os personagens entram na passagem montanhosa, ative a contagem. Quando ela terminar, todos os personagens na passagem precisam passar em um teste de reação de Força ou devem marcar 1 PF. Um personagem vestindo roupas apropriadas ao frio extremo recebe vantagem nestes testes.",
+        "question": "Quais partes dos corpos dos personagens ficam dormentes primeiro? Como eles tentam se aquecer à medida que avançam?"
+      }
+    ],
+    "source": "LB p.248",
+    "filename": "Passagem Montanhosa.md"
+  },
+  {
+    "name_pt": "Ritual de Cultistas",
+    "tier": "2",
+    "type_pt": "Evento",
+    "description_pt": "Um culto dos Deuses Caídos que se reúne ao redor do símbolo de deuses derrotados e de uma fogueira de chamas verdes.",
+    "impulses_pt": "profanar a terra, unir o Plano Mortal aos Círculos Inferiores",
+    "difficulty_pt": "14",
+    "potential_adversaries_pt": "culto dos Deuses Caídos (cultista adepto, cultista sicário, cultista iniciado, portador dos segredos)",
+    "feature": [
+      {
+        "name": "Solo Profano - Passiva",
+        "text": "cultistas dedicaram este lugar aos Deuses Caídos e sua influência profana se manifesta aqui. Reduza o Dado de Esperança dos personagens para 1d10 enquanto estiverem neste ambiente. A profanação pode ser removida com uma Contagem de Progresso (6).",
+        "question": "Como os personagens notam que há algo de errado neste lugar? Quais medos ressurgem enquanto sua Esperança é testada?"
+      },
+      {
+        "name": "Poder Blasfemo - Ação",
+        "text": "parte do poder do ritual é direcionada para que um membro do culto lute contra os invasores. Escolha um adversário para que seja Imbuído com magia terrível até o fim da cena ou até que seja derrotado. Um adversário Imbuído é posto em foco imediatamente e recebe um dos seguintes benefícios, ou os três se você gastar 1 Ponto de Medo:\n\n- Faz todos os testes de ataque com vantagem.\n- Causa 1d10 pontos de dano extra ao acertar ataques.\n- Recebe a seguinte habilidade:",
+        "question": ""
+      },
+      {
+        "name": "Inclemente (2) - Passiva",
+        "text": "este adversário pode ser posto em foco até 2 vezes por turno do mestre. Gaste Pontos de Medo normalmente para colocá-lo em foco.",
+        "question": "Como a aparência do inimigo muda? Quais medos são relembrados com seus golpes?"
+      },
+      {
+        "name": "Completar o Ritual - Reação",
+        "text": "se o líder do ritual for vítima de um ataque ou feitiço, um aliado muito próximo pode marcar 1 Ponto de Fadiga para tornar-se a vítima no seu lugar.",
+        "question": "Qual será a sensação de ver tamanha devoção em sua busca por medo e dominação?"
+      },
+      {
+        "name": "Invocação - Reação",
+        "text": "Contagem (6). Quando os personagens entram na cena ou quando o culto inicia seu ritual de invocação demoníaca, ative a contagem. Escolha um adversário para liderar o ritual. A contagem diminui sempre que um personagem fizer uma rolagem com Medo. Quando ela terminar, invoque um demônio menor muito próximo do líder do ritual. Se o líder for derrotado, a contagem é encerrada sem efeito e o ritual falha.",
+        "question": "O que os cultistas pretendem fazer com esse demônio caso sejam bem-sucedidos? O que eles tentarão invocar depois?"
+      }
+    ],
+    "source": "LB p.249",
+    "filename": "Ritual de Cultistas.md"
+  },
+  {
+    "name_pt": "Templo Exaltado",
+    "tier": "2",
+    "type_pt": "Social",
+    "description_pt": "Um templo movimentado e bem-cuidado, que oferece curas e solenidades. É supervisionado por um sacerdote ou serafim.",
+    "impulses_pt": "ajudar e socorrer os fiéis, conectar o Plano Mortal às Graças Superiores, demonstrar o poder do divino",
+    "difficulty_pt": "13",
+    "potential_adversaries_pt": "guardas (guarda arqueiro, guarda armado, guarda chefe)",
+    "feature": [
+      {
+        "name": "Local de Cura - Passiva",
+        "text": "um personagem que descanse no templo recupera automaticamente todos os Pontos de Vida.",
+        "question": "Qual o cheiro do incenso daqui? Acólitos cantam que tipo de música?"
+      },
+      {
+        "name": "Orientação Divina - Passiva",
+        "text": "um personagem que reze para uma divindade enquanto estiver no templo pode fazer um teste de Instinto para receber respostas. Se o deus de suas súplicas não for bem-vindo no templo, o teste sofre desvantagem.\n\n- Sucesso crítico: o personagem recebe informações claras.\n\nAlém disso, recebe 1d4 Pontos de Esperança, que podem ser distribuídos entre o grupo se compartilhar a visão recebida.\n\n- Sucesso com Esperança: o personagem recebe informações claras e diretas.\n- Sucesso com Medo: o personagem recebe vislumbres rápidos de sabedoria ou emoções que direcionam a uma resposta.\n- Qualquer falha: o personagem recebe apenas visões vagas.\n\nEle pode marcar 1 Ponto de Fadiga para receber uma imagem clara sem contexto.",
+        "question": "Como é o sentimento de ser tocado pelas visões? Quais sentimentos se mantêm depois que as imagens se vão?"
+      },
+      {
+        "name": "Esperança Inquebrantável - Reação",
+        "text": "uma vez por cena, cada personagem pode marcar 1 Ponto de Fadiga para transformar uma rolagem com Medo numa rolagem com Esperança.",
+        "question": "Quais emoções ou memórias vêm à tona quando o medo surge?"
+      },
+      {
+        "name": "Reprovação Divina - Reação",
+        "text": "se os personagens forem intrusos no templo, tenham blasfemado ou ofendido o clero, você pode gastar 1 Ponto de Medo para invocar um serafim supremo e 1d4 guardas armados Próximos do sacerdote superior para que sua vontade seja cumprida.",
+        "question": "Quais símbolos ou ícones indicam que são agentes de uma divindade? Quem é o líder do grupo e o que os chamou para essa vocação?"
+      }
+    ],
+    "source": "LB p.249",
+    "filename": "Templo Exaltado.md"
+  },
+  {
+    "name_pt": "Batalha Campal",
+    "tier": "3",
+    "type_pt": "Evento",
+    "description_pt": "Um combate massivo entre dois grupos de combatentes armados.",
+    "impulses_pt": "derramar sangue por ganância e glória, tomar pessoas, terras e riquezas",
+    "difficulty_pt": "17",
+    "potential_adversaries_pt": "mercenários (saqueador, mercenário, guerreiro arcano, mestre de armas), forças nobres (esquadrão de arqueiros, conscrito, soldado de elite, cavaleiro do reino)",
+    "feature": [
+      {
+        "name": "Perdido no Mar de Aço - Passiva",
+        "text": "atravessar o campo de batalha durante um combate ativo é extremamente perigoso. Um personagem deve passar em um teste de Agilidade para se mover, e pode ir apenas até alcance Próximo se passar. Se um adversário estiver corpo a corpo, o personagem deve marcar 1 Ponto de Fadiga para fazer o teste de Agilidade para se mover.",
+        "question": "Será que os combatentes acham que vocês são inimigos ou intrusos? Você consegue diferenciar amigos de inimigos em meio ao combate?"
+      },
+      {
+        "name": "Magia de Guerra - Ação",
+        "text": "gaste 1 Ponto de Medo para fazer o mago de um dos lados usar uma magia de destruição em larga escala. Escolha um ponto Muito distante do mago no campo de batalha. Todos os alvos Próximos deste ponto devem fazer um teste de reação de Agilidade. Quem falhar sofre 3d12+8 pontos de dano mágico e deve marcar 1 Ponto de Fadiga.",
+        "question": "De que forma o ataque é feito? Bola de fogo, chuva ácida, tempestade de lâminas? Quais objetivos táticos o ataque pretende alcançar e o que virá depois?"
+      },
+      {
+        "name": "Reforços! - Ação",
+        "text": "invoque os reforços: um cavaleiro do reino, uma quantidade de lacaios de 3º patamar equivalente ao número de personagens e dois adversários à sua escolha surgem Distantes de um personagem à sua escolha. O cavaleiro do reino é imediatamente posto em foco.",
+        "question": "Quem eles irão atacar primeiro? Que tipo de formação irão assumir?"
+      },
+      {
+        "name": "Saquear e Pilhar - Ação",
+        "text": "as forças atacantes intensificam o ataque ao começar incêndios, roubar objetos valiosos, sequestrar pessoas importantes e matar a população.",
+        "question": "O que é valioso por aqui? Quem é mais vulnerável?"
+      }
+    ],
+    "source": "LB p.250",
+    "filename": "Batalha Campal.md"
+  },
+  {
+    "name_pt": "Cerco ao Castelo",
+    "tier": "3",
+    "type_pt": "Evento",
+    "description_pt": "Um cerco ativo com atacantes tentando entrar num castelo fortificado.",
+    "impulses_pt": "criar tensão, eliminar a vontade de lutar, quebrar a muralha",
+    "difficulty_pt": "17",
+    "potential_adversaries_pt": "mercenários (saqueador, mercenário, guerreiro arcano, mestre de armas), forças nobres (esquadrão de arqueiros, conscrito, soldado de elite, cavaleiro do reino)",
+    "feature": [
+      {
+        "name": "Entrada Secreta - Passiva",
+        "text": "um personagem pode encontrar ou se recordar de uma passagem secreta para o castelo com sucesso em um teste de Instinto ou Conhecimento.",
+        "question": "Como eles conseguem entrar sem revelar o caminho às forças de ataque? Há algum dos defensores protegendo essa entrada?"
+      },
+      {
+        "name": "Armas de Cerco (mudança de ambiente) - Ação",
+        "text": "Contagem de Consequência (6). As forças de ataque usam uma arma de cerco para eliminar as fortificações do castelo. Ative a contagem quando iniciar o cerco (para um cerco prolongado, use uma contagem de longo prazo). Quando a contagem terminar, as fortificações são quebradas e os atacantes avançam para dentro do castelo. Receba 2 Pontos de Medo, mude o ambiente para a batalha campal e o ponha em foco.",
+        "question": "Quais armas de cerco foram usadas? São mágicas, mundanas ou uma mistura de ambas? Quais defesas devem ser superadas pelos personagens para que consigam invadir o castelo?"
+      },
+      {
+        "name": "Reforços! - Ação",
+        "text": "invoque os reforços: um cavaleiro do reino, uma quantidade de lacaios de 3º patamar equivalente ao número de personagens e dois adversários à sua escolha surgem Distantes de um personagem à sua escolha. O cavaleiro do reino é imediatamente posto em foco.",
+        "question": "Quem eles irão atacar primeiro? Que tipo de formação irão assumir?"
+      },
+      {
+        "name": "Dano Indireto - Reação",
+        "text": "quando um adversário for derrotado, você pode gastar 1 Ponto de Medo para fazer o ataque de uma arma de cerco atingir um ponto do campo de batalha. Alvos muito próximos do ponto devem fazer um teste de reação de Agilidade.\n\n- Quem falhar sofre 3d8+3 pontos de dano físico ou mágico e deve marcar 1 Ponto de Fadiga.\n- Quem passar deve marcar 1 Ponto de Fadiga.",
+        "question": "Quais escombros são espalhados pelo ataque? O que foi quebrado que não pode ser facilmente consertado?"
+      }
+    ],
+    "source": "LB p.250",
+    "filename": "Cerco ao Castelo.md"
+  },
+  {
+    "name_pt": "Coração Ardente da Floresta",
+    "tier": "3",
+    "type_pt": "Exploração",
+    "description_pt": "Cinzas azuladas preenchem o ar ao redor de uma imensa árvore coberta de musgo, queimando eternamente num tom doentio de azul.",
+    "impulses_pt": "corromper as matas, criar um ritmo estranho a ser seguido por todos",
+    "difficulty_pt": "16",
+    "potential_adversaries_pt": "feras (urso, cobra-de-vidro), Elementais (centelha elemental), defensores verdejantes (dríade, ente, cavaleiro cervo)",
+    "feature": [
+      {
+        "name": "Chama Índigo - Passiva",
+        "text": "personagens que se aproximem da árvore central podem fazer um teste de Conhecimento para tentar identificar a magia que consome este ambiente.\n\n- Em caso de sucesso: descobrem três dos detalhes abaixo. Em um sucesso com Medo, descobrem dois.\n- Em caso de falha: devem marcar 1 Ponto de Fadiga para descobrir um dos detalhes e receber vantagem no próximo teste para investigar o ambiente.\n- Detalhes: isso é o resultado de magia dos Deuses Caídos.\n\nA corrupção se espalha através do musgo cinzento. O local pode ser purificado apenas através de um ritual de magia da natureza com uma Contagem de Progresso (8).",
+        "question": "Qual culto dos Deuses Caídos corrompeu essas matas? O que já foi feito com a madeira e seiva amaldiçoadas dessa árvore?"
+      },
+      {
+        "name": "Local de Magia Caótica - Passiva",
+        "text": "quando um personagem fizer um teste de conjuração, ele deve rolar dois Dados de Medo e ficar com o resultado mais alto.",
+        "question": "Como é a sensação de fazer magia neste local tocado pelo caos? O que você acha que aconteceria se você perdesse o controle do feitiço?"
+      },
+      {
+        "name": "Construtos de Carvão - Ação",
+        "text": "animais distorcidos, envoltos em chamas azuladas, surgem em um ponto à sua escolha. Todos os alvos Próximos deste ponto devem fazer um teste de reação de Agilidade. Quem falhar sofre 3d12+3 pontos de dano físico. Quem passar sofre metade do dano.",
+        "question": "Estes são animais reais consumidos pelas chamas ou meros construtos de magia corrompida?"
+      },
+      {
+        "name": "Vinhas Constritoras - Ação",
+        "text": "vinhas repletas de espinhos surgem do meio da vegetação rasteira para agarrar os personagens. Um alvo deve passar em um teste de reação de Agilidade ou fica Imobilizado e Vulnerável até que se liberte com sucesso em um teste de Acuidade ou Força, eliminando as duas condições (ou causando 10 pontos de dano às vinhas). Quando faz um teste para escapar, o alvo sofre 1d8+4 pontos de dano físico e perde 1 Ponto de Esperança.",
+        "question": "Que memórias dolorosas acompanham as vinhas quando elas machucam a carne dos aventureiros?"
+      },
+      {
+        "name": "Cinzas Sufocantes - Reação",
+        "text": "Contagem (ciclo ). Quando o grupo adentrar o coração ardente da floresta, ative a contagem. Quando ela terminar, todos os personagens devem fazer um teste de reação de Força ou Instinto. Quem falhar sofre 4d6+5 pontos de dano físico direto. Quem passar sofre metade do dano. Máscaras ou roupas de proteção concedem vantagem no teste de reação.",
+        "question": "Quais alucinações são induzidas pelas cinzas? Que gosto incongruente elas possuem?"
+      }
+    ],
+    "source": "LB p.251",
+    "filename": "Coração Ardente da Floresta.md"
+  },
+  {
+    "name_pt": "Corte Imperial",
+    "tier": "4",
+    "type_pt": "Social",
+    "description_pt": "O majestoso domínio de um império poderoso, ricamente decorado com tesouros roubados.",
+    "impulses_pt": "justificar e perpetuar o poder do império, seduzir rivais com promessas de poder e conforto",
+    "difficulty_pt": "20",
+    "potential_adversaries_pt": "cavaleiro do reino, cortesão, espião, guarda armado, monarca",
+    "feature": [
+      {
+        "name": "Todas as Estradas Levam ao Império - Passiva",
+        "text": "personagens que estiverem na corte imperial sofrem desvantagem em testes de Presença para ações que não se encaixem no modo de vida do império ou que não sejam em apoio à dominância imperial.",
+        "question": "Como a linguagem é usada para dificultar a discussão de formas alternativas de vida? Quais benefícios óbvios à lealdade fomentam atrito a essas discussões?"
+      },
+      {
+        "name": "Vassalos Rivais - Passiva",
+        "text": "os personagens podem encontrar súditos do império, vassalos e suplicantes na corte. Todos desejam privilégios, proximidade ao poder, trocar favores por lealdade e posições acima dos outros. Alguns podem estar desesperados a prejudicar seus rivais, enquanto outros podem estar abertos a discutir ideias que beiram a traição.",
+        "question": "Como eles se beneficiam de sua vassalagem, e qual o custo dela? Quais fraquezas fazem com que considerem se opor ao inevitável?"
+      },
+      {
+        "name": "Decreto Imperial - Ação",
+        "text": "gaste 1 Ponto de Medo para reduzir uma Contagem de longo prazo relacionada à agenda imperial em 1d4. Se isso encerrar a contagem, uma proclamação relevante à agenda é feita na corte e o plano é executado.",
+        "question": "Que tipo de demonstração de poder ou transferência de riquezas é necessária para adiantar o plano? Quantas vidas foram interrompidas ou alteradas para fazer isso acontecer?"
+      },
+      {
+        "name": "Magnitude Imperial - Ação",
+        "text": "gaste 1 Ponto de Medo para dar a um personagem uma oportunidade de ouro, ou ofereça a resolução de um de seus objetivos principais em troca de obediência e suporte ao império. O alvo deve fazer um teste de reação de Presença. Se falhar, deve marcar todos os seus PF ou aceitar a oferta. Se já tiver marcado todos os PF, ele deve aceitar a oferta ou se exilar do império. Se passar, o personagem deve marcar 1d4 Pontos de Fadiga para resistir à tentação.",
+        "question": "O que o grupo desejaria tanto para cogitar se aliar a tiranos? Como os agentes do império descobriram esses desejos dos personagens?"
+      },
+      {
+        "name": "Olhos em Todos os Cantos - Reação",
+        "text": "se rolar com Medo, você pode gastar 1 Ponto de Medo para fazer com que alguém leal ao império escute conversas de traição na corte. Um personagem deve passar em um teste de reação de Instinto para perceber que o grupo foi ouvido e tentar interceptar a testemunha antes dela o expor.",
+        "question": "Como o império mantém a lealdade dessa testemunha? Por que seu primeiro impulso é o de proteger a nação, mesmo contra sua vontade?"
+      }
+    ],
+    "source": "LB p.252",
+    "filename": "Corte Imperial.md"
+  },
+  {
+    "name_pt": "Ossuário do Necromante",
+    "tier": "4",
+    "type_pt": "Exploração",
+    "description_pt": "Uma cripta empoeirada com uma biblioteca, corredores confusos e muitos sarcófagos, além do sangue de invasores por toda parte.",
+    "impulses_pt": "confundir intrusos, liberar uma onda de mortos-vivos, manifestar a não-vida, mergulhar em segredos imaculados",
+    "difficulty_pt": "19",
+    "potential_adversaries_pt": "tropas do arquinecromante (zumbi aperfeiçoado, legião de zumbis)",
+    "feature": [
+      {
+        "name": "Não Há Lugar Para os Vivos - Passiva",
+        "text": "uma habilidade ou ação que recupere PV requer o gasto de 1 Ponto de Esperança para funcionar. Se já for algo exigido pela habilidade, o personagem deve gastar 1 Ponto de Esperança adicional.",
+        "question": "Qual a sensação de tentar se curar no que parece ser a antítese da vida?"
+      },
+      {
+        "name": "Séculos de Conhecimento - Passiva",
+        "text": "um personagem pode investigar a biblioteca e o laboratório e fazer um teste de Conhecimento para descobrir informações sobre magia arcana, história local e os planos do necromante.",
+        "question": "Quais os títulos dos tomos? Quais os projetos do necromante e o que eles dizem sobre seus planos?"
+      },
+      {
+        "name": "Aura de Morte - Ação",
+        "text": "uma vez por cena, role 1d4. Todos os mortos-vivos Distantes do necromante podem recuperar uma quantidade de PV e PF iguais ao resultado do dado. Cada criatura decide como esse número é divido entre seus pontos.",
+        "question": "Como esse vigor renovado se manifesta? Eles parecem mais vivos ou, paradoxalmente, mais decaídos, porém vigorosos?"
+      },
+      {
+        "name": "Explosão de Ossos - Ação",
+        "text": "todos os alvos Próximos de um ponto escolhido no ambiente devem passar em um teste de reação de Agilidade ou sofrem 4d8+8 pontos de dano físico causado por estilhaços de esqueletos lançados por explosões do ossuário.",
+        "question": "Como é a arquitetura destruída? Que ossos se prendem à armadura?"
+      },
+      {
+        "name": "Não Param de Aparecer! - Ação",
+        "text": "gaste 1 Ponto de Medo para invocar ou 1d6 zumbis decompostos, ou dois zumbis aperfeiçoados, ou uma legião de zumbis, que surgem Próximos de um personagem à sua escolha.",
+        "question": "Quem eram essas pessoas antes de virarem peões do necromante? Quais vestígios de suas vidas passadas podem ser vistos pelos heróis?"
+      }
+    ],
+    "source": "LB p.252",
+    "filename": "Ossuário do Necromante.md"
+  },
+  {
+    "name_pt": "Reino do Caos",
+    "tier": "4",
+    "type_pt": "Travessia",
+    "description_pt": "Espaço sobrenatural, onde leis da realidade são instáveis e perigosas.",
+    "impulses_pt": "aniquilar certezas, consumir poder, desafiar a lógica",
+    "difficulty_pt": "20",
+    "potential_adversaries_pt": "monstruosidades dos Reinos Exteriores (abominação, corruptor, servo)",
+    "feature": [
+      {
+        "name": "Arquitetura Impossível - Passiva",
+        "text": "acima é abaixo, abaixo é à direita, à direita é rumo às estrelas. A própria gravidade e suas direções estão em constante mudança, e quaisquer tentativas de se mover através deste reino é uma odisseia que exige uma Contagem de Progresso (8). Se falhar, o personagem deve marcar 1 Ponto de Fadiga além das outras consequências do teste.",
+        "question": "Qual a sensação de se mover em um espaço tão diferente do Plano Mortal? Quais pontos ou objetos você mantém como referência para seu equilíbrio? Quais paisagens bizarras você atravessa durante a jornada?"
+      },
+      {
+        "name": "Desfazer - Ação",
+        "text": "gaste 1 Ponto de Medo para forçar um personagem a fazer um teste de reação de Força. Se falhar, sofre 4d10 pontos de dano mágico direto. Se passar, deve marcar 1 PF.",
+        "question": "Quais outros mundos você vislumbra enquanto este lugar o desfaz? Quais traços de sua personalidade este lugar está tentando apagar?"
+      },
+      {
+        "name": "Este Lugar Tomará Tudo que Você É - Ação",
+        "text": "Contagem (ciclo 1d4). Ative a contagem regressiva. Quando ela terminar, todos os personagens devem passar em um teste de reação de Presença, ou seu atributo mais alto é reduzido em 1d4, a menos que marquem uma quantidade de PF igual ao valor do atributo. Quaisquer pontos de atributo perdidos são recuperados se o personagem rolar um sucesso crítico ou escapar do Reino do Caos.",
+        "question": "Como este lugar consegue roubar aquilo que torna você lendário? Como é a sensação de ter esse poder tirado de si?"
+      },
+      {
+        "name": "Predadores dos Reinos Exteriores - Ação",
+        "text": "gaste 1 Ponto de Medo para invocar uma abominação dos Reinos Exteriores, um corruptor dos Reinos Exteriores e 2d6 servos dos Reinos Exteriores, que surgem Próximos de um personagem à sua escolha, desafiando a lógica e causalidade. Ponha um desses adversários em foco imediatamente. Além disso, você pode gastar 1 Ponto de Medo adicional para que o ataque padrão do adversário escolhido seja um sucesso automático.",
+        "question": "Que restos deste mundo em frangalhos são deixados para trás por feras em busca de carne fresca? Quais reﬂexos distorcidos de personalidade são revelados entre situações de malícia inquestionável?"
+      },
+      {
+        "name": "Realidade Desconcertante - Reação",
+        "text": "se rolar com Medo, você pode perguntar ao personagem qual de seus medos é evocado pelo Reino do Caos, enquanto uma visão da realidade se desfaz e é reconstruída para ele. O personagem perde 1 Ponto de Esperança. Se for o último Ponto de Esperança do personagem, você recebe 1 Ponto de Medo.",
+        "question": "Que momento você observa? Caso seja uma memória, como ela é distorcida por este lugar? Quão difícil é preservar a memória real?"
+      }
+    ],
+    "source": "LB p.253",
+    "filename": "Reino do Caos.md"
+  },
+  {
+    "name_pt": "Usurpação Divina",
+    "tier": "4",
+    "type_pt": "Evento",
+    "description_pt": "Um ritual massivo projetado para derrubar os portões da Graça Superior e destronar um dos Novos Deuses.",
+    "impulses_pt": "coletar poder, inspirar temor, silenciar dissidentes",
+    "difficulty_pt": "20",
+    "potential_adversaries_pt": "arquinecromante, pelotão caído, predador mortal, oráculo da perdição, zumbi aperfeiçoado",
+    "feature": [
+      {
+        "name": "Bênção Divina - Passiva",
+        "text": "quando um personagem rolar um sucesso crítico, ele pode gastar 2 Pontos de Esperança para restaurar uma habilidade de uso limitado (como “uma vez por descanso” ou “uma vez por sessão”).",
+        "question": "Qual divindade o favorece enquanto você luta contra a usurpação? Como essa energia renovada reﬂete essa inﬂuência?"
+      },
+      {
+        "name": "Preparação Final - Passiva",
+        "text": "quando o ambiente for posto em foco pela primeira vez, escolha um adversário como o usurpador que está tentando tomar o lugar dos deuses. Ative uma Contagem de longo prazo (8) enquanto o usurpador prepara todas as partes do ritual. Quando a contagem terminar, ponha o ambiente em foco e use a habilidade Início do Fim. Enquanto este ambiente estiver em jogo, você pode acumular até 15 Pontos de Medo.",
+        "question": "O que falta ao usurpador? O coração de um serafim supremo? A pedra magnética de um portal antigo? A lealdade de dois arqui-inimigos? As lágrimas de uma alma inocente que teve o coração partido?"
+      },
+      {
+        "name": "Corja Profana - Ação",
+        "text": "gaste 2 Pontos de Medo para invocar 1d4+2 pelotões caídos, que surgem Próximos do usurpador para auxiliálo no cerco divino. Ponha os pelotões em foco imediatamente para usar a ação Ataque em Grupo.",
+        "question": "A qual Deus Caído esses pelotões servem? Qual é o deus cuja carne eles desejam devorar?"
+      },
+      {
+        "name": "Deicídio - Ação",
+        "text": "se a Contagem de Cerco Divino (veja Início do Fim) tiver terminado, você pode gastar 3 Pontos de Medo para descrever o usurpador assassinando uma divindade da Graça Superior, absorvendo seu poder e ficando mais forte. O usurpador recupera 2 Pontos de Vida. Escolha entre aumentar a Dificuldade, dano e modificador de ataque do usurpador ou dar-lhe uma nova habilidade do deus assassinado.",
+        "question": "Qual divindade encontrou seu fim? Quais foram suas últimas palavras? Como o novo poder do usurpador se manifesta?"
+      },
+      {
+        "name": "Conexão Com o Ritual - Reação",
+        "text": "se falhar com Medo contra o usurpador, o personagem deve marcar 1d4 Pontos de Fadiga graças à retaliação mágica.",
+        "question": "Quais visões de falhas antigas o atormentam quando seus esforços são em vão? Essas memórias são distorcidas pelo usurpador?"
+      },
+      {
+        "name": "Início do Fim - Reação",
+        "text": "quando a contagem de longo prazo da Preparação Final termina, o usurpador começa a atacar os portões da Graça Superior. Ative a Contagem de Cerco Divino (10). Ponha o usurpador em foco e descreva seu ataque, subtraindo 1 da contagem. Se o usurpador sofrer dano maior ou superior, acrescente 1 à contagem. Quando a contagem terminar, o usurpador estilhaça a barreira entre o Plano Mortal e as Graças Superiores para assassinar os deuses e tomar seu lugar. Receba 1 Ponto de Medo para cada Ponto de Vida que o usurpador não tiver marcado. Você pode usar Deicida imediatamente, sem gastar Medo, como um movimento adicional do mestre.",
+        "question": "Como o Plano Mortal se contorce quando a ordem natural é violada? Quais mortais são testemunhas distantes desta blasfêmia?"
+      }
+    ],
+    "source": "LB p.253",
+    "filename": "Usurpação Divina.md"
+  },
+  {
+    "name_pt": "Cemitério Maldito",
+    "tier": "1",
+    "type_pt": "Exploração",
+    "description_pt": "Um vasto cemitério repleto de lápides em ruínas, árvores retorcidas possuídas pelos mortos e criptas cobertas por musgo e trepadeiras.",
+    "impulses_pt": "atrair com promessas de tesouros sepultados, enterrar a sete palmos, liberar mortos inquietos, sufocar com névoa",
+    "difficulty_pt": "11",
+    "potential_adversaries_pt": "espíritos corrompidos (defensor enraizado, espectro), mortos-vivos (esqueleto guerreiro, horda de zumbis, zumbi emendado)",
+    "feature": [
+      {
+        "name": "Solo Sagrado - Passiva",
+        "text": "no centro do cemitério, há uma capela aparentemente intacta. Com sucesso num teste de Instinto, um personagem consegue descobrir que essa estrutura é santificada contra os habitantes do cemitério. Enquanto estiverem dentro da capela, os personagens recebem vantagem em testes para combater ou repelir espíritos e mortos-vivos.",
+        "question": "Quem santificou este lugar e o que aconteceu com essa pessoa? Quais relíquias sagradas podem ser encontradas aqui?"
+      },
+      {
+        "name": "Tem Espaço para Mais Um - Passiva",
+        "text": "um personagem que marque seu último PV no cemitério torna-se um Vulto em vez de fazer um movimento de morte. Enquanto for um Vulto, ele consegue se comunicar com os vivos, mas não interagir com o mundo físico e deve ficar próximo de seu cadáver ou atravessa o véu da morte. A condição é removida quando o personagem recupera PV.",
+        "question": "Quais novas informações ou experiências o personagem adquire ao se tornar um vulto? Como o grupo conseguirá reunir seu espírito com seu corpo? O que acontece se o ritual der errado?"
+      },
+      {
+        "name": "Miasma Nebuloso - Ação",
+        "text": "gaste 1 Ponto de Medo para preencher uma área distante com uma névoa ectoplásmica rasteira, exalada de dentro da terra úmida. Um personagem que role com Medo enquanto estiver nesse miasma deve marcar 1 PF.",
+        "question": "Quais horrores os personagens enxergam na névoa? Como é o cheiro desconcertante do miasma?"
+      },
+      {
+        "name": "Os Mortos se Levantam - Ação",
+        "text": "gaste 1 Ponto de Medo para mãos de mortos-vivos irromperem do solo sob um personagem. O alvo deve passar num teste de reação de Agilidade ou de Presença para não marcar 1 PF e fica temporariamente Imobilizado pelas mãos.",
+        "question": "Quem eram essas pessoas em vida? Por que foram enterradas aqui? Por que não permanecem mortas?"
+      },
+      {
+        "name": "Os Mortos não Morrem Fácil - Reação",
+        "text": "quando um adversário estiver prestes a marcar seu último Ponto de Vida, role 1d6. Se rolar 5 ou 6, o adversário não marca o PV.",
+        "question": "Quem ordenou que esta terra rejeitasse a morte? Como os mortos retornam diferentes aqui?"
+      }
+    ],
+    "source": "EM p.99",
+    "filename": "Cemitério Maldito.md"
+  },
+  {
+    "name_pt": "Festival Local",
+    "tier": "1",
+    "type_pt": "Social",
+    "description_pt": "Plebeus e nobres se reúnem na área ao redor do assentamento durante uma semana de comemorações.",
+    "impulses_pt": "demonstrar a cultura e a história locais, forjar novas relações, reforçar a comunidade",
+    "difficulty_pt": "11",
+    "potential_adversaries_pt": "influências locais (plebeu, comerciante, nobre menor), malfeitores diversos (bandido do Punhal Escarpado, ladrão do Punhal Escarpado), seguranças do festival (guarda armado, guarda chefe)",
+    "feature": [
+      {
+        "name": "Lembre-se, Lembre-se - Passiva",
+        "text": "esta época do ano é o aniversário de um acontecimento importante ou um evento astronômico, como a fundação da cidade ou o solstício de verão. Com sucesso num teste de Conhecimento, um personagem pode responder a uma das perguntas abaixo (ou ambas, com sucesso crítico). Se falhar, ele responde a uma pergunta, mas você decide qual informação na resposta está incorreta, então recebe 1 Ponto de Medo.\n\n- O festival comemora alguma safra ou produto que é fundamental para a economia local. O que é?\n- Por que o festival não aconteceu no ano passado?\n- Este festival é semelhante a outro, realizado em uma região",
+        "question": "vizinha. O que diferencia as duas comemorações? O que os locais estão comemorando? O que torna o festival famoso? Como os personagens ficaram sabendo dele?"
+      },
+      {
+        "name": "Maquinações Políticas - Passiva",
+        "text": "enquanto todo mundo se reúne em um mesmo lugar, o povo local aproveita a oportunidade para apaziguar rivalidades, realizar novos negócios e transitar pela política da região. Um personagem pode meter o bedelho nesses acontecimentos com um teste de Presença. Se passar, ele estabelece uma conexão com alguma figura local influente, que pode lhe conseguir um emprego, compartilhar informações úteis ou apresentar a contatos valiosos. Se falhar, deve marcar 1 PF.",
+        "question": "Qual é a crise do momento que está na boca do povo? Por que esta comunidade não consegue resolver seus problemas por conta própria? Que recompensa pode ser oferecida ao grupo em troca de ajuda?"
+      },
+      {
+        "name": "Lenda Local - Ação",
+        "text": "o festival culmina com a chegada de uma figura do folclore local, que desempenha tarefas especiais para a comunidade, como distribuir guloseimas para as crianças, importunar a nobreza ou abençoar as colheitas do ano seguinte. Se os personagens demonstrarem a devida deferência e respeito, eles recebem uma bênção apropriada, como alguma bugiganga mágica ou uma profecia enigmática, além de 1d4 Pontos de Esperança distribuídos entre o grupo. Se eles insultarem a figura, sofrem 1d6+2 pontos de dano mágico das maldições recebidas e você recebe 1 Ponto de Medo. Essa figura trata-se de uma entidade singular ou de um papel passado de pessoa para pessoa? Que forma distinta ela possui? Qual é a fonte de seu poder para conceder bênçãos e maldições?\n\n“Que os Jogos Comecem!” (ação): um evento marcante do festival é uma competição esportiva ou série de jogos. Se um ou mais jogadores desejarem participar, apresente os competidores rivais que disputarão a vitória. Para vencer nas provas e marcar pontos, os personagens devem completar uma Contagem de Progresso (5) antes que seus rivais completem uma Contagem de Consequência (5).",
+        "question": "Quais competências ou habilidades são testadas nesta competição? O que o vencedor ganha? Por que o fracasso não é uma opção para os personagens e seus rivais?"
+      }
+    ],
+    "source": "EM p.99",
+    "filename": "Festival Local.md"
+  },
+  {
+    "name_pt": "Grande Celebração",
+    "tier": "1",
+    "type_pt": "Social",
+    "description_pt": "Uma celebração envolvendo toda a comunidade. Com bebida, comida e diversão em excesso.",
+    "impulses_pt": "celebrar uma ocasião importante, incentivar uma extroversão festiva, reunir todo mundo",
+    "difficulty_pt": "11",
+    "potential_adversaries_pt": "assassino aprendiz, guarda, comerciante, nobre menor, mercenário, espião",
+    "feature": [
+      {
+        "name": "Fofocas e Amizades - Passiva",
+        "text": "todos estão aqui para se divertir. Os personagens têm vantagem em testes de Presença feitos para socializar com outros convidados.",
+        "question": "O que está sendo comemorado? Onde é a festa? Quem pagou por ela?"
+      },
+      {
+        "name": "Diversão Noturna - Ação",
+        "text": "o anfitrião do evento anuncia o início do entretenimento da noite. Cada personagem pode fazer um teste para realizar uma performance, participar de uma competição ou tomar parte em algum divertimento casual. Personagens que passarem se tornam Convidados de Honra. Até o final da celebração, um Convidado de Honra pode pedir um presente ao anfitrião, o que faz a condição ser removida em seguida. O que o anfitrião deseja ver ou ouvir mais do que qualquer outra coisa? O que ele pode oferecer aos personagens em troca?\n\n\"Sempre Tem Essa Pessoa…\" (ação): gaste 1 Ponto de Medo para Prender um personagem numa conversa com a pessoa mais desagradável da festa até que ele passe num teste para se livrar deste buraco negro social. Enquanto estiver Preso dessa forma, um personagem não pode fazer testes, exceto para eliminar a condição. Um personagem Preso que falhe em um teste deve marcar 1 PF.",
+        "question": "O que torna essa pessoa tão desagradável? Que assunto é importante para o personagem, mas ela insiste em diminuir ou ignorar? Sobre qual assunto enfadonho ou desagradável ela não para de tagarelar?"
+      },
+      {
+        "name": "Última Chamada - Reação",
+        "text": "após uma noite longa, os convidados começam a ir embora. No fim da celebração, os personagens que participaram de festividades recuperam todos os seus PF e recebem 1 Ponto de Esperança. Além disso, cada Convidado de Honra recupera todos os seus PV e recebe 1 Ponto de Esperança adicional, o que faz a condição ser removida em seguida. Personagens que se entregaram a excessos precisam passar num teste de reação de Força ou ficam De Ressaca até o próximo descanso. Enquanto estiver De Ressaca, o personagem sofre –1 em todos os testes.",
+        "question": "Quais histórias malucas os personagens contam uns aos outros após a festa? Quem os personagens inesperadamente veem dando uns amassos?"
+      }
+    ],
+    "source": "EM p.100",
+    "filename": "Grande Celebração.md"
+  },
+  {
+    "name_pt": "Grupo de Saque",
+    "tier": "1",
+    "type_pt": "Evento",
+    "description_pt": "Um navio pirata despeja sua tripulação numa cidade portuária ou vila costeira para pilhar e saquear.",
+    "impulses_pt": "atear fogo, subjugar com rapidez e vantagem numérica, tomar tudo o que não estiver amarrado",
+    "difficulty_pt": "11",
+    "potential_adversaries_pt": "tripulação do navio (pirata capitão, piratas saqueadores, pirata bruto)",
+    "feature": [
+      {
+        "name": "Negociação - Passiva",
+        "text": "sucesso em um teste de Conhecimento permite que um personagem conheça as leis dos piratas bem o suficiente para exigir negociar com o pirata capitão. Uma vez que a negociação iniciar, o capitão faz uma pausa no combate para permitir que um personagem discuta os termos de uma trégua ou rendição por meio de um teste de Presença.",
+        "question": "Por que esses piratas respeitam e seguem esse capitão? O que seria mais importante para eles do que a pilhagem?"
+      },
+      {
+        "name": "Reunir o Povo - Passiva",
+        "text": "Contagem de Progresso (5). Quando os piratas entrarem em cena pela primeira vez, ative a contagem, que avança sempre que um personagem passa em um teste para conter o caos e a destruição do ataque pirata. No fim da contagem, os habitantes locais ficam inspirados pelas ações do grupo e se juntam à luta contra os piratas. Cada personagem recebe 1 Dado de Moral (d6) que pode ser gasto para somar seu resultado a um teste, teste de reação ou rolagem de dano. Como os piratas ameaçam a segurança da cidade, além de atacar seus habitantes? Quais defesas podem ser usadas pelos personagens?\n\n\"Disparar Canhões!\" (ação): gaste até 3 Pontos de Medo para fazer o navio pirata disparar seus canhões em direção ao combate. Para cada Ponto de Medo gasto, escolha um local em qualquer lugar do campo de batalha. Personagens próximos de um ou mais desses locais devem fazer um teste de reação de Agilidade. Quem falhar sofre 1d8+3 pontos de dano físico. Quem passar deve marcar 1 PF ou sofre metade do dano.",
+        "question": "Quais danos indiretos são causados pelos canhões? De quem são as vidas colocadas em risco?"
+      },
+      {
+        "name": "Fazer Reféns - Reação",
+        "text": "quando um número de piratas igual ao número de personagens presentes na cena for derrotado, role 1d6. Se rolar 5 ou 6, os piratas mudam de estratégia, capturando habitantes locais e recuando para o navio com o objetivo de cobrar resgate pelos prisioneiros. Ative uma Contagem de Consequência (4) que avança sempre que um personagem fizer um teste. No fim da contagem, os piratas vão embora com as vítimas.",
+        "question": "Quem são os prisioneiros mais visados pelos piratas e por quê? O que eles querem em troca do retorno dos prisioneiros?"
+      }
+    ],
+    "source": "EM p.100",
+    "filename": "Grupo de Saque.md"
+  },
+  {
+    "name_pt": "Manter a Formação",
+    "tier": "1",
+    "type_pt": "Evento",
+    "description_pt": "O grupo precisa repelir múltiplas ondas de inimigos por tempo suficiente para um aliado completar algum objetivo importante.",
+    "impulses_pt": "atacar o incumbido, enviar ondas de inimigos em direção ao grupo, não lhes dar respiro",
+    "difficulty_pt": "11",
+    "potential_adversaries_pt": "guardas, Punhais Escarpados, piratas, esqueletos, zumbis",
+    "feature": [
+      {
+        "name": "Guarda-costas - Passiva",
+        "text": "o grupo deve proteger um NPC específico (o “Incumbido”) por tempo suficiente para ele concluir um objetivo, como terminar um ritual mágico ou consertar um aparato mecânico. No início da cena, ative uma Contagem de Objetivo com valor igual ao número de personagens na cena. Ela avança sempre que os aventureiros derrotarem uma onda de adversários. No fim da contagem, o Incumbido conclui seu objetivo.",
+        "question": "Quem é o Incumbido e o que ele está tentando realizar? Quem deseja impedi-lo? O que acontece se ele não conseguir concluir seu objetivo?"
+      },
+      {
+        "name": "Multidões sem Fim - Passiva",
+        "text": "todos os adversários recebem a seguinte habilidade “Inclemente (2): este adversário pode ser posto em foco até 2 vezes por turno do mestre. Gaste Pontos de Medo normalmente para colocá-lo em foco”. De onde vem esse novo poder dos inimigos? É possível anulá-lo?\n\n“Não Devo Falhar!” (passiva): quando a primeira onda de adversários aparecer, ponha uma Contagem de Determinação ao lado do Incumbido, com valor igual ao número de personagens na cena. Ataques feitos contra o Incumbido acertam automaticamente e avançam a Contagem de Determinação. No fim da contagem, o Incumbido foge, morre ou fica incapacitado.",
+        "question": "Por que esse objetivo é tão importante para o Incumbido? Que poder conseguiria abalar tamanha determinação?"
+      },
+      {
+        "name": "Ondas e mais Ondas - Reação",
+        "text": "quando não houver adversários na cena, invoque uma onda de adversários em alcance distante do Incumbido. Cada onda é formada por dois lacaios de 1º patamar para cada personagem presente na cena.",
+        "question": "De onde esses adversários estão vindo? Quem os lidera das sombras?"
+      }
+    ],
+    "source": "EM p.101",
+    "filename": "Manter a Formação.md"
+  },
+  {
+    "name_pt": "Mina Abandonada",
+    "tier": "1",
+    "type_pt": "Travessia",
+    "description_pt": "Um labirinto tortuoso de túneis abandonados, esculpidos na própria pedra por um grupo de mineradores condenados.",
+    "impulses_pt": "dividir o grupo, envenenar o grupo com gases letais, fazê-los dar a volta, ruir e desmoronar",
+    "difficulty_pt": "11",
+    "potential_adversaries_pt": "tecelãs-sombrias (tecelã-sombria rastejante, tecelã-sombria fiandeira, tecelãs-sombrias filhotes), fantasmas mineradores (poltergeist, fogos-fátuos)",
+    "feature": [
+      {
+        "name": "Escuridão Total - Passiva",
+        "text": "não há qualquer luz, natural ou de outro tipo, nos túneis de mineração. Pergunte aos personagens o que eles usam como fonte de iluminação ou como conseguem encontrar o caminho no escuro. Personagens sem uma fonte de luz confiável sofrem desvantagem em testes e testes de reação.",
+        "question": "Que combustível é usado pela fonte de luz do grupo e quanto tempo ainda vai durar? Que tipo de atenção indesejada é atraída pela luz?"
+      },
+      {
+        "name": "Labiríntica - Passiva",
+        "text": "o grupo precisa completar uma Contagem de Progresso (4) para encontrar o caminho através das minas. Sempre que um personagem rolar com Esperança enquanto procura o caminho, ele encontra uma das curiosidades abaixo.\n\n- Um veio inexplorado de metais ou pedras preciosas;\n- Ferramentas de mineração variadas, incluindo uma vagoneta quebrada (mas que pode ser reparada) feita de adamantina;\n- Ecos psíquicos do trágico fim dos mineradores;\n- Cadáveres ressequidos de mineradores perdidos nos túneis;\n- Farrapos de seda de tecelãs-sombrias.",
+        "question": "O que os mineradores extraíam daqui? Há algum membro do grupo que sabe se orientar no subterrâneo? O que os personagens mais temem que possa acontecer com eles aqui embaixo?"
+      },
+      {
+        "name": "Na Teia da Aranha - Ação",
+        "text": "gaste 1 Ponto de Medo para invocar uma tecelã-sombria rainha em seu covil coberto de teias. Ela desce do teto até ficar próxima de um dos personagens e é posta em foco imediatamente.",
+        "question": "Como a tecelã-sombria usa seu covil ao seu favor? Quais resquícios de suas refeições anteriores podem ser encontrados pelo grupo?"
+      },
+      {
+        "name": "Colapso Iminente - Reação",
+        "text": "Contagem (2). Na primeira vez que os personagens rolarem com Medo, descreva como o chão treme sutilmente enquanto as rochas se movem, então ative a contagem, que avança sempre que um personagem rolar com Medo. No fim da contagem, todos os personagens precisam passar num teste de reação de Agilidade ou sofrem 1d8+3 pontos de dano físico e ficam temporariamente Imobilizados nos escombros.",
+        "question": "O grupo consegue reparar em outros sinais de instabilidade? Que novos perigos surgem com essa nova disposição dos túneis?"
+      }
+    ],
+    "source": "EM p.101",
+    "filename": "Mina Abandonada.md"
+  },
+  {
+    "name_pt": "Oficina Alquímica Abandonada",
+    "tier": "1",
+    "type_pt": "Exploração",
+    "description_pt": "Um laboratório alimentado por relâmpagos, construído por um cientista que buscava o segredo da imortalidade.",
+    "impulses_pt": "atrair relâmpagos do céu, destruir a barreira entre a vida e a morte, operar as máquinas além de seus limites",
+    "difficulty_pt": "11",
+    "potential_adversaries_pt": "sobras de laboratório (bando de ratos, construto, elemental menor do fogo, zumbi emendado)",
+    "feature": [
+      {
+        "name": "Gabinete de Curiosidades - Passiva",
+        "text": "as prateleiras, armários e mesas da oficina estão repletas de quinquilharias macabras, incluindo partes de corpos em jarros de formol e aparatos cirúrgicos ensanguentados. Uma vez por cena, um personagem pode fazer um teste de Instinto para procurar algo útil em meio ao caos.",
+        "question": "O que o alquimista estava estudando? Que cheiro toma conta do ambiente quando você vasculha os objetos?"
+      },
+      {
+        "name": "Maquinário Estranho - Passiva",
+        "text": "a oficina contém inúmeras partes de tecnologias bizarras e instrumentos científicos. Um personagem pode fazer um teste de Conhecimento para tentar descobrir como elas funcionam. Se passar, ele consegue fazer o maquinário funcionar. Se falhar, ele quebra algo e sofre 1d8+4 pontos de dano mágico direto por conta de choques elétricos e dos produtos químicos cáusticos.",
+        "question": "O que essas máquinas fazem? O que esses instrumentos medem?"
+      },
+      {
+        "name": "Está Vivo! - Ação",
+        "text": "Contagem de Consequência (6). Uma tempestade se forma no céu e ameaça atingir os inúmeros para-raios do topo da oficina. Ative a contagem e, sempre que um personagem fizer um teste, narre como o poder da tempestade aumenta conforme a contagem avança. No fim da contagem, um relâmpago atinge os para-raios e sobrecarrega o maquinário da oficina, que explode logo após ressuscitar um dos projetos abandonados pelo alquimista. Alvos próximos do maquinário precisam passar num teste de reação de Agilidade ou sofrem 1d10 pontos de dano mágico. Invoque um experimento fracassado em algum lugar dentro da oficina e receba 1 Ponto de Medo para cada personagem muito próximo dele.",
+        "question": "O que o alquimista tentava alcançar com este experimento? Onde ele conseguiu os materiais?"
+      }
+    ],
+    "source": "EM p.102",
+    "filename": "Oficina Alquímica Abandonada.md"
+  },
+  {
+    "name_pt": "Pântano Corrompido",
+    "tier": "1",
+    "type_pt": "Travessia",
+    "description_pt": "Uma extensão medonha de água lodosa, seres venenosos e putrefação.",
+    "impulses_pt": "contaminar, corromper, realçar a putrescência, revelar o distorcido e antinatural",
+    "difficulty_pt": "11",
+    "potential_adversaries_pt": "arbusto espinhento, lodo verde, qualquer mortovivo (esqueleto, zumbi, espectro guardião), rato gigante",
+    "feature": [
+      {
+        "name": "Avanço Penoso e Encharcado - Passiva",
+        "text": "um personagem que se mova como parte de uma ação só pode se deslocar até, no máximo, alcance muito próximo. Testes feitos para se deslocar além do alcance muito próximo sofrem desvantagem. Antes de rolar, o personagem pode marcar 1 PF para ignorar essa desvantagem.",
+        "question": "Que criaturas, vivas ou não, se escondem sob a superfície turva da água? Onde ou como o grupo encontra um alívio dessa água fedorenta?"
+      },
+      {
+        "name": "Mal do Pântano - Passiva",
+        "text": "após cada descanso longo, os personagens precisam passar num teste de reação de Força. Quem falhar recebe um Dado de Enfermidade (d4), que começa com o número 1 no topo. Se um personagem que já tinha um Dado de Enfermidade falhar nesse teste, o valor do dado aumenta em 1 (máximo de 4). Personagens com um Dado de Enfermidade sofrem uma penalidade em testes igual ao valor do dado. Quando um personagem com um Dado de Enfermidade estiver prestes recuperar 1 Ponto de Vida, ele pode, em vez disso, reduzir em 1 o valor do Dado de Enfermidade. Se o valor do dado for reduzido a 0, ele deve ser removido.",
+        "question": "Este pântano está repleto de vida, tomado pela podridão ou ambos? Que poder assolou este lugar e que sinais dessa origem ainda persistem?"
+      },
+      {
+        "name": "Florescer Pútrido - Ação",
+        "text": "gaste 1 Ponto de Medo para cobrir uma área distante com pólen tóxico. Cada alvo na área deve passar num teste de reação de Força ou de Instinto para não sofrer 1d6+3 pontos de dano mágico e ficar Vulnerável até o fim da cena.",
+        "question": "Como saber se as plantas que emitem esse pólen são carnívoras? Que pesadelos ou visões oníricas são resultado do aroma do pólen?"
+      },
+      {
+        "name": "Luzes Dançantes - Ação",
+        "text": "no início de um descanso, você pode gastar 1 Ponto de Medo para fazer com que orbes flutuantes deslumbrem os aventureiros cansados, atraindo um personagem para as profundezas do pântano. Um personagem diferente do primeiro pode usar um movimento de repouso e fazer um teste para procurar pelo companheiro. Se passar, os dois personagens retornam ao acampamento e podem fazer movimentos de repouso normalmente. Se falhar, ou caso ninguém saia em sua busca, o personagem perdido retorna horas mais tarde, coberto de lama (ou coisa pior) e não pode fazer movimentos de repouso até o próximo descanso.",
+        "question": "O que o personagem perdido viu nas luzes a ponto de ser atraído para a escuridão? Quais outros vislumbres de surpreendente beleza são vistos pelos personagens?"
+      }
+    ],
+    "source": "EM p.102",
+    "filename": "Pântano Corrompido.md"
+  },
+  {
+    "name_pt": "Baile de Máscaras",
+    "tier": "2",
+    "type_pt": "Social",
+    "description_pt": "Uma festa de gala da alta sociedade, onde convidados mascarados trocam segredos e favores.",
+    "impulses_pt": "comer e se divertir, dançar a noite inteira, firmar acordos secretos, trocar informações valiosas",
+    "difficulty_pt": "14",
+    "potential_adversaries_pt": "convidados (cortesão, barão mercante, conselheiro real), malfeitores (assassino mestre, espião, patife mascarado)",
+    "feature": [
+      {
+        "name": "Fantasias Obrigatórias - Passiva",
+        "text": "espera-se que todos os convidados estejam fantasiados. Os personagens recebem vantagem em testes de Presença feitos para convencer outros convidados de que são pessoas, ou criaturas, diferentes de si. Qual fantasia cada personagem está usando? O que seus trajes revelam sobre sua verdadeira identidade?\n\n“Me Concede Essa Dança?” (passiva): enquanto estiver dançando, um personagem pode fazer um teste de Agilidade, em vez de Presença, para influenciar os outros.",
+        "question": "O que há de notável ou particular nas danças em voga por aqui? Onde os personagens aprenderam os passos?"
+      },
+      {
+        "name": "Capa e Adaga - Ação",
+        "text": "gaste 1 Ponto de Medo para fazer com que um malfeitor tente roubar algo valioso ou assassinar alguém importante. Um personagem pode fazer um teste de Instinto para tentar perceber a ação antes do malfeitor alcançar seu objetivo. Se passar, o personagem encontra uma oportunidade para intervir. Se falhar com Medo, o personagem é erroneamente acusado de ser cúmplice do crime.",
+        "question": "Para quem o malfeitor trabalha? Por que ele foi enviado ao baile?"
+      },
+      {
+        "name": "Identidade Confundida - Ação",
+        "text": "alguém muito importante confunde um personagem com uma pessoa ainda mais importante. O alvo pode se aproveitar do mal-entendido com um teste de reação de Presença. Se passar, o personagem pode pedir para que a figura importante lhe faça um favor, transmita uma informação importante ou lhe apresente a alguém em específico. Se falhar, o personagem deve marcar 1 PF ao ter sua verdadeira identidade descoberta, então logo é ameaçado de ser expulso da festa.",
+        "question": "Com quem o personagem foi confundido? Quais portas se abrem graças a este engano? Que perigos isso pode trazer?"
+      }
+    ],
+    "source": "EM p.103",
+    "filename": "Baile de Máscaras.md"
+  },
+  {
+    "name_pt": "Cabana da Bruxa",
+    "tier": "2",
+    "type_pt": "Exploração",
+    "description_pt": "Cabana rústica e sem janelas sobre duas enormes pernas de galinha.",
+    "impulses_pt": "afugentá-los, atraí-los com curiosidades mágicas, atrasá-los até que a bruxa retorne, mover-se para um local diferente, trancá-los do lado de dentro",
+    "difficulty_pt": "14",
+    "potential_adversaries_pt": "cabana com pés de galinha, defesas mágicas (espantalho, grotesco, zombeteiro-voraz), valdenrax, vítimas da bruxa (abóboras assombradas, barretes-vermelhos devoradores)",
+    "feature": [
+      {
+        "name": "Coleção de Bonecas Sinistras - Passiva",
+        "text": "Contagem (5). Em todo canto da cabana, os personagens conseguem ver uma infinidade de bonecas de porcelana ou madeira com olhos estranhamente realistas. Quando o grupo entrar na linha de visão de uma das bonecas pela primeira vez, ative a contagem, que avança sempre que um personagem falhar ou rolar com Medo. No fim da contagem, as bonecas ganham vida e atacam. Invoque um número de bonecas vivas (barretes-vermelhos devoradores) igual a duas vezes o número de personagens.",
+        "question": "Quem eram essas bonecas? É possível libertá-las de sua prisão?"
+      },
+      {
+        "name": "Mistura da Bruxa - Passiva",
+        "text": "a cabana tem uma oficina equipada com todos os utensílios e materiais que uma bruxa poderia querer, incluindo um grande caldeirão de ferro sobre um fogaréu aceso. Um personagem que deseje usar a oficina pode fazer um teste de conjuração para preparar uma poção mágica ou um veneno da tabela de consumíveis.\n\n- Se falhar: o experimento literalmente explode na cara do personagem, que sofre 2d10+2 pontos de dano mágico.\n- Se passar: o personagem rola um número de d12 igual a 1 mais seu patamar, soma os resultados e compara com a tabela de consumíveis, recebendo o consumível correspondente ao valor obtido com a rolagem acima. Em caso de sucesso crítico, o personagem pode rolar novamente quaisquer d12 que tenham rolado 1.",
+        "question": "Qual tipo de mistura é a especialidade da bruxa? O que ela faria se encontrasse os personagens usando suas coisas?"
+      },
+      {
+        "name": "Por Dentro é Maior - Passiva",
+        "text": "embora o exterior da cabana seja uma casa rústica de apenas um quarto, o interior revela uma construção de assombroso esplendor e em constante mudança, com inúmeros quartos, bibliotecas e jardins internos, além de outras estruturas misteriosas.",
+        "question": "Há um padrão na forma como o interior da cabana muda? Qual é o local mais surpreendente que os personagens podem encontrar aqui?"
+      },
+      {
+        "name": "Deslocamento - Reação",
+        "text": "o tempo corre de forma diferente na cabana da bruxa. Quando sua porta for fechada, role 1d6. Se rolar 4 ou mais, a cabana se move para um local diferente — em geral, impossivelmente distante —, que só será revelado aos personagens quando reabrirem a porta da cabana.",
+        "question": "Por que a cabana se move tanto? Para onde ela quer levar os personagens? É possível fazê-la ir para um local específico?"
+      }
+    ],
+    "source": "EM p.103",
+    "filename": "Cabana da Bruxa.md"
+  },
+  {
+    "name_pt": "Deserto Vasto",
+    "tier": "2",
+    "type_pt": "Travessia",
+    "description_pt": "Uma vasta extensão de dunas secas, planícies de sal desoladas e formações rochosas erodidas pelo vento.",
+    "impulses_pt": "ameaçar com perigos no horizonte, desidratar, revelar beleza desolada",
+    "difficulty_pt": "14",
+    "potential_adversaries_pt": "roedor corrosivo, saqueadores do deserto (bandidos do Punhal Escarpado), tubarão-terrestre, verme-de-areia",
+    "feature": [
+      {
+        "name": "Areias Inconstantes - Passiva",
+        "text": "as dunas estão em constante mudança e o vento forte dificulta a passagem de criaturas neste ambiente. Testes para rastrear criaturas no deserto sofrem desvantagem.",
+        "question": "Como as dunas e a paisagem mudam durante o descanso dos heróis? O que é encoberto ou revelado pelo vento?"
+      },
+      {
+        "name": "Areias sem Fim - Passiva",
+        "text": "Contagem (8). Para atravessar o deserto, o grupo precisa completar a contagem, que avança sempre que um personagem passar num teste para avançar através desta vastidão aparentemente interminável.",
+        "question": "Como os personagens viajam pelo deserto? O que, além da extrema distância e da ausência de água, torna a área difícil de se atravessar?"
+      },
+      {
+        "name": "Suprimento de Água - Passiva",
+        "text": "quando o grupo iniciar a jornada, coloque um número de marcadores nesta ficha igual a 1 mais o número de personagens presentes na cena. Remova um marcador no fim de cada descanso longo ou quando um personagem falhar num teste para avançar pelo deserto. Se todos os marcadores forem removidos e acontecer uma situação na qual o mestre deveria remover um marcador, todos os personagens marcam 1 PV e 1 PF . Um personagem pode adicionar um marcador na ficha com um movimento de repouso e sucesso num teste de Conhecimento para encontrar água.",
+        "question": "Os personagens ouviram falar de um tipo de flora ou uma particularidade do terreno local que armazene água? Como eles coletam e transportam a água que encontram?"
+      },
+      {
+        "name": "Tempestade de Areia - Ação",
+        "text": "gaste 1 Ponto de Medo para invocar uma tempestade de areia que desorienta e afeta viajantes. Cada personagem sofre 2d6+3 pontos de dano físico. Até que a tempestade de areia se dissipe, um personagem que queira fazer um teste precisa passar num teste de reação de Agilidade para evitar o vendaval de pedras e outros objetos, caso contrário sofre 2d6+3 pontos de dano físico.",
+        "question": "Que tipo de indumentária é usada pelos habitantes do deserto para se proteger das tempestades de areia? Como os assentamentos encontrados pelo grupo são projetados para resistir aos ventos?"
+      },
+      {
+        "name": "Tempestade de Trovões - Ação",
+        "text": "gaste 1 Ponto de Medo para causar uma chuva torrencial que encharca o terreno. Cada personagem deve escolher entre procurar abrigo para se proteger da tempestade ou coletar a água da chuva. Personagens que procurem abrigo marcam 1 PF cada. Personagens que decidam coletar água da chuva devem fazer um teste em grupo:\n\n- Em caso de sucesso com Esperança, adicione 1d4 marcadores ao “Suprimento de Água”;\n- Em caso de sucesso com Medo, adicione 1 marcador ao “Suprimento de Água”;\n- Em caso de falha com Esperança, cada personagem que participou do teste em grupo deve marcar 1 PF;\n- Em caso de falha com Medo, cada personagem que participou do teste em grupo marca 1 PF e aquele com a rolagem mais baixa sofre 2d8+4 pontos de dano físico causados pela tempestade.",
+        "question": "Como a tempestade se revela aos heróis conforme surge no horizonte? Ela é natural ou sobrenatural? Como é possível saber?"
+      }
+    ],
+    "source": "EM p.104",
+    "filename": "Deserto Vasto.md"
+  },
+  {
+    "name_pt": "Dia de Praia",
+    "tier": "2",
+    "type_pt": "Social",
+    "description_pt": "O grupo faz uma pausa entre suas aventuras para descansar e relaxar em algum assentamento à beira-mar.",
+    "impulses_pt": "criar cenas envolvendo areia e surfe, dar-lhes um respiro, prepará-los para o conflito seguinte",
+    "difficulty_pt": "14",
+    "potential_adversaries_pt": "nenhum",
+    "feature": [
+      {
+        "name": "Descansar e Relaxar - Passiva",
+        "text": "o grupo se encontra num local onde as preocupações e conflitos do resto do mundo desaparecem. Ao descansar aqui, todos os personagens podem fazer um movimento de repouso adicional, o mestre não recebe Pontos de Medo e nenhuma contagem de longo prazo avança.",
+        "question": "O que há de tão relaxante neste lugar? Aqui lembra algum outro lugar onde vocês já estiveram?"
+      },
+      {
+        "name": "Problema Local - Ação",
+        "text": "gaste 1 Ponto de Medo para interromper o descanso de um personagem com uma pequena complicação, como um grupo de arruaceiros na praia, um fã animado demais ou uma queimadura de sol bem feia. O personagem precisa resolver a situação com graça e cortesia ou deve marcar 1 PF pelo constrangimento ou frustração resultante.",
+        "question": "Por que esse personagem chamou atenção? O que poderia ser mais importante para os moradores daqui do que esses aventureiros recém-chegados?"
+      },
+      {
+        "name": "Desfile de Moda - Reação",
+        "text": "enquanto o grupo se prepara para o primeiro dia na praia, peça a cada jogador para descrever como seu personagem se veste de maneira mais adequada ao ambiente. Então conceda um Dado de Estilo (d6) ao personagem com o visual mais estiloso, que pode ser gasto para somar seu resultado a qualquer teste ou teste de reação.",
+        "question": "Qual é a moda atual neste lugar? Onde os personagens arranjaram suas novas roupas e acessórios de praia?"
+      }
+    ],
+    "source": "EM p.104",
+    "filename": "Dia de Praia.md"
+  },
+  {
+    "name_pt": "Duelo",
+    "tier": "2",
+    "type_pt": "Evento",
+    "description_pt": "Um adversário desafia um dos personagens para um combate individual, enquanto o resto do grupo ajuda estando de fora.",
+    "impulses_pt": "concentrar-se em um personagem, deixar o restante do grupo de lado, incentivá-lo a se comprometer, provocar uma derrota vergonhosa",
+    "difficulty_pt": "especial (veja \"Força Relativa\")",
+    "potential_adversaries_pt": "qualquer um",
+    "feature": [
+      {
+        "name": "Força Relativa - Passiva",
+        "text": "a dificuldade deste ambiente é igual à do adversário desafiante.",
+        "question": "Quem é o desafiante? Por que ele deseja lutar?"
+      },
+      {
+        "name": "Regras do Duelo - Passiva",
+        "text": "durante o duelo, o personagem desafiado é o único que pode fazer testes. Outros personagens conseguem apenas ajudar o companheiro desafiado de maneira indireta: podem prestar ajuda, iniciar testes em grupo ou testes em dupla e usar quaisquer habilidades que não afetem diretamente o adversário desafiante.",
+        "question": "Onde ocorre este conflito? Como o ambiente permite que o restante do grupo ajude seu companheiro sem interferir?"
+      },
+      {
+        "name": "Truques Sujos - Ação",
+        "text": "gaste 1 Ponto de Medo para fazer o adversário desafiante, ou um de seus aliados, trapacear. Um personagem pode perceber o embuste e responder na mesma moeda com sucesso num teste de reação de Instinto.",
+        "question": "O que está fora dos limites neste conflito? Como o aliado do adversário distorce as regras sem quebrá-las ou quebra as regras sem ser pego? Como os personagens conseguiriam reequilibrar a disputa?"
+      }
+    ],
+    "source": "EM p.105",
+    "filename": "Duelo.md"
+  },
+  {
+    "name_pt": "Heist",
+    "tier": "2",
+    "type_pt": "Evento",
+    "description_pt": "O grupo precisa conseguir acessar um local oculto ou bem protegido para obter informações ou itens guardados a sete chaves.",
+    "impulses_pt": "fazer o grupo se preparar, gastar seus recursos, impor obstáculos, prendê-los lá dentro, separá-los",
+    "difficulty_pt": "14",
+    "potential_adversaries_pt": "guarda chefe, minotauro arrasador, portador dos segredos, espectro guardião",
+    "feature": [
+      {
+        "name": "Infiltração - Passiva",
+        "text": "determine o objetivo do heist e inicie duas contagens dinâmicas: uma Contagem de Progresso (12), que representa os esforços do grupo rumo ao objetivo, e uma Contagem de Consequência (10), que representa o risco crescente de serem descobertos e capturados. Avance as duas contagens conforme a tabela de Avanço de Contagens Dinâmicas enquanto os personagens fazem testes para completar o heist. Se a Contagem de Progresso terminar primeiro, ponha este ambiente em foco e use a habilidade “Exfiltração”. Se a Contagem de Consequência terminar primeiro, receba 1d4 Pontos de Medo e ponha o ambiente em foco para usar a habilidade “Soar o Alarme”.",
+        "question": "O que o grupo está procurando e onde isso fica? Quais obstáculos inesperados eles encontrarão? O que acontece se o grupo for pego?"
+      },
+      {
+        "name": "Preparação - Passiva",
+        "text": "antes do heist, cada personagem tem a oportunidade de coletar uma informação importante, vigiar o local da missão ou adquirir uma ferramenta ou recurso útil. Permita que cada jogador descreva um obstáculo que espera encontrar durante a missão e como se prepara para superálo. Então, peça um teste. Se passar, o personagem obtém as informações ou recursos procurados. Em um sucesso com Medo, essas informações ou recursos serão menos úteis do que o esperado (por exemplo, o personagem descobre a localização de um ponto de acesso secreto, mas também descobre que acessá-lo provavelmente será difícil e fará muito barulho).",
+        "question": "Como o personagem obtém essa vantagem? Ele faz isso sozinho ou pede ajuda? Que imprevistos surgem durante o heist?"
+      },
+      {
+        "name": "Sabia que Isso Aconteceria - Passiva",
+        "text": "uma vez por sessão, um personagem pode gastar 1 Ponto de Esperança para explicar como se preparou para a situação atual e revelar uma informação importante (como a localização de uma passagem secreta ou a senha para uma área restrita), ou apresentar um item útil (como o uniforme de um cultista que estava dando sopa ou um consumível comum escondido na bota).",
+        "question": "O que o personagem preparou com antecedência? Como ele sabia que iria precisar disso? Qual foi o custo ou a quem ele deve um favor?"
+      },
+      {
+        "name": "Exfiltração - Reação",
+        "text": "quando a Contagem de Progresso terminar, o grupo cumpre o objetivo do heist e deve passar num teste em grupo para escapar sem que todos sejam capturados. Se falharem, cada personagem sofre 2d12 pontos de dano físico direto e marca 1 Ponto de Fadiga.",
+        "question": "O que faz com que sair daqui seja ainda mais perigoso do que entrar? Quais imprevistos atrapalham o plano de fuga original do grupo?"
+      },
+      {
+        "name": "Soar o Alarme - Reação",
+        "text": "quando a Contagem de Consequência terminar, o grupo é descoberto e o local entra em Alerta Máximo. Invoque um número de adversários de 2º Patamar igual ao número de personagens na cena e ponha um deles em foco imediatamente. Enquanto o ambiente estiver em Alerta Máximo, a Dificuldade de todos eles aumenta em +1.",
+        "question": "O que faz esses adversários serem particularmente adequados para proteger o local? O que eles sabem sobre o local que os beneficia?"
+      }
+    ],
+    "source": "EM p.105",
+    "filename": "Heist.md"
+  },
+  {
+    "name_pt": "Masmorra Mortal",
+    "tier": "2",
+    "type_pt": "Exploração",
+    "description_pt": "Uma rede subterrânea e mal iluminada de túneis e câmaras repleta de monstros, armadilhas e tesouros.",
+    "impulses_pt": "devorar os recursos do grupo, ativar a armadilha, atraílos com tesouros, enviar monstros, fazê-los dar a volta",
+    "difficulty_pt": "14",
+    "potential_adversaries_pt": "habitantes de masmorras (globo-espreitador, lodo verde, zombeteiro-voraz, devora-ferrugem), aventureiros rivais (gigante lutador, patife mascarado, mago de batalha)",
+    "feature": [
+      {
+        "name": "Bolsos Cheios - Passiva",
+        "text": "uma vez por descanso, os personagens podem encontrar um tesouro na masmorra, seja em cadáveres de exploradores pregressos ou atrás de portas ocultas. Ao passar num teste para avançar pela masmorra, um personagem pode gastar até 5 Pontos de Esperança para um número de d6 equivalente aos pontos gastos. Cada resultado obtido dá ao grupo o seguinte tesouro ou equipamento: 1. Pedras preciosas, joias, ornamentos ou moedas equivalentes a um punhado de ouro; 2. Um item ou consumível comum; 3. Um item ou consumível incomum; 4. Um item ou consumível raro; 5. Um item ou consumível lendário; 6. Uma arma ou armadura do patamar do grupo.",
+        "question": "Como eram os antigos donos desses objetos? Como os personagens planejam levar os itens surrupiados para fora da masmorra?"
+      },
+      {
+        "name": "Caminhos Tortuosos - Passiva",
+        "text": "Contagem (6). Quando o grupo entrar na masmorra, ative a contagem, que avança sempre que um personagem passar num teste para se orientar através das passagens. No fim da contagem, os personagens alcançam a parte mais profunda, escura e bem protegida da masmorra.",
+        "question": "Quais recompensas existem no coração deste labirinto? Quem construiu este labirinto que as protege?"
+      },
+      {
+        "name": "Armadilhas - Reação",
+        "text": "quando um personagem falhar num teste para avançar pela masmorra, ative uma armadilha ou um perigo, como um fosso de espinhos, pêndulos com lâminas ou um aposento trancado sendo lentamente preenchido com água. O grupo deve passar num teste em grupo para desativar, desarmar ou escapar do perigo. Em caso de falha, cada personagem envolvido no teste em grupo sofre 2d6+3 pontos de dano físico ou mágico (à escolha do mestre).",
+        "question": "Que tipos de armadilhas e perigos existem nesta masmorra? O que sua construção revela sobre quem as projetou? Alguma delas w acionada antes da chegada do grupo?"
+      },
+      {
+        "name": "Monstro Errante - Reação",
+        "text": "quando o grupo adentrar uma nova área da masmorra, você pode gastar 1 Ponto de Medo para invocar, em alcance distante, 1d4 adversários de patamar igual ou menor ao do grupo. Role 1d6. Se rolar 1 ou 2, os aventureiros percebem alguns sinais de alerta e podem se preparar para o encontro; o primeiro aventureiro a fazer um teste o faz com vantagem. Se rolar 3 ou 4, o combate ocorre como de costume. Se rolar 5 ou 6, os adversários emboscam os personagem e são imediatamente postos em foco, você recebe 1 Ponto de Medo.",
+        "question": "Como essas criaturas vieram parar aqui? O que elas estavam fazendo quando os personagens as encontraram?"
+      }
+    ],
+    "source": "EM p.106",
+    "filename": "Masmorra Mortal.md"
+  },
+  {
+    "name_pt": "Viagem Marítima",
+    "tier": "2",
+    "type_pt": "Travessia",
+    "description_pt": "Os personagens recebem passagem rumo a um destino longínquo, oferecendo seu trabalho em troca.",
+    "impulses_pt": "afundar o navio, gastar seus recursos, mandá-los na direção errada, revelar aquilo que se esconde sob as ondas",
+    "difficulty_pt": "14",
+    "potential_adversaries_pt": "habitantes das profundezas (enguias-elétricas, kraken, tubarão, sereia), piratas (pirata capitão, piratas saqueadores)",
+    "feature": [
+      {
+        "name": "Mar Aberto - Passiva",
+        "text": "Contagem (8). Para chegar ao seu destino, o grupo precisa concluir a Contagem de Mar Aberto. Ela avança sempre que um personagem passa num teste para auxiliar o navio em sua jornada.",
+        "question": "Para onde o navio está indo? Quais perigos no caminho são sussurrados entre a tripulação?"
+      },
+      {
+        "name": "Rações no Fim - Passiva",
+        "text": "quando um personagem rolar com Medo pela primeira vez na jornada, a tripulação descobre que a comida e a água fresca no porão do navio foram contaminadas por pragas e bolor. Até o grupo chegar ao seu destino, qualquer personagem que deseje fazer um teste para avançar a Contagem de Mar Aberto deve, antes, passar num teste de reação de Força ou marcar 1 Ponto de Fadiga. O que houve com as rações? Quais medidas drásticas são tomadas pela tripulação para garantir que todos não morrerão de fome e sede?\n\n\"Piratas!\" (ação): gaste 1 Ponto de Medo para um tripulante no cesto da gávea avistar velas negras no horizonte, então inicie uma Contagem de Consequência (4). Se ela terminar antes do grupo chegar ao destino, os piratas alcançam o navio e o abordam. Receba 1 Ponto de Medo e, em seguida, ponha um pirata capitão e três hordas de piratas saqueadores próximos do grupo.",
+        "question": "O capitão reconhece o navio perseguido? Quais práticas pouco cavalheirescas são utilizadas pelos piratas da região?"
+      },
+      {
+        "name": "Tempo Ruim - Reação",
+        "text": "quando a Contagem de Mar Aberto avançar para um número ímpar, role 1d6. Se rolar 4 ou mais, o navio entra em uma área assolada por tempo ruim, como neblina que dificulta a navegação ou tempestade que ameaça virar o navio. Cada personagem precisa passar num teste de reação de um atributo relevante, à escolha do mestre, ou deve marcar 1d4 PF.",
+        "question": "O que torna esse clima diferente daquilo que os personagens já experienciaram antes? Como eles coordenam com a tripulação para encontrar um jeito de sair deste perigo?"
+      },
+      {
+        "name": "Aqui Há Monstros - Reação",
+        "text": "quando a Contagem de Mar Aberto avançar para um número par, role 1d6. Se rolar 4 ou mais, invoque 1d4 habitantes das profundezas.",
+        "question": "O que atraiu essas criaturas ao navio? É possível afastá-las sem lutar?"
+      }
+    ],
+    "source": "EM p.106",
+    "filename": "Viagem Marítima.md"
+  },
+  {
+    "name_pt": "Cassino de Alta Classe",
+    "tier": "3",
+    "type_pt": "Social",
+    "description_pt": "Um salão de apostas opulento, onde comerciantes abastados e nobres desperdiçam suas fortunas.",
+    "impulses_pt": "aproveitar-se de seus vícios, deslumbrar com opulência, manter o grande prêmio quase ao alcance",
+    "difficulty_pt": "16",
+    "potential_adversaries_pt": "apostadores (cortesão, barão mercante, nobre menor, espião), segurança automatizada (autômatos)",
+    "feature": [
+      {
+        "name": "Brilho e Glamour - Passiva",
+        "text": "o esplendor deste lugar é tão avassalador que até os mais apáticos são afetados. Enquanto estiverem aqui, os personagens sofrem desvantagem em testes de reação provocados por funcionários ou clientes regulares do cassino.",
+        "question": "O que há de tão maravilhoso na decoração do cassino? São adornos mágicos reais ou ornamentos mundanos elevados ao inacreditável?"
+      },
+      {
+        "name": "Sorte Favorece os Ousados - Passiva",
+        "text": "uma vez por descanso longo, um personagem pode apostar qualquer quantidade de ouro, declarando o valor apostado e rolando seu Dado de Esperança. Se rolar 7 ou mais, ele ganha a mesma quantia apostada, dobrando seu dinheiro. Se rolar 6 ou menos, ele perde tudo.",
+        "question": "Qual é o jogo escolhido pelo personagem? Quais são as regras da casa que existem neste cassino? Existe alguma coisa além de ouro que os personagens estariam dispostos a arriscar?"
+      },
+      {
+        "name": "A Casa Sempre Vence - Reação",
+        "text": "quando um adversário falhar em um teste, você pode gastar 1 Ponto de Medo para transformar essa falha em um sucesso.",
+        "question": "Este lugar é abençoado com uma sorte impossível, ou há algo que amaldiçoa aqueles que atravessam suas portas?"
+      },
+      {
+        "name": "Parque de Diversões do Diabo - Reação",
+        "text": "se os personagens derrotarem a segurança automatizada do cassino, ou se tentarem ir embora com ganhos ilícitos, você pode gastar um número de Pontos de Medo igual ao número de personagens para invocar o verdadeiro dono do cassino, um demônio da avareza, próximo de um dos personagens. O demônio é posto em foco imediatamente e impede a saída do grupo a todo custo.",
+        "question": "Como o demônio conseguiu disfarçar sua influência até então? Como o próprio cassino muda ao revelar sua verdadeira natureza?"
+      },
+      {
+        "name": "Segurança Automatizada - Reação",
+        "text": "caso um personagem tente trapacear em um dos jogos do cassino e falhe, ele marca 1 PF e ativa o protocolo da segurança mecânica do cassino. Receba 1 Ponto de Medo e invoque um autômato carcereiro e um autômato torreta por personagem, além de um autômato sentinela. Todos os adversários surgem distantes dos personagens, e o autômato sentinela é posto em foco imediatamente.",
+        "question": "Quem construiu essas máquinas? Por que preferem elas a seres vivos?"
+      }
+    ],
+    "source": "EM p.107",
+    "filename": "Cassino de Alta Classe.md"
+  },
+  {
+    "name_pt": "Cidadela Submersa",
+    "tier": "3",
+    "type_pt": "Exploração",
+    "description_pt": "As ruínas submersas de uma civilização há muito perdida, repleta de tecnologia antiga e magia das trevas.",
+    "impulses_pt": "afogá-los, atrair às profundezas, revelar antigas maravilhas",
+    "difficulty_pt": "16",
+    "potential_adversaries_pt": "sireno amaldiçoado, cria das profundezas, plesiossauro",
+    "feature": [
+      {
+        "name": "Ambiente Submerso - Passiva",
+        "text": "este ambiente é submerso (veja “Movimentação e Luta Sob a Água”, Livro Básico, p. 168). Além dessas regras, criaturas que respiram ar precisam manter o controle da respiração por meio de uma Contagem de Respiração. A contagem começa em 3 mais o patamar do personagem e decresce em 1 sempre que o personagem realizar uma ação. Se um personagem falhar em algum teste ou rolar com Medo, você pode usar um movimento do mestre para reduzir, adicionalmente, o valor da contagem em 1. Se for uma falha com Medo, pode até reduzir em 2. Quando a contagem terminar e até que o personagem retorne à superfície, ele deve marcar 1 PF sempre que fizer uma ação debaixo d'água.",
+        "question": "Você conheceu alguém que se afogou? Sobre o que você pensa para se acalmar e economizar seu suprimento de ar?"
+      },
+      {
+        "name": "Bolsões de Ar - Passiva",
+        "text": "um personagem pode voltar sua Contagem de Respiração ao valor inicial caso consiga localizar um bolsão de ar. Para isso, deve passar num teste de Conhecimento ou Instinto.",
+        "question": "Quais sinais ou estruturas você procura? Qual é a sensação de saber que este pode ser o último suspiro de sua vida?"
+      },
+      {
+        "name": "Tecnologia Perdida - Passiva",
+        "text": "as ruínas são gravadas com estranhas runas mágicas e estão repletas de tecnologia perdida. Um personagem pode fazer um teste de Conhecimento para descobrir informações úteis sobre esta civilização antiga, analisando quaisquer runas ou dispositivos que encontrar.",
+        "question": "Quem um dia viveu aqui? Como sua tecnologia funcionava? Por que foram destruídos e tragados até as profundezas?"
+      },
+      {
+        "name": "Habitantes das Profundezas - Ação",
+        "text": "gaste 1 Ponto de Medo para invocar até 2 crias das profundezas e 1d6 sirenos amaldiçoados, que tentarão dominar o grupo. Estes adversários surgem próximos de um personagem. Ponha um deles em foco imediatamente.",
+        "question": "Por que essas criaturas ficam aqui entre as ruínas? Eles não desejam ou não conseguem restaurar esta outrora próspera civilização?"
+      }
+    ],
+    "source": "EM p.107",
+    "filename": "Cidadela Submersa.md"
+  },
+  {
+    "name_pt": "Covil de Dragão",
+    "tier": "3",
+    "type_pt": "Exploração",
+    "description_pt": "Um repositório de ouro, joias e artefatos no coração de um vulcão ativo.",
+    "impulses_pt": "atrair com tesouros, atrair para os níveis mais profundos, despertar o dragão, tornar a fuga impossível",
+    "difficulty_pt": "16",
+    "potential_adversaries_pt": "dragão de fogo jovem, lacaios dracônicos (dragonete, serpe)",
+    "feature": [
+      {
+        "name": "Despertar o Dragão - Passiva",
+        "text": "Contagem de Consequência (8). O dragão que acumulou essas riquezas está adormecido em algum lugar abaixo, acima ou próximo de seu tesouro. Quando os personagens adentrarem o covil, ative a contagem. No fim dela, o dragão desperta e cada personagem precisa passar num teste de reação de Presença para não marcar 1 Ponto de Fadiga. Receba 1 Ponto de Medo para cada PF marcado desta forma.",
+        "question": "Onde o dragão dorme? Com o que ele sonha?"
+      },
+      {
+        "name": "Tesouro do Covil - Passiva",
+        "text": "no coração do covil, há uma montanha de tesouros. Se o grupo quiser encontrar o tesouro, deve completar uma Contagem de Progresso (12). No fim dela, o grupo pode diminuir a contagem de “Despertar o Dragão”, ganhando tempo para vasculhar os tesouros. Para isso, peça aos jogadores para rolar um número de d12 igual a 1 mais o patamar do grupo na tabela de Itens ou Consumíveis (à escolha deles).",
+        "question": "Como o grupo ficou sabendo deste espólio? O que espera encontrar aqui?"
+      },
+      {
+        "name": "Atividade Vulcânica - Ação",
+        "text": "gaste 1 Ponto de Medo para desencadear uma erupção vulcânica. Cada personagem deve fazer um teste de reação de Agilidade. Quem falhar sofre queimaduras dos respingos de lava e das chamas que surgem quando a terra se parte ao seu redor, o que lhes causa 3d8+5 pontos de dano físico. Quem passar sofre metade do dano.",
+        "question": "Quais saídas são bloqueadas pela nova disposição interna do vulcão? Como os personagens se protegem do calor sufocante?"
+      },
+      {
+        "name": "Cães de Guarda - Reação",
+        "text": "quando um personagem falhar num teste para avançar pelo covil, você pode gastar 1 Ponto de Medo para invocar 1d6 dragonetes e até 2 serpes, que surgem próximos de um dos personagens e são imediatamente postos em foco.",
+        "question": "Por que estas criaturas servem ao dragão adormecido? Quais sinais de sua presença são descobertos pelo grupo?"
+      }
+    ],
+    "source": "EM p.108",
+    "filename": "Covil de Dragão.md"
+  },
+  {
+    "name_pt": "Erupção Vulcânica",
+    "tier": "3",
+    "type_pt": "Evento",
+    "description_pt": "Uma explosão de calor e rocha derretida, que deixa apenas um rastro de desolação carbonizada.",
+    "impulses_pt": "bloquear as saídas, criar pânico ao redor, dividir o grupo, fazê-los buscar por segurança, isolar",
+    "difficulty_pt": "16",
+    "potential_adversaries_pt": "centelha elemental, dragão vulcânico, elemental da lava (grande elemental da terra)",
+    "feature": [
+      {
+        "name": "Solo Instável - Passiva",
+        "text": "o solo aqui é irregular, propenso a desabamentos e em constante mudança. Personagens que falhem em um teste de Agilidade para se deslocar marcam 1 PV e ficam temporariamente Imobilizados.",
+        "question": "Quais formas e cores estranhas os personagens enxergam na lava resfriada? Como as pessoas que vivem nas proximidades conseguem caminhar na superfície lustrosa e escorregadia?"
+      },
+      {
+        "name": "Erupção Violenta - Ação",
+        "text": "gaste 1 Ponto de Medo para fazer o solo entrar em erupção num ponto à sua escolha, expelindo lava no ar e espalhando-a pelo chão. Todos os alvos muito próximos desse ponto perdem 1 Ponto de Esperança e sofrem 3d8+3 pontos de dano físico. A área muito próxima do ponto de erupção se transforma em lava até o fim da cena. Criaturas que entrem ou atravessem a lava sofrem 3d8+3 pontos de dano físico. Até o final da cena, você pode gastar 1 Ponto de Medo para expandir a área de lava em um passo (de muito próximo para próximo, de próximo para distante e assim por diante).",
+        "question": "O que faz com que a lava pareça estar viva? Como os personagens conseguiriam prever seu comportamento?"
+      },
+      {
+        "name": "Gases Tóxicos - Ação",
+        "text": "gaste 1 Ponto de Medo para abrir uma fissura que expele gás tóxico num ponto à sua escolha, criando uma nuvem que cobre tudo dentro de alcance distante. Qualquer personagem dentro da nuvem precisa controlar seu suprimento de ar através de uma Contagem de Respiração. A contagem começa em 3 mais o patamar do personagem e decresce em 1 sempre que o personagem realizar uma ação. Se um personagem falhar em algum teste ou rolar com Medo, você pode usar um movimento do mestre para reduzir, adicionalmente, o valor da contagem em 1. Se for uma falha com Medo, pode até reduzir em 2. Quando a contagem terminar e até que o personagem consiga escapar da nuvem de gás, ele deve marcar 1 PF sempre que fizer uma ação dentro dela.",
+        "question": "Quais sinais visíveis indicam a presença de gás tóxico? Qual é o gosto que fica na boca dos personagens que inalam o gás?"
+      }
+    ],
+    "source": "EM p.108",
+    "filename": "Erupção Vulcânica.md"
+  },
+  {
+    "name_pt": "Megatempestade",
+    "tier": "3",
+    "type_pt": "Evento",
+    "description_pt": "Um evento climático extremo se manifesta de repente, fazendo o grupo se preocupar tanto com a própria sobrevivência quanto com a segurança dos outros.",
+    "impulses_pt": "desmoronar estruturas, iluminar o céu, inundar, lançar detritos, sufocar com deslizamentos de terra, transformar ventanias em furacões",
+    "difficulty_pt": "16",
+    "potential_adversaries_pt": "grande elemental da água, titã das tempestades",
+    "feature": [
+      {
+        "name": "Face da Tempestade - Passiva",
+        "text": "Contagem (8). Quando a tempestade chegar, ative a contagem, que avança sempre que um personagem rolar com Esperança. No fim da contagem, a tempestade se dispersa ou se move para uma área diferente.",
+        "question": "Qual é o lugar mais seguro para se proteger da tempestade? Por quais razões os habitantes locais arriscariam suas vidas?"
+      },
+      {
+        "name": "Condições Adversas - Passiva",
+        "text": "vento extremo, neblina e a massa de nuvens da megatempestade dificultam mover-se na área. Os personagens não conseguem se deslocar durante suas ações sem passar num teste de reação de Agilidade.",
+        "question": "Quem mais se perdeu na ventania? Como conduzi-los até a segurança?"
+      },
+      {
+        "name": "Ciclone Explosivo - Ação",
+        "text": "gaste 1 Ponto de Medo para invocar um evento climático extremo, como uma tempestade de trovões ou um tornado, num ponto à sua escolha. Cada alvo próximo do ponto escolhido precisa passar num teste de reação de um atributo à sua escolha para evitar ser atingido por granizo, atirado no ar, atingido por um raio ou efeito semelhante. Quem falhar sofre 2d10+2 pontos de dano do tipo que você escolher.",
+        "question": "Esse é o pior clima que os personagens já experimentaram? O que há nos arredores que eles possam usar como proteção?"
+      },
+      {
+        "name": "Coração da Tempestade - Ação",
+        "text": "gaste 1 Ponto de Medo para revelar a entidade que mantém a megatempestade. Invoque um titã das tempestades ou um grande elemental da água distante de um dos personagens e, em seguida, ponha-o imediatamente em foco. Até que este adversário seja derrotado, a contagem de \"Face da Tempestade\" não avança. Quando este adversário for derrotado, a megatempestade termina.",
+        "question": "A criatura conjurou a tempestade para si ou ela serve a uma entidade ainda mais poderosa? Por que ela decidiu destruir este lugar?"
+      },
+      {
+        "name": "Pânico nas Ruas - Ação",
+        "text": "a megatempestade espalha o medo e o caos entre os habitantes locais. Descreva como ela coloca um NPC em risco. Se o próximo personagem em foco não usar sua ação para resgatar esse NPC, você recebe 1 Ponto de Medo.",
+        "question": "Quem está se aproveitando desta situação? Quem deveria estar dando as ordens por aqui, e o que aconteceu com essa pessoa?"
+      }
+    ],
+    "source": "EM p.109",
+    "filename": "Megatempestade.md"
+  },
+  {
+    "name_pt": "Reino Astral",
+    "tier": "3",
+    "type_pt": "Travessia",
+    "description_pt": "Um domínio psíquico de energia e emoção onde aqueles de espírito forte são capazes de remodelar as regras da realidade.",
+    "impulses_pt": "atacar sua psique, distorcer sua percepção, invocar seus medos subconscientes",
+    "difficulty_pt": "16",
+    "potential_adversaries_pt": "centelha elemental, demônio do desespero, sacerdote da dor, vampiros psíquicos (vampiro mestre, crias da noite)",
+    "feature": [
+      {
+        "name": "Adversários Astrais - Passiva",
+        "text": "por serem projeções psíquicas e imateriais, adversários do Reino Astral são imunes a dano físico.",
+        "question": "Como as formas astrais dos adversários diferem das formas físicas? Por que essas projeções psíquicas se aproximam dos personagens?"
+      },
+      {
+        "name": "Experiência Extracorporal - Passiva",
+        "text": "uma vez que o grupo não está fisicamente presente neste lugar, quaisquer testes de Força, Agilidade e Acuidade falham automaticamente. Além disso, em situações em que um personagem marcaria 1 PV, ele perde 1 Ponto de Esperança ou marca 1 PF no lugar. Um personagem que não possa marcar PF deve fazer um movimento de morte.",
+        "question": "Como a projeção de sua imagem mental difere de sua aparência física? Qual delas você consideraria como sendo a \"verdadeira\"?"
+      },
+      {
+        "name": "Ilusão da Matéria - Passiva",
+        "text": "Contagem (10). Tempo e distância são relativos aqui, e a simples ação de se mover através do espaço exige um ato de vontade. Para atravessar o Reino Astral, o grupo precisa completar a contagem usando apenas testes de Conhecimento, Instinto ou Presença. Em caso de falha com Medo, o personagem sofre 3d8 pontos de dano mágico direto.",
+        "question": "Você pensa ou sente o caminho? Que diferença isso faz aqui?"
+      },
+      {
+        "name": "Manifestações Mentais - Passiva",
+        "text": "por meio do sucesso num teste de Conhecimento, os personagens podem modificar o ambiente psíquico, como, por exemplo, invertendo a gravidade ou conjurando uma escada que se constrói sozinha rapidamente. Uma vez por cena, um personagem pode usar uma dessas manifestações mentais a fim de receber vantagem num teste para atravessar o Reino Astral.",
+        "question": "O construto que você manifesta é uma memória genuína ou um fruto da sua imaginação? Em qual detalhe você mais focou para deixar a manifestação mais estável?"
+      }
+    ],
+    "source": "EM p.109",
+    "filename": "Reino Astral.md"
+  },
+  {
+    "name_pt": "Torre do Arquimago",
+    "tier": "3",
+    "type_pt": "Exploração",
+    "description_pt": "Uma torre impossivelmente alta que perfura os céus e ressoa com imenso poder.",
+    "impulses_pt": "acumular energia mágica, exaurir intrusos, liberar rajadas de poder mágico, revelar o desconhecido",
+    "difficulty_pt": "16",
+    "potential_adversaries_pt": "arquimago, criações alquímicas (quimera, lâmia, mantícora)",
+    "feature": [
+      {
+        "name": "Defesas Místicas - Passiva",
+        "text": "Contagem (12). Para chegar ao topo da torre, os personagens precisam completar a contagem. A cada falha ou rolagem com Medo, eles ativam uma das muitas armadilhas e perigos arcanos preparados pelo arquimago, e sofrem 3d10 pontos de dano mágico. Se falhar com Medo, o dano sofrido recebe um bônus igual ao nível do personagem.",
+        "question": "O que as defesas do arquimago dizem sobre suas especialidades? Que estilo característico é comum a essas armadilhas e perigos?"
+      },
+      {
+        "name": "Estúdio do Arquimago - Passiva",
+        "text": "o último andar da torre possui diferentes aposentos que servem como laboratório, biblioteca e oficina, contendo tudo o que é necessário para o estudo da magia em suas formas mais avançadas. Um personagem que tenha um atributo de conjuração pode fazer um teste de Conhecimento para extrair alguma informação das pesquisas do arquimago. Se passar, o personagem recebe +1 em testes de conjuração até o próximo descanso longo. Se falhar, a investigação dá errado e o personagem sofre 3d8+4 pontos de dano mágico.",
+        "question": "Qual parte do estúdio chamou sua atenção? O que as anotações do arquimago lhe revelaram?"
+      },
+      {
+        "name": "Amálgamas de Adversários - Reação",
+        "text": "gaste 1 Ponto de Medo para invocar 2 adversários próximos de um personagem. Estes adversários podem usar as habilidades um do outro.",
+        "question": "Quais criaturas foram combinadas pelo arquimago? O que ele espera aprender com este experimento?"
+      }
+    ],
+    "source": "EM p.110",
+    "filename": "Torre do Arquimago.md"
+  },
+  {
+    "name_pt": "Vastidão Cristalina",
+    "tier": "3",
+    "type_pt": "Travessia",
+    "description_pt": "Paisagem perigosa e alienígena, iluminada por torres de cristal reluzente.",
+    "impulses_pt": "cortá-los até o âmago, mostrar-lhes seu verdadeiro reflexo, quebrar sua psique",
+    "difficulty_pt": "16",
+    "potential_adversaries_pt": "aparições sussurrantes, autômatos, construtos, centelha elemental, oscilume adulto",
+    "feature": [
+      {
+        "name": "Ressonância Harmônica - Passiva",
+        "text": "os cristais aqui reverberam com energia mágica. Um personagem pode usar um movimento de repouso para tentar entrar Em Sintonia com o ambiente por meio do sucesso num teste de conjuração. Enquanto estiver Em Sintonia, o personagem recebe vantagem em testes de conjuração feitos na vastidão cristalina. A condição é removida quando o personagem sair deste ambiente.",
+        "question": "Como essa sintonia com o ambiente altera sua experiência sensorial? Qual som ou canção de sua infância é evocada por este lugar?"
+      },
+      {
+        "name": "Anomalias Gravitacionais - Ação",
+        "text": "fenômenos estranhos e localizados acontecem pela paisagem, deformando distâncias e direções. Gaste 1 Ponto de Medo para alterar a gravidade em um ponto escolhido. Cada alvo próximo desse ponto deve fazer um teste de reação de Conhecimento para calcular uma nova trajetória. Quem falhar sofre 3d8+4 pontos de dano físico por terem sido arremessados para o alto e para longe. Quem passar deve marcar 1 PF ou sofre metade do dano.",
+        "question": "Qual é a sensação de ter seu corpo e mente lutando para restabelecer o equilíbrio? É possível usar isso ao seu favor?"
+      },
+      {
+        "name": "Reflexão Arcana - Ação",
+        "text": "gaste 1 Ponto de Medo para fazer qualquer número de personagens vislumbrar nos cristais um reflexo de quem já foram ou de quem podem vir a ser. Cada alvo deve fazer um teste de reação de Instinto. Quem passar enxerga uma melhor versão de si mesmo e pode substituir uma Experiência. Quem falhar enxerga fragmentos do seu passado sombrio ou de um futuro ainda mais sombrio e deve marcar 1 PF. Receba 1 Ponto de Medo para cada alvo que falhar.",
+        "question": "Quem os personagens veem do outro lado do cristal? Como eles se sentem com essa visão?"
+      },
+      {
+        "name": "Embaralhamento Psíquico - Reação",
+        "text": "quando os personagens fizerem um descanso longo, você pode gastar 1 Ponto de Medo para trocar suas psiques entre si. Pegue as fichas dos personagens, embaralhe-as e redistribua aleatoriamente. Cada ficha acompanha as cartas de domínio do personagem e outros componentes usados pelo jogador. Um personagem pode recuperar sua psique com sucesso num teste de Conhecimento; o jogador, então, pode trocar de ficha com quem estiver com a sua ficha original.",
+        "question": "Qual é a sensação de estar na pele de outra pessoa? Se você pudesse escolher uma característica do outro para manter, qual seria?"
+      },
+      {
+        "name": "Terreno Afiado - Reação",
+        "text": "um personagem que falhe num teste para se deslocar pela vastidão deve fazer um teste de reação de Acuidade. Se falhar, ele se corta nas arestas afiadas do terreno. Fragmentos de cristal mágico se alojam na ferida e começam a crescer lentamente, Cristalizando o personagem. Ative uma Contagem de Cristal (1) para o personagem. No início de cada descanso até que a condição seja removida (pelo sucesso num teste de Conhecimento), o personagem Cristalizado soma 1 à sua Contagem de Cristal, e reduz sua Evasão num valor equivalente à contagem. A contagem termina ao remover a condição.",
+        "question": "Como é o cristal conforme cresce? O que o personagem sente?"
+      }
+    ],
+    "source": "EM p.110",
+    "filename": "Vastidão Cristalina.md"
+  },
+  {
+    "name_pt": "Convergência, a Cidade dos Portais",
+    "tier": "4",
+    "type_pt": "Social",
+    "description_pt": "Uma vasta metrópole no centro da criação onde figuras influentes de todos os planos se reúnem.",
+    "impulses_pt": "confrontá-los com costumes estranhos, deslumbrá-los com variedade infinita, seduzi-los com o impossível",
+    "difficulty_pt": "20",
+    "potential_adversaries_pt": "criaturas poderosas (arquinecromante, Lorde Demônio Berzug, titã das chamas senhor da guerra, serafim supremo, monarca, oráculo da perdição, vampiro lorde), moradores e viajantes (quaisquer)",
+    "feature": [
+      {
+        "name": "Abundância de Impossibilidades - Passiva",
+        "text": "Convergência é um ponto central para deuses, monstros, criaturas de outros planos e toda sorte de viajantes dimensionais. Uma vez que vidas mortais não costumam estar entre as preocupações desses seres, os personagens sofrem desvantagem em testes para influenciá-los, a menos que tenham algum nível de influência ou poder, ou saibam de algo que seja importante para o NPC.",
+        "question": "Que tipo de criatura domina a cidade atualmente? Quais costumes estranhos ela tem? Qual personagem está mais confuso ou ofendido por elas e qual deles adota esses costumes como se fossem seus?"
+      },
+      {
+        "name": "Multiverso Adentro - Passiva",
+        "text": "a cidade de Convergência possui portas ou portais para todos os reinos da existência.",
+        "question": "Para onde (ou para quando) o grupo deseja ir? Onde fica esse portal e quem controla essa área?"
+      },
+      {
+        "name": "Inventário Infinito - Passiva",
+        "text": "esta cidade contém a solução para quaisquer problemas, se você conseguir encontrá-la. Um personagem que busque um item específico com propriedades magníficas pode fazer um teste de Instinto ou de Presença para encontrá-lo no mercado pandimensional da cidade:\n\n- Sucesso Crítico: o personagem encontra o item perfeito e o comerciante que o possui deseja trocá-lo por algo que o personagem considera irrelevante.\n- Sucesso com Esperança: o personagem encontra o item perfeito e consegue trocá-lo por algo de valor equivalente.\n- Sucesso com o Medo: o personagem encontra o item perfeito, mas o comerciante que o possui só aceita trocá-lo por algo que o grupo não pode lhe dar… ainda.\n- Qualquer falha: o personagem marca 1 Ponto de Fadiga por tentar encontrar uma agulha em um palheiro e volta de mãos vazias. O personagem pode marcar 1 PF adicional para transformar sua falha em um sucesso com Medo.",
+        "question": "Quem teria o item que o grupo precisa? O que seria pedido em troca?"
+      },
+      {
+        "name": "Não Causem Tumulto - Passiva",
+        "text": "Contagem (6). Uma vez que tudo é possível em Convergência, a cidade tem burocracia labiríntica que impõe ordenanças sobre todas as transações e interações entre os reinos. Quando o grupo chegar a Convergência, ative a contagem, que avança sempre que um personagem fizer algo que perturbe o delicado equilíbrio político da cidade. No fim da contagem, os personagens se tornam Procurados até limparem seu nome com as autoridades. Quando um personagem Procurado rolar com Medo, você pode invocar 1d4 agentes do tempo, que surgem muito próximos dele e imediatamente são postos em foco para tentar prender o grupo.",
+        "question": "O que o grupo fez (ou planeja fazer) que vai chamar atenção e ira das autoridades locais? Como podem resolver o problema que causaram?"
+      },
+      {
+        "name": "Oferta Irrecusável - Ação",
+        "text": "Convergência é o lar de uma tênue rede de facções rivais. Gaste 1 Ponto de Medo para fazer uma delas apresentar ao grupo uma solução simples para um problema complexo em troca de sua lealdade. Se recusarem, os personagens marcam 1 PF cada e não podem pedir ajuda dessa facção no futuro.",
+        "question": "Que facção quer ajudar o grupo? Contra quem espera que o grupo aja?"
+      }
+    ],
+    "source": "EM p.111",
+    "filename": "Convergência, a Cidade dos Portais.md"
+  },
+  {
+    "name_pt": "Reino da Lua",
+    "tier": "4",
+    "type_pt": "Exploração",
+    "description_pt": "As luminosas e misteriosas ruínas isoladas de um reino lunar há muito perdido ecoam com magia esquecida e tecnologia antiga.",
+    "impulses_pt": "atenuar a linha entre sonho e realidade, deixar a consciência fluir como o mar, sussurrar ecos de opulência antiga",
+    "difficulty_pt": "20",
+    "potential_adversaries_pt": "espírito da Rainha Lunar (arquinecromante), fauna local (mariposas-criptídeas, yufos), relíquias despertas (construtos, autômatos)",
+    "feature": [
+      {
+        "name": "Astrológio Lunar - Passiva",
+        "text": "no topo da mais alta torre da capital há uma máquina onírica de cristal capaz de reproduzir acontecimentos históricos. Personagens que passem num teste de Conhecimento podem consertar essa máquina. Uma vez que ela tenha sido reparada, um personagem que passe num teste de Presença consegue operá-la para aprender sobre os eventos da ascensão e queda do reino da lua.\n\n- Sucesso Crítico: o personagem recebe informações claras sobre os principais eventos e figuras históricas do reino da lua, além de receber 1d4 Pontos de Esperança que podem ser distribuídos entre os personagens com quem ele compartilhe as visões recebidas.\n- Sucesso com Esperança: o personagem recebe informações claras sobre os principais eventos e figuras do reino da lua.\n- Qualquer rolagem com Medo: o personagem recebe breves visões e sensações relacionadas ao cataclismo que deu fim ao reino. Se for uma falha, o personagem sofre 4d10+5 pontos de dano mágico causados pelo ataque das visões à sua psique.",
+        "question": "Como é esse maquinário e como ele funciona? O que os personagens descobrem sobre a história do reino da lua?"
+      },
+      {
+        "name": "Atmosfera Onírica - Passiva",
+        "text": "tudo no reino da lua aparenta ser onírico e impalpável. Saltos os carregam para longe, sons são silenciosos. O ar é tomado por uma poeira cristalina iridescente, que muda segundo pensamentos ou emoções, e pode registrar memórias do passado ou visões do futuro. Uma vez por cena, um personagem pode fazer um teste de Instinto para ler as impressões psíquicas deixadas por eventos passados.",
+        "question": "Quais aromas ou sensações etéreas os personagens experimentam? Como a atmosfera afeta as interações entre eles?"
+      },
+      {
+        "name": "Ruínas Silenciosas - Passiva",
+        "text": "a imponente arquitetura azul e prateada da capital permanece intacta, mas foi tomada pela flora bioluminescente que pulsa no ritmo das marés lunares. É possível colher uma planta lunar sem matá-la por meio do sucesso num teste de Acuidade. Um personagem que consuma uma ou mais plantas lunares vivas recebe um bônus de +1 em testes de conjuração até o próximo descanso longo.",
+        "question": "Qual flora terrestre se assemelha a essas plantas lunares? Que sabor elas têm e como afetam o personagem que as consumiu?"
+      },
+      {
+        "name": "Tumba da Rainha Lunar - Reação",
+        "text": "a última governante do reino da lua repousa num caixão de selenita nas profundezas da cidadela. Se uma rolagem com Medo for feita para investigar a câmara onde a Rainha se encontra, seu vulto funesto desperta e ataca o grupo. Invoque o espírito da Rainha Lunar (arquinecromante) ao lado de seu caixão e coloque-a em foco imediatamente.",
+        "question": "Quem a enterrou aqui e por quê? Ela poderia ser ressuscitada? O único caminho possível é a destruição de seu espírito?"
+      }
+    ],
+    "source": "EM p.111",
+    "filename": "Reino da Lua.md"
+  },
+  {
+    "name_pt": "Reino dos Mortos",
+    "tier": "4",
+    "type_pt": "Travessia",
+    "description_pt": "Uma extensão aparentemente infinita de água parada, sem qualquer vida ou cor.",
+    "impulses_pt": "afogar em desespero, drenar a vida, incitar o sono eterno",
+    "difficulty_pt": "20",
+    "potential_adversaries_pt": "quaisquer (veja \"Habitantes Tocados pela Morte\")",
+    "feature": [
+      {
+        "name": "Fardo Insone - Passiva",
+        "text": "é impossível dormir aqui. Em descansos, cada personagem pode fazer apenas um movimento de repouso.",
+        "question": "Quais pensamentos mantêm os personagens despertos? Como podem ajudar uns aos outros sem sucumbir ao desespero?"
+      },
+      {
+        "name": "Habitantes Tocados pela Morte - Passiva",
+        "text": "todas as criaturas mortais em algum momento passam por este lugar em sua jornada ao além, mas aquelas que ficam e vagueiam por aqui são distorcidas e transformadas pela melancolia. Quaisquer adversários encontrados neste ambiente estão Desvanecidos. Descreva como o tempo passado neste local transformou estas criaturas em algo pior do que a morte. Um personagem que sofra dano de um adversário Desvanecido também marca 1 PF. Um personagem que seja derrotado aqui, em vez de fazer um movimento de morte, torna-se um adversário Desvanecido controlado pelo mestre.",
+        "question": "Por que essas criaturas se recusam a seguir para o além? Existe algum padrão em como a melancolia distorce suas formas?"
+      },
+      {
+        "name": "Mar de Melancolia - Passiva",
+        "text": "este reino é um oceano prateado interminável, coberto por uma escuridão melancólica desprovida de estrelas ou horizonte. A corrente sutil puxa incessantemente as pernas dos personagens, mas de forma delicada o bastante para não perturbar a superfície espelhada da água. Testes feitos para se deslocar por este reino sofrem desvantagem.",
+        "question": "Que perigos existem abaixo da superfície? Como alguém encontraria o limite de um mundo sem fim, e o que haveria depois?"
+      },
+      {
+        "name": "O Frio da Morte - Ação",
+        "text": "gaste 1 Ponto de Medo para forçar um personagem a fazer um teste de reação de Presença enquanto o calor é drenado do seu sangue e ossos. Se falhar, ele sofre 4d10 pontos de dano mágico direto. Se passar, ele marca 1 PF.",
+        "question": "Como é a sensação de ter a força vital drenada do seu corpo? Como você conseguiu se concentrar em meio ao desespero?"
+      },
+      {
+        "name": "Deixai as Esperanças - Reação",
+        "text": "um personagem que gaste Pontos de Esperança no reino dos mortos precisa rolar 1d6. Num resultado ímpar, ele deve gastar 1 Ponto de Esperança adicional ou não se beneficia pelo Ponto de Esperança que já foi gasto.",
+        "question": "Que arrependimentos martelam o fundo de sua mente enquanto você está aqui? Quais memórias ainda conectam você ao Plano Mortal?"
+      }
+    ],
+    "source": "EM p.112",
+    "filename": "Reino dos Mortos.md"
+  },
+  {
+    "name_pt": "Tribunal do Tempo",
+    "tier": "4",
+    "type_pt": "Evento",
+    "description_pt": "Um ou mais personagens são arrancados à força de sua linha temporal e levados a julgamento por crimes contra a continuidade.",
+    "impulses_pt": "anular poderes, descobrir a verdade, fazer cumprir a justiça",
+    "difficulty_pt": "20",
+    "potential_adversaries_pt": "juiz (monarca), júri (exaltado, coro), executores (agentes do tempo)",
+    "feature": [
+      {
+        "name": "Advogado de Defesa - Passiva",
+        "text": "um personagem pode fazer um teste para argumentar a favor de sua inocência (por exemplo, um teste de Conhecimento para interpretar a lei, um teste de Presença para mexer com as emoções do júri ou um teste de Instinto para apontar falhas na argumentação da promotoria). Se passar, o grupo recebe um Dado de Julgamento (d6) e, se for um sucesso crítico, recebe 2 desses dados. Se falhar, a promotoria refuta o argumento dele e você recebe um Dado de Julgamento (d6).",
+        "question": "Qual é o argumento mais fraco da promotoria? Qual é o argumento mais forte na defesa do grupo?"
+      },
+      {
+        "name": "Fora do Tempo - Passiva",
+        "text": "o julgamento acontece numa dimensão de bolso além da influência de demais reinos. Enquanto estiverem aqui, os personagens não podem usar seus talentos e habilidades. Cada jogador deve pôr suas cartas de domínio na reserva.",
+        "question": "O que, além do tribunal, existe nesta dimensão compacta? Quais poderes mantêm a barreira universal que protege este lugar?"
+      },
+      {
+        "name": "Julgamento do Júri - Passiva",
+        "text": "no final dos procedimentos, um júri vota para decidir se absolve ou condena os réus. Quando o julgamento começar, faça a promotoria apresentar a acusação contra os personagens e inicie uma Contagem (9), que avança sempre que um personagem fizer um teste. No fim da contagem, tanto os personagens quanto o mestre devem rolar seus Dados de Julgamento. Se o resultado total dos personagens for igual ou maior que o do mestre, o júri os absolve.",
+        "question": "Quais personagens estão sendo julgados? Qual é a acusação? Se forem considerados culpados, quais são as possíveis sentenças?"
+      },
+      {
+        "name": "Advogado de Acusação - Ação",
+        "text": "a promotoria apresenta uma prova contundente (como o depoimento de uma testemunha, resultados de testes ou uma evidência física obtida na cena do crime) e você recebe 1 Dado de Julgamento (d6). Um personagem pode marcar 1 PF para tentar refutar as evidências por meio de um teste de reação de Conhecimento, Instinto ou Presença. Se ele passar, o grupo recebe o Dado de Julgamento, em vez do mestre. Se falhar, você recebe 2 Dados de Julgamento, em vez de 1. Quem lidera a acusação e qual é sua relação com o Conselho do Tempo? Que tipo de magia ou tecnologia é usada pelo tribunal para apresentar e registrar evidências?\n\n“Ordem no tribunal!” (reação): se os personagens tentarem escapar ou encerrar o julgamento através da força, invoque um número de agentes do tempo igual ao número de personagens presentes na cena. Os adversários surgem próximos dos heróis e um deles deve ser posto em foco imediatamente.",
+        "question": "A autoridade deste tribunal é digna de respeito? O que, além do Conselho do Tempo e seus agentes, legitima seu controle sobre a linha do tempo?"
+      }
+    ],
+    "source": "EM p.112",
+    "filename": "Tribunal do Tempo.md"
+  }
+]

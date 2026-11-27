@@ -1,0 +1,182 @@
+[
+  {
+    "name_pt": "Aristocrática",
+    "description_pt": "Integrar uma comunidade aristocrática significa que você está acostumado a uma vida de elegância, opulência e prestígio na alta sociedade. Membros dessas comunidades tradicionalmente têm vasta riqueza material. Embora essa riqueza possa variar dependendo da comunidade — podendo se manifestar como ouro e outros minerais, terras ou o controle dos meios de produção, por exemplo —, tal status sempre vem acompanhado de poder e influência. Personagens aristocráticos valorizam muito suas posses e títulos, e há pouca mobilidade social entre eles. Devido à habilidade de influenciar as pessoas e a economia com sua grande fortuna, membros de comunidades aristocráticas costumam controlar a situação política e social dos lugares onde vivem. A saúde e a segurança das pessoas menos afortunadas nesses lugares costumam depender da habilidade da classe governante em priorizar o bem-estar dos súditos em vez do lucro.",
+    "note_pt": "Personagens aristocráticos costumam ser afáveis, cândidos, conspiradores, empreendedores, exibidos e imperturbáveis.",
+    "feature": [
+      {
+        "name": "Privilégio",
+        "text": "Você tem vantagem em testes para se relacionar com nobres, negociar preços ou se aproveitar de sua reputação para conseguir o que quer."
+      }
+    ],
+    "filename": "Aristocrática.md"
+  },
+  {
+    "name_pt": "Bélica",
+    "description_pt": "Integrar uma comunidade bélica significa que você vem de um lugar que foi ou está sendo devastado pela guerra. Estes grupos podem ser compostos por civis vivendo numa área de conflito ativo, soldados que serviram juntos em forças armadas ou cidadãos de nações que estão em guerra há décadas. Sejam civis ou militares, membros destas comunidades são tipicamente hábeis em autodefesa, mesmo que suas táticas sejam focadas em evitar combates e não em ações ofensivas.\n\nMembros de comunidades bélicas que defendem sua terra natal são conhecidos por usar o ambiente a seu favor, enquanto aqueles de grupos invasores costumam confiar em seu poderio militar. Independentemente de sua origem, a vida de um indivíduo bélico é definida, ao menos em parte, por sua adaptabilidade. Quem vive em território ocupado pode precisar empregar vastos esforços de reconstrução para reparar e conservar casas, fazendas, locais de trabalho ou monumentos culturais — destroços de uma construção muitas vezes são transformados em materiais para reparar outra. Por outro lado, indivíduos bélicos que fazem parte de exércitos invasores costumam carregar poucos pertences pessoais e depender de recursos encontrados nas regiões ocupadas. Estejam no lado vencedor ou derrotado de um conflito, membros destas comunidades costumam carregar traumas pelo resto da vida. Seu senso de segurança e mortalidade são eternamente afetados pelas incontáveis perdas pessoais e pela destruição da guerra.",
+    "note_pt": "Personagens bélicos costumam ser estratégicos, calculistas, dedicados, determinados, sensibilizados e resolutos.",
+    "feature": [
+      {
+        "name": "Semblante Corajoso",
+        "text": "Uma vez por sessão, quando tiver que marcar 1 PF, você pode **gastar 1 Ponto de Esperança** em vez disso."
+      }
+    ],
+    "filename": "Bélica.md"
+  },
+  {
+    "name_pt": "Desértica",
+    "description_pt": "Integrar uma comunidade desértica significa que você encontrou um lar entre as areias inconstantes e o clima árido do deserto. Cada comunidade desértica desenvolve métodos específicos para se proteger do sol impiedoso, se locomover pelas areias escaldantes e para obter e armazenar recursos preciosos. Alguns de seus membros vagam pelos desertos onde vivem, guiando seus rebanhos pelas dunas, enquanto há quem se aglomere ao redor de oásis, colaborando uns com os outros para dividir e cuidar destas raras regiões de recursos abundantes. Assentamentos desérticos são conhecidos por sua arquitetura, que aproveita o vento para resfriar as casas, e sistemas de irrigação capazes de explorar reservatórios subterrâneos para manutenção das safras mesmo nas condições mais adversas. É comum que pessoas de comunidades desérticas valorizem os laços familiares e a necessidade de todos contribuírem para o bem-estar coletivo.",
+    "note_pt": "Personagens desérticos costumam ser adaptáveis, centrados, cooperativos, dedicados, joviais e observadores.",
+    "feature": [
+      {
+        "name": "Oásis",
+        "text": "Quando fizer um descanso curto, você ou um aliado podem rolar novamente um dos dados usados num movimento de repouso e usar o melhor resultado."
+      }
+    ],
+    "filename": "Desértica.md"
+  },
+  {
+    "name_pt": "Disciplinada",
+    "description_pt": "Integrar uma comunidade disciplinada significa que você vem de um povo que se concentra em disciplina ou fé. Você defende um conjunto de princípios que refletem sua experiência nesta comunidade. Comunidades disciplinadas costumam estar entre as mais poderosas em seus arredores. Ao alinhar membros da sociedade em torno de um valor ou objetivo em comum, como um deus, doutrina, moralidade ou mesmo um negócio ou ofício compartilhado, os governantes desses locais conseguem mobilizar muitas pessoas com pouco esforço. Embora comunidades disciplinadas assumam diversas formas, algumas inclusive pacifistas, talvez as mais temidas sejam aquelas que se estruturam em torno do poderio militar. Nesses casos, não é incomum que uma comunidade disciplinada forneça soldados de aluguel para outras cidades e nações.",
+    "note_pt": "Personagens disciplinados costumam ser ambiciosos, benevolentes, cínicos, estoicos, pensativos e prudentes.",
+    "feature": [
+      {
+        "name": "Princípios",
+        "text": "Anote três ditados ou valores com os quais você cresceu. Uma vez por descanso, ao descrever como você incorpora um destes princípios na sua ação atual, você pode jogar **1d20** como seu Dado de Esperança."
+      }
+    ],
+    "filename": "Disciplinada.md"
+  },
+  {
+    "name_pt": "Erudita",
+    "description_pt": "Integrar uma comunidade erudita significa que você vem de uma sociedade que favorece feitos acadêmicos ou políticos. Essas comunidades dão grande valor ao conhecimento, normalmente através de preservação histórica, avanços políticos, estudos científicos, desenvolvimento tecnológico ou compilação de costumes e mitologias. Muitos de seus membros conduzem pesquisas em instituições construídas em bastiões da civilização, enquanto alguns, mais ecléticos, se aperfeiçoam coletando informações do mundo natural. Alguns preferem se isolar em enclaves menores, escolas ou guildas, seguindo seu próprio caminho. Já outros usam sua erudição em maior escala, efetuando engenhosas manobras políticas em diversas jurisdições.",
+    "note_pt": "Personagens eruditos costumam ser altivos, diretos, eloquentes, inquisitivos, pacientes e sagazes.",
+    "feature": [
+      {
+        "name": "Culto",
+        "text": "Você tem vantagem em testes que envolvem cultura, história ou política de um lugar ou pessoa importante."
+      }
+    ],
+    "filename": "Erudita.md"
+  },
+  {
+    "name_pt": "Fora da Lei",
+    "description_pt": "Integrar uma comunidade fora da lei significa que você vem de um meio que age às margens da lei, composto por todo tipo de criminosos, trapaceiros e vigaristas. Membros de comunidades fora da lei se juntam em prol de seus objetivos infames e das formas mais astutas de atingi-los. Muitas pessoas dessas comunidades têm uma variedade de habilidades escusas como contrabando, falsificação, roubo e talento para violência. Pessoas de qualquer classe social podem ser foras da lei, desde aquelas que acumularam grandes riquezas até aquelas que não têm onde cair mortas. Para os não nativos, fora da lei podem parecer bandidos sem lealdade, mas essas comunidades possuem alguns dos códigos de honra mais rígidos que existem e que, se quebrados, podem resultar num fim terrível para o transgressor.",
+    "note_pt": "Fora da lei costumam ser calculistas, espertos, formidáveis, perceptivos, perseverantes e sagazes.",
+    "feature": [
+      {
+        "name": "Malandro",
+        "text": "Você tem vantagem em testes para negociar com criminosos, perceber mentiras ou encontrar um lugar seguro para se esconder."
+      }
+    ],
+    "filename": "Fora da Lei.md"
+  },
+  {
+    "name_pt": "Glacial",
+    "description_pt": "Integrar uma comunidade glacial significa que você vem de um lugar repleto de gelo e neve. Forjadas pelo frio inclemente e implacável, essas comunidades se acostumaram a sobreviver nas condições mais adversas. As geleiras e tundras onde habitam carecem, em geral, de madeira e, portanto, as pessoas usam materiais mais prontamente disponíveis — como gelo, pedra, osso e peles de animais — para construir seus abrigos e conservar calor. São hábeis em garantir que os suprimentos durem bastante e que todos da comunidade tenham acesso ao básico necessário para sobreviver. Como parte de suas táticas de sobrevivência, muitos de seus membros se mantêm alertas aos padrões climáticos, ao nascer e pôr do sol e às necessidades da flora e fauna locais. Graças ao vento cortante e à neve congelante, algumas comunidades glaciais desenvolvem meios de comunicação não verbais, a fim de que possam cobrir seus rostos como precaução contra perigos climáticos.",
+    "note_pt": "Personagens glaciais costumam ser astutos, calorosos, decididos, gregários, intrépidos e quietos.",
+    "feature": [
+      {
+        "name": "Resistente",
+        "text": "Ao fazer um descanso, você recupera 1 Ponto de Vida."
+      }
+    ],
+    "filename": "Glacial.md"
+  },
+  {
+    "name_pt": "Livre",
+    "description_pt": "Integrar uma comunidade livre significa que você é parte de um coletivo que já viveu sob o jugo de um governo tirânico, mas enfim liberto. Embora não haja duas comunidades livres iguais, todas compartilham a experiência de lutar pela preservação de uma cultura diante de forças que tentaram erradicá-la. Seja em virtude de sua religião, recursos, localização ou cultura, as comunidades livres foram, no passado, subjugadas por outros grupos. Para algumas, essa história pode ser um fato recente; para outras, ainda que sua liberdade tenha sido conquistada há muito tempo, as cicatrizes da tirania podem se mostrar duradouras, mantendo famílias e vizinhos unidos durante décadas ou mesmo gerações. É comum que coletivos livres se juntem e se reorganizem em territórios retomados de seus opressores ou em alguma terra de onde foram expulsos. Já outros enxergam seu \"lar\" como um grupo de pessoas que cuidam umas das outras, não importando onde estejam residindo. Muitos membros destas comunidades celebram fervorosamente seus feriados, sua arte, comida, decoração e outros costumes, sejam tradições de longa data ou práticas recentes, nascidas da libertação. Em geral, suas experiências de vida lhes concedem um senso de proteção feroz sobre sua comunidade e um entusiasmo igualmente intenso em celebrar sua cultura.",
+    "note_pt": "Personagens livres costumam ser alegres, cautelosos, corajosos, otimistas, subversivos e traumatizados.",
+    "feature": [
+      {
+        "name": "Liberto",
+        "text": "Uma vez por sessão, quando fizer uma rolagem com Medo, você pode transformar esse teste em uma rolagem com Esperança."
+      }
+    ],
+    "filename": "Livre.md"
+  },
+  {
+    "name_pt": "Marítima",
+    "description_pt": "Integrar uma comunidade marítima significa que você já viveu perto ou dentro de um grande corpo d'água. Essas comunidades são construídas, física e culturalmente, em torno das massas de água que seus habitantes chamam de lar. Alguns vivem ao longo da costa, construindo portos que funcionam como centros comerciais, atrações turísticas ou apenas lugares seguros onde alguém pode descansar após semanas de viagem. Outros vivem na água, seja em pequenos barcos ou grandes navios, considerando como \"lar\" apenas a embarcação e sua tripulação, e não algum lugar em terra firme. Independente de onde estejam, comunidades marítimas estão ligadas às marés do oceano e às criaturas que o habitam. Personagens marítimos aprendem a pescar cedo e treinam desde o nascimento para prender a respiração e nadar mesmo nas águas mais turbulentas. Tais indivíduos são procurados por suas habilidades de navegação e muitos se tornam capitães, seja em suas próprias comunidades, em outras ou mesmo em grandes operações navais.",
+    "note_pt": "Personagens marítimos costumam ser calejados, cooperativos, ferrenhos, puros, resolutos e vivazes.",
+    "feature": [
+      {
+        "name": "Conhecer a Maré",
+        "text": "Você pode sentir o fluxo da vida. Ao rolar com Medo, coloque 1 marcador na sua carta de comunidade. Você pode acumular um número de marcadores igual ao seu nível. Antes de fazer um teste de ação, você pode gastar um número qualquer desses marcadores para receber um bônus de +1 no teste a cada marcador gasto. No fim de cada sessão, marcadores não utilizados são perdidos."
+      }
+    ],
+    "filename": "Marítima.md"
+  },
+  {
+    "name_pt": "Montanhesa",
+    "description_pt": "Integrar uma comunidade montanhesa significa que você chama os picos e penhascos de lar. Aqueles que vivem nas montanhas costumam se considerar mais obstinados que a maioria; isso se deve ao seu sucesso em sobreviver em um dos ambientes mais perigosos do mundo. Esses grupos louvam a adaptação e desenvolvem tecnologias e equipamentos especializados para carregar pessoas e produtos em terreno difícil. Personagens montanheses crescem escalando e galgando as alturas, o que os torna mais vigorosos física e mentalmente. Há vários tipos de localidades montanhesas: cidades escavadas nas bordas dos penhascos, castelos construídos a partir da pedra, picos onde pequenas habitações prosperam a despeito dos fortes ventos… Forças externas costumam enfrentar dificuldades para atacar grupos montanheses, pois pequenas milícias e grandes tropas das montanhas se aproveitam da vantagem do terreno mais alto.",
+    "note_pt": "Personagens montanheses costumam ser intrépidos, indômitos, leais, obstinados, reservados e teimosos.",
+    "feature": [
+      {
+        "name": "Firme",
+        "text": "Você tem vantagem em testes para cruzar abismos e saliências, orientar-se em ambientes inóspitos e usar seus conhecimentos de sobrevivência."
+      }
+    ],
+    "filename": "Montanhesa.md"
+  },
+  {
+    "name_pt": "Nômade",
+    "description_pt": "Integrar uma comunidade nômade significa que você vive ou já viveu viajando, renunciando a um lar permanente e conhecendo diversas culturas. Diferentemente das comunidades definidas por sua localidade, comunidades nômades se definem por seu estilo de vida errante. Devido à frequente migração, esses grupos dão menos valor ao acúmulo de bens materiais e prezam pela aquisição de informações, habilidades e vínculos. Embora alguns nômades se juntem em torno de algo em comum, como uma religião ou um conjunto de valores, outros são unidos por tragédias, como a perda de seu lar ou de suas terras. Independente dos motivos, os perigos da vida na estrada e a escolha por continuar seguindo juntos tornam os nômades famosos por sua obstinada lealdade.",
+    "note_pt": "Personagens nômades costumam ser alegres, atentos, confiáveis, heterodoxos, magnânimos e misteriosos.",
+    "feature": [
+      {
+        "name": "Mochila de Nômade",
+        "text": "Adicione uma mochila de nômade ao seu inventário. Uma vez por sessão, você pode **gastar 1 Ponto de Esperança** para tirar um item mundano e útil para a situação de dentro dela. Colabore com o mestre ao definir este item."
+      }
+    ],
+    "filename": "Nômade.md"
+  },
+  {
+    "name_pt": "Rural",
+    "description_pt": "Integrar uma comunidade rural significa que você tem origem humilde e viveu numa vila modesta ou em algum interior bucólico. Tais comunidades costumam ser compostas por grupos pequenos, vivendo em regiões pacíficas e de recursos abundantes, permitindo que famílias e vizinhos tenham tempo para formar laços fortes uns com os outros, sem competir por suprimentos escassos. Comunidades rurais são, em grande parte, agrárias e pastoris, o que faz com que suas aldeias sejam construídas ao redor de suas plantações e animais. O centro dos vilarejos costuma ser uma coleção de comércios locais, com artesãos qualificados, como ferreiros, sapateiros, alquimistas e afins. Às vezes, essas comunidades têm senhores distantes, mas poderosos, que são donos da terra onde os aldeões trabalham e vivem — nesses casos, os recursos são controlados pelos ricos, embora o trabalho seja realizado pelos locais, e trabalhadores podem encontrar dificuldades em reunir o básico para sobreviver. Embora alguns indivíduos possam ser desconfiados de forasteiros, pessoas destas comunidades são conhecidas, no geral, por serem acolhedoras, pacíficas e hospitaleiras.",
+    "note_pt": "Personagens rurais costumam ser alegres, clássicos, generosos, reservados, verbosos e zelosos.",
+    "feature": [
+      {
+        "name": "Laços Fortes",
+        "text": "Uma vez por descanso longo, você pode **gastar um número qualquer de Pontos de Esperança** para conceder a um aliado distante o mesmo número de Pontos de Esperança."
+      }
+    ],
+    "filename": "Rural.md"
+  },
+  {
+    "name_pt": "Silvestre",
+    "description_pt": "Integrar uma comunidade silvestre significa que você já viveu nas profundezas da floresta. Estas comunidades são definidas pela conservação de sua terra natal, e muitas têm fortes laços culturais ou religiosos com o ambiente em que vivem. Isso resulta em avanços arquitetônicos e tecnológicos singulares, favorecendo a sustentabilidade em detrimento de eficiência no curto prazo. É típico destas sociedades integrar seus vilarejos e cidades ao ambiente natural, evitando perturbar a flora e a fauna ao redor. Enquanto algumas constroem suas habitações no alto dos galhos, outras se estabelecem no solo, sob as copas das árvores. Não é incomum que os habitantes destas comunidades permaneçam reclusos e escondidos em suas moradas silvestres.",
+    "note_pt": "Personagens silvestres costumam ser leais, reclusos, resolutos, sagazes, vibrantes e zelosos.",
+    "feature": [
+      {
+        "name": "Pés Leves",
+        "text": "Seu movimento é naturalmente silencioso. Você tem vantagem em testes para se mover sem ser ouvido."
+      }
+    ],
+    "filename": "Silvestre.md"
+  },
+  {
+    "name_pt": "Solitária",
+    "description_pt": "Você já integrou uma outra comunidade, da qual não faz mais parte. Ao contrário dos membros de coletivos que se aliam por familiaridade, localização compartilhada, história ou cultura, pessoas solitárias talvez jamais se encontrem, unidas apenas por sua experiência compartilhada de solidão. Quer tenham sido expulsos de suas comunidades ou partido por escolha, todos os solitários se veem desconectados do lugar ao qual antes pertenciam e carregam essa ferida consigo.\n\nAlguns solitários se isolam de suas comunidades porque decidiram rejeitar ou renunciar a elas, ou por terem sido expulsos à força por outros membros. Essas ocorrências costumam acontecer graças a algum conflito, como diferenças ideológicas irreconciliáveis, desavenças com seu povo ou algum outro incidente que tenha forçado sua partida. Outros dessa comunidade sequer têm conhecimento de sua cultura, seja por conta da criação ou por ter perdido a memória após um trauma ou efeito mágico. Alguns chegam a retornar de além do véu da morte sem quaisquer lembranças de sua vida anterior ou da cultura que os moldou.\n\nÉ comum que pessoas solitárias sejam incansáveis ao buscar seu passado, ou creiam que jamais farão parte de um coletivo, mas todos têm a oportunidade de vislumbrar o futuro e se redefinir enquanto cultivam novos laços com aqueles que amam.",
+    "note_pt": "Personagens solitários costumam ser curiosos, esperançosos, inocentes, isolados, melancólicos e misteriosos.",
+    "feature": [
+      {
+        "name": "Família Escolhida",
+        "text": "Uma vez por descanso, você pode **gastar 1 Ponto de Esperança** para usar a Experiência de um aliado como se fosse sua. Ao fazer isso, descreva como seu tempo com aquele aliado preparou você para esse momento.\n\nAo se juntar a uma nova comunidade, ou redescobrir sua comunidade antiga, você pode trocar permanentemente esta carta pela carta da sua nova comunidade."
+      }
+    ],
+    "filename": "Solitária.md"
+  },
+  {
+    "name_pt": "Subterrânea",
+    "description_pt": "Integrar uma comunidade subterrânea significa que você cresceu abaixo da superfície. Alguns vivem logo abaixo das cidades e vilarejos de outros povos, enquanto outros habitam lugares muito mais profundos. Essas comunidades variam de pequenas famílias em tocas até gigantescas metrópoles em cavernas rochosas. Pessoas destas comunidades são reconhecidas por sua ambição e habilidade, que lhes permitem grandes façanhas de arquitetura e engenharia. Pessoas do subterrâneo são regularmente contratadas devido à sua bravura; mesmo os menos audazes destas comunidades podem já ter se deparado com formidáveis feras subterrâneas, e lidar com elas é prática comum nessas sociedades. Devido aos perigos do ambiente, muitas comunidades subterrâneas desenvolvem idiomas não verbais que se provam igualmente úteis na superfície.",
+    "note_pt": "Personagens do subterrâneo costumam ser criativos, modestos, engenhosos, esquivos, indômitos e sensatos.",
+    "feature": [
+      {
+        "name": "Habituado à Penumbra",
+        "text": "Quando está em uma área de penumbra ou sombra forte, você tem vantagem em testes para se esconder, investigar ou perceber detalhes nessa área."
+      }
+    ],
+    "filename": "Subterrânea.md"
+  }
+]

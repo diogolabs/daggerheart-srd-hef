@@ -1,0 +1,212 @@
+[
+  {
+    "name_pt": "Fantasma",
+    "description_pt": "Fantasmas são espíritos de pessoas falecidas conectados ao Plano Mortal. Podem ser invocados após a passagem pelo véu da morte por meio de rituais de necromancia, experimentos alquímicos, o desespero de um ente querido — ou, talvez, nunca sequer tenham atravessado esse véu. Aqueles que se depararam com um fim terrível, foram vítimas de uma arma amaldiçoada ou morreram em locais de poder também podem acabar presos no Plano Mortal em vez de seguir adiante.\n\nPor existirem no espaço entre vida e morte, fantasmas são capazes de se deslocar entre o físico e o espectral e, às vezes, atravessar objetos sólidos. Enquanto alguns fantasmas são quase indistinguíveis dos vivos, outros emanam auras espectrais, têm coloração desbotada ou exibem evidências físicas da causa de sua morte. Quando um fantasma se torna incorpóreo — algo que pode ocorrer por vontade própria, por emoções intensas ou sem motivo aparente —, pode ficar semitranslúcido, como uma leve névoa que poderia se dissipar ao vento.\n\nAlguns fantasmas retornam em busca de vingança. Outros, para salvar um ente querido. Outros ainda, para cumprir alguma missão ou descobrir informações ocultas. A motivação para atingir seus objetivos é a força que os permite existir no Plano Mortal. Quando completam esse objetivo, seu trabalho é concluído e eles imediatamente atravessam o véu da morte.",
+    "feature": [
+      {
+        "name": "Assuntos Inacabados",
+        "text": "Converse com o mestre para decidir o propósito ou desejo que vincula você ao Plano Mortal. Quando tal pendência for encerrada, você atravessa o véu da morte."
+      },
+      {
+        "name": "Efêmero",
+        "text": "Seu corpo oscila entre corpóreo e incorpóreo. Você é resistente a dano físico, sofre o dobro de dano mágico e pode **marcar 2 PF** para temporariamente atravessar um objeto sólido."
+      }
+    ],
+    "question": [
+      {
+        "question": "Como você morreu e quais medos isso incutiu em você?"
+      },
+      {
+        "question": "O que trouxe você de volta de além do véu da morte?"
+      },
+      {
+        "question": "Em vida, você amava muito uma pessoa. Por que você precisa reencontrá-la?"
+      },
+      {
+        "question": "O que você precisa realizar agora que retornou ao Plano Mortal? Como alcançará esse objetivo?"
+      },
+      {
+        "question": "Quem lhe causou um mal na sua vida passada? Como você planeja lidar com essa pessoa agora que retornou?"
+      },
+      {
+        "question": "Você precisou sacrificar uma coisa importante para retornar ao Plano Mortal. Do que você abriu mão, e a quem você entregou?"
+      }
+    ],
+    "filename": "Fantasma.md"
+  },
+  {
+    "name_pt": "Lobisomem",
+    "description_pt": "Lobisomens são seres que se transformam em lobos grandes e sobrenaturais. Enquanto alguns já nascem como lobisomens, outros adquirem esta transformação graças a uma maldição, a uma infecção causada pela mordida de outro lobisomem ou a outra causa não natural. Até o momento em que se transformam, lobisomens são parecidos com membros típicos de sua ancestralidade, quando então se transformam em um enorme lobo sobrenatural. Alguns podem inclusive tomar uma forma que mistura os traços de sua ancestralidade com aspectos lupinos. Há histórias que descrevem lobisomens se transformando de acordo com as fases da lua, embora a experiência de cada indivíduo com tais mudanças varie conforme a causa de sua transformação.\n\nNa forma lupina, lobisomens costumam enfrentar dificuldades para controlar seu instinto caçador e temperamento violento, despendendo imensa autodisciplina e energia — ou recorrendo à fuga e ao isolamento — para evitar ferir seus entes queridos. Quanto mais tempo e experiência um lobisomem tem com sua condição, maiores as chances de ele ter desenvolvido formas de se controlar.",
+    "feature": [
+      {
+        "name": "Forma de Lobo",
+        "text": "Ao marcar 1 PV ou mais, você pode **marcar 1 PF** para se metamorfosear na Forma de Lobo. Enquanto estiver nesta forma, você recebe um bônus de **1d10** em testes de ataque e rolagens de dano. Quando rolar com Esperança na Forma de Lobo, você deve marcar 1 PF. Sua Forma de Lobo dura até você entrar em \"Fúria Uivante\" ou até o próximo descanso."
+      },
+      {
+        "name": "Fúria Uivante",
+        "text": "Ao marcar seu último Ponto de Fadiga enquanto estiver na Forma de Lobo, você entra em fúria. Role um número de **d20** igual ao seu patamar e cause pontos de dano físico equivalentes ao resultado em todas as criaturas muito próximas. Depois, abandone sua Forma de Lobo."
+      }
+    ],
+    "question": [
+      {
+        "question": "Alguém está caçando você. Quem é essa pessoa e por que ela deseja sua morte?"
+      },
+      {
+        "question": "Do que você tinha medo antes de virar um lobisomem e como seus novos poderes afetaram esse sentimento?"
+      },
+      {
+        "question": "Você escuta seu lobo interior em sua mente, como uma entidade separada. Que mentira ele conta a seu respeito e por que você está começando a acreditar?"
+      },
+      {
+        "question": "O que levou você a matar uma pessoa amada quando estava tomado pela fúria?"
+      },
+      {
+        "question": "Quem amaldiçoou você a se tornar um lobisomem?"
+      },
+      {
+        "question": "Certa vez, você foi convidado a se juntar a uma alcateia de lobisomens. Como você respondeu a isso?"
+      }
+    ],
+    "filename": "Lobisomem.md"
+  },
+  {
+    "name_pt": "Metamorfo",
+    "description_pt": "Metamorfos são seres capazes de alterar sua forma física. Seja por terem nascido com essa habilidade, recebido-a por conta de uma magia ou maldição, ou mesmo através de alguma entidade sobrenatural, metamorfos têm uma relação singular com sua identidade. Uma vez que podem se transformar em qualquer ancestralidade — num momento, vivendo como uma pequena e ágil fada e, no próximo, como uma galapa grande e resistente —, a forma por meio da qual experimentam o mundo pode variar drasticamente de um dia para o outro.\n\nEmbora um metamorfo seja tipicamente indistinguível de qualquer outro membro da ancestralidade na qual se transforma, cada metamorfo tem uma característica imutável, independentemente da forma que assumir, como os olhos, a coloração ou uma marca de nascença única. Eles não conseguem imitar a aparência de uma pessoa específica; apenas se transformam numa versão diferente de si mesmos, em um novo corpo.\n\nAssumir uma nova forma também não permite que tenham, ou utilizem, todas as novas características de imediato — precisam concentrar seus esforços nos aspectos físicos que mais desejam utilizar. Mesmo assim, metamorfos podem precisar de tempo para se ambientar à nova forma, o que pode fazer com que assumam uma aparência ou comportamento estranho até se acostumarem com seu corpo.",
+    "feature": [
+      {
+        "name": "Mudar de Forma",
+        "text": "Durante um descanso, você pode usar um movimento de repouso para trocar sua ancestralidade atual por outra. Ao fazer isso, descreva como sua aparência muda."
+      },
+      {
+        "name": "Superficial",
+        "text": "Você recebe os benefícios de apenas uma das habilidades de sua ancestralidade atual, escolhida no momento em que você assume a nova forma. Para escolher uma habilidade diferente dessa mesma ancestralidade, você precisa usar um movimento de repouso."
+      }
+    ],
+    "question": [
+      {
+        "question": "Você acredita possuir uma \"forma verdadeira\", mas nunca a viu. Como você acha que ela é, e como você sabe que ela existe?"
+      },
+      {
+        "question": "Qual truque você desenvolveu para poder identificar outros metamorfos?"
+      },
+      {
+        "question": "Alguém que você amava muito abandonou você ao descobrir sua capacidade de mudar de forma. Quem era essa pessoa, e o que aconteceu?"
+      },
+      {
+        "question": "Qual forma você jurou jamais utilizar, e por quê?"
+      },
+      {
+        "question": "Qual ancestralidade você mais utiliza em sua vida? Por que você passa tanto tempo nessa forma?"
+      },
+      {
+        "question": "Alguém que você conhece sempre é capaz de reconhecer você, independentemente de sua forma. Como essa pessoa explica essa capacidade, e o que essa familiaridade significa para você?"
+      }
+    ],
+    "filename": "Metamorfo.md"
+  },
+  {
+    "name_pt": "Reanimado",
+    "description_pt": "Reanimados são cadáveres que foram trazidos de volta à vida. Seja através de um feitiço, um ritual sagrado, experimentos arcanos ou outros métodos não naturais, estes mortais retornaram de além do véu da morte como mortos-vivos, agora presos ao seu corpo em decomposição. Quem foi reanimado há pouco tempo pode se assemelhar mais a um membro típico de sua ancestralidade. Contudo, com o passar do tempo, é necessário fazer reparos em seu corpo usando ossos, carne e outros materiais extraídos de cadáveres frescos. Enquanto alguns remendam suas feridas e necroses com agulhas, linhas e ervas, outros usam magia para incorporar esses materiais ao próprio corpo.\n\nDiversas histórias sobre reanimados os descrevem como tendo maior resistência ou, em determinados casos, imunidade à dor. Isso talvez seja verdade para alguns reanimados, mas muitos experimentam um sofrimento prolongado — seja em virtude dos ecos físicos de sua morte, do desconforto de movimentar um corpo em decomposição, da dificuldade em controlar seus membros enxertados ou da angústia mental de ter sido trazido à força da morte para uma segunda vida.",
+    "feature": [
+      {
+        "name": "Cadáver",
+        "text": "Em um descanso, você só pode recuperar PV se tiver acesso aos restos mortais de uma criatura que tenha morrido recentemente. Descreva como você usa esses materiais na manutenção de seu cadáver."
+      },
+      {
+        "name": "Nunca Morre",
+        "text": "Se falhar no movimento de morte Arriscar Tudo, você pode **marcar 1 Ponto de Vida permanentemente** em troca de obter sucesso. Ao fazer isso, você ainda usa o resultado do Dado de Esperança para recuperar PV e PF. Quando marcar permanentemente o seu último PV dessa forma, você atravessa o véu da morte."
+      }
+    ],
+    "question": [
+      {
+        "question": "Como você morreu pela primeira vez, e como essa morte afetou sua visão sobre a vida?"
+      },
+      {
+        "question": "Uma memória da sua vida passada lhe assombra. Qual é e por que você a considera importante?"
+      },
+      {
+        "question": "Você tinha um sonho de vida que agora acredita ser inalcançável. Qual era e por que você acha que ser um reanimado torna impossível realizá-lo?"
+      },
+      {
+        "question": "Como você foi trazido de volta dos mortos e como o processo alterou seu corpo?"
+      },
+      {
+        "question": "Alguém trouxe você de volta da morte. Quem é e como você se sente em relação a essa pessoa e ao que ela fez?"
+      },
+      {
+        "question": "Em seu breve período além do véu da morte, você viu algo que mudou você para sempre. O que era?"
+      }
+    ],
+    "filename": "Reanimado.md"
+  },
+  {
+    "name_pt": "Semideus",
+    "description_pt": "Semideuses são mortais que têm sangue divino correndo nas veias. Em geral, recebem seu poder por descendência divina, por terem realizado alguma grande façanha ou pela dádiva de algum deus. Muitos semideuses exibem a aparência de um membro típico da sua ancestralidade mortal, mas todos carregam uma luminosidade sutil e um brilho em seus olhos. São também conhecidos por terem pele perolada ou metálica, e podem crescer em tamanho ou adquirir características físicas relacionadas ao seu poder, quando este se revela. Como têm sangue de algum Deus Diáfano, Deus Esquecido, Novo Deus ou outra divindade, nenhum semideus é igual.\n\nSemideuses carregam consigo uma fagulha de poder divino, mas nem tudo aquilo que eles herdam é uma dádiva. Embora muitas vezes se destaquem em tarefas adequadas às suas habilidades, as expectativas que existem a seu respeito são, frequentemente, muito difíceis de serem atendidas.",
+    "feature": [
+      {
+        "name": "Abençoado",
+        "text": "Você recebe um bônus de +1 em testes de ação, testes de reação e rolagens de dano."
+      },
+      {
+        "name": "Fardo da Divindade",
+        "text": "Ao falhar em um teste, você deve marcar 1 Ponto de Fadiga ou o mestre recebe 1 Ponto de Medo."
+      }
+    ],
+    "question": [
+      {
+        "question": "Sua divindade afeta algum aspecto de sua aparência. De que maneira você é diferente dos demais?"
+      },
+      {
+        "question": "Quem lhe concedeu o status de semideus e qual provação você superou para receber essa dádiva?"
+      },
+      {
+        "question": "Seu parentesco divino era motivo de zombaria durante a infância. Por quê?"
+      },
+      {
+        "question": "Por que o fato de você ser um semideus lhe foi ocultado por anos? Quem guardava este segredo?"
+      },
+      {
+        "question": "Você tem uma obrigação a ser cumprida por conta do sangue imortal que corre em suas veias. Qual é esse dever?"
+      },
+      {
+        "question": "De que maneira sua divindade se manifestou inicialmente? Por que isso lhe surpreendeu?"
+      }
+    ],
+    "filename": "Semideus.md"
+  },
+  {
+    "name_pt": "Vampiro",
+    "description_pt": "Vampiros são mortos-vivos de presas afiadas que se alimentam do sangue dos vivos. Não nascem, são criados — convertidos por outro vampiro, através de uma mordida e da troca de sangue; transformados por meio de um ritual oculto; ou de outros métodos misteriosos. Para se tornar um vampiro, é preciso morrer e retornar como uma entidade sobrenatural. Por isso, vampiros precisam sorver o sangue — a essência da vida — dos outros para sobreviver.\n\nÀ primeira vista, muitos vampiros são indistinguíveis de membros típicos de sua ancestralidade. Além das presas óbvias, seu vampirismo pode afetá-los de várias maneiras, sejam sutis ou evidentes, com traços como pele pálida, veias visíveis, olhos que brilham no escuro ou, em alguns casos, beleza singular. Dependendo da natureza de sua origem vampírica, indivíduos podem parar de envelhecer no momento de sua transformação, permanecendo exuberantes e poderosos muito após seus semelhantes terem sucumbido à inclemência do tempo. Independentemente de sua aparência, todos os vampiros têm habilidades aprimoradas que podem causar um fim tenebroso para seus alvos.",
+    "feature": [
+      {
+        "name": "Presas",
+        "text": "Faça um ataque usando um atributo à sua escolha para morder um alvo em alcance corpo a corpo. Se acertar, cause **d6** pontos de dano físico com sua Proficiência."
+      },
+      {
+        "name": "Alimentação",
+        "text": "Quando acertar um ataque com suas \"Presas\" contra uma criatura que tem sangue, você pode **marcar 1 PF** para se alimentar. Coloque um número de marcadores nesta carta igual ao número de PV marcados pelo alvo (máximo de 6 marcadores por vez). Antes de fazer um teste de ação, você pode gastar um marcador para transformar seu Dado de Medo em **d20**. Quando fizer um descanso longo, remova um marcador. Se não houver nenhum marcador sobre esta carta, todos os seus testes de ação e de reação são feitos com desvantagem."
+      }
+    ],
+    "question": [
+      {
+        "question": "Quem você precisou abandonar ao se tornar um vampiro e por que foi tão difícil?"
+      },
+      {
+        "question": "Certa vez, você matou um inocente para consumir seu sangue. Qual característica daquela pessoa você mais percebe nos outros?"
+      },
+      {
+        "question": "Seu vampirismo tornou você especialmente vulnerável a algo. O quê?"
+      },
+      {
+        "question": "Quem você foi capaz de salvar graças aos seus poderes vampíricos? O que aconteceu, e como essa pessoa se sente em relação a você?"
+      },
+      {
+        "question": "Como sua sede de sangue afeta você?"
+      },
+      {
+        "question": "O vampiro responsável pela sua transformação ainda tem poder sobre você. Quem ele é e que tarefa deseja que você realize?"
+      }
+    ],
+    "filename": "Vampiro.md"
+  }
+]
